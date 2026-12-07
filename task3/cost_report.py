@@ -47,7 +47,8 @@ def summarize_trajectory(task_dir, pricing):
         "completion_tokens": 0,
         "cost": 0.0,
         "cost_gateway": 0.0,
-        "component_usd": {},                                   # NEW: dollars per component
+        "component_usd": {},
+        ""
     }
 
     for call in calls:
