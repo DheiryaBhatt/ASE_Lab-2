@@ -1,0 +1,27 @@
+{
+  "task_id": "bench09_project_root",
+  "steps": 15,
+  "stop_reason": "submitted",
+  "submitted": [
+    "Fixed the ConfigError in src/lumen/core/config.py to search for project.toml instead of pyproject.toml.",
+    "Verified by running all tests; all tests, including tests/unit/test_validation.py, passed."
+  ],
+  "wall_clock_s": 45.14,
+  "peak_context_tokens": 6080,
+  "prompt_tokens": 51949,
+  "completion_tokens": 1100,
+  "cached_prompt_tokens": 42624,
+  "calls": 15,
+  "cache_hits": 0,
+  "tool_calls": 13,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 5.94s\n"
+  },
+  "success": true
+}

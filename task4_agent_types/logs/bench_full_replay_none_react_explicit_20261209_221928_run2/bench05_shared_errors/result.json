@@ -1,0 +1,24 @@
+{
+  "task_id": "bench05_shared_errors",
+  "steps": 6,
+  "stop_reason": "submitted",
+  "submitted": "Fixed pipeline error leakage by moving `errors` from a class-level list to an instance-level list initialized in `Pipeline.__init__`. Each pipeline now reports only its own errors. The project checks pass: 90 tests passed, 2 deselected, and lint reports 0 problems.",
+  "wall_clock_s": 25.46,
+  "peak_context_tokens": 4164,
+  "prompt_tokens": 17383,
+  "completion_tokens": 664,
+  "cached_prompt_tokens": 12725,
+  "calls": 6,
+  "cache_hits": 0,
+  "tool_calls": 9,
+  "tool_errors": 1,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 5.54s\n"
+  },
+  "success": true
+}

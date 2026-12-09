@@ -1,0 +1,24 @@
+{
+  "task_id": "bench05_shared_errors",
+  "steps": 30,
+  "stop_reason": "max_steps",
+  "submitted": null,
+  "wall_clock_s": 173.72,
+  "peak_context_tokens": 20528,
+  "prompt_tokens": 263430,
+  "completion_tokens": 1950,
+  "cached_prompt_tokens": 241408,
+  "calls": 30,
+  "cache_hits": 0,
+  "tool_calls": 32,
+  "tool_errors": 5,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": false,
+    "detail": ": in <module>\n    from lumen.core.pipeline import Pipeline\nE     File \"/mnt/c/Users/lucab/Documents/coding/Agentic SE/lab2/ASE_Lab-2/runs/bench_full_replay_none_react_explicit_20261209_212601_run1/workspace_bench05_shared_errors/src/lumen/core/pipeline.py\", line 33\nE       self.errors = []\nE   IndentationError: expected an indented block after 'if' statement on line 32\n=========================== short test summary info ============================\nERROR tests/hidden/test_bench05_shared_errors.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.48s\n"
+  },
+  "success": false
+}

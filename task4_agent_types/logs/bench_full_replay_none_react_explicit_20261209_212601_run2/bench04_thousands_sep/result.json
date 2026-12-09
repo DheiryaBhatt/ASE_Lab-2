@@ -1,0 +1,24 @@
+{
+  "task_id": "bench04_thousands_sep",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "Fixed the parsing logic for currency in src/lumen/util/money.py to correctly handle large amounts formatted in euro style.",
+  "wall_clock_s": 24.82,
+  "peak_context_tokens": 4204,
+  "prompt_tokens": 15706,
+  "completion_tokens": 561,
+  "cached_prompt_tokens": 11136,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 7,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": true,
+    "detail": "cents(\"12,50\") == 1250\n        assert to_cents(\"12.50\") == 1250\n        assert to_cents(\"7\") == 700\n        assert to_cents(\"0,05\") == 5\n>       assert to_cents(\"-1.234,56\") == -123456\nE       AssertionError: assert -123 == -123456\nE        +  where -123 = to_cents('-1.234,56')\n\ntests/hidden/test_bench04_thousands_sep.py:15: AssertionError\n=========================== short test summary info ============================\nFAILED tests/hidden/test_bench04_thousands_sep.py::test_thousands_separators\nFAILED tests/hidden/test_bench04_thousands_sep.py::test_simple_amounts_still_work\n2 failed in 0.80s\n"
+  },
+  "success": false
+}

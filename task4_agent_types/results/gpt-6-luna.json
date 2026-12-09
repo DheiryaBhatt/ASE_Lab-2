@@ -1,0 +1,326 @@
+{
+  "shared_task_ids": [
+    "bench01_to_str_none",
+    "bench02_validation_index",
+    "bench03_negative_amounts",
+    "bench04_thousands_sep",
+    "bench05_shared_errors",
+    "bench06_csv_delimiter",
+    "bench07_parse_loose",
+    "bench08_default_stages",
+    "bench09_project_root",
+    "bench10_deprecated_decorator"
+  ],
+  "configurations": [
+    {
+      "runner_result": "bench_full_replay_none_react_explicit_20261209_221928.json",
+      "loop": "react_explicit",
+      "model": "openai.gpt-6-luna",
+      "runs": [
+        "bench_full_replay_none_react_explicit_20261209_221928_run1",
+        "bench_full_replay_none_react_explicit_20261209_221928_run2"
+      ],
+      "all_tasks": {
+        "attempts": 20,
+        "successes": 20,
+        "success_rate": 1.0,
+        "prompt_tokens": 613804,
+        "completion_tokens": 20349,
+        "mean_steps": 7.95,
+        "mean_agent_wall_clock_s": 38.4425,
+        "gateway_usd": 0.029736034999999997,
+        "gateway_usd_per_success": 0.0014868017499999999,
+        "model_and_compute_usd_per_success": 0.003109743833333333
+      },
+      "by_task": {
+        "bench01_to_str_none": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 43094,
+          "completion_tokens": 1230,
+          "mean_steps": 7,
+          "mean_agent_wall_clock_s": 23.78,
+          "gateway_usd": 0.00220159,
+          "gateway_usd_per_success": 0.001100795,
+          "model_and_compute_usd_per_success": 0.0021123783333333334
+        },
+        "bench02_validation_index": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 87830,
+          "completion_tokens": 2799,
+          "mean_steps": 10.5,
+          "mean_agent_wall_clock_s": 106.0,
+          "gateway_usd": 0.0037411799999999998,
+          "gateway_usd_per_success": 0.0018705899999999999,
+          "model_and_compute_usd_per_success": 0.006308069166666666
+        },
+        "bench03_negative_amounts": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 48521,
+          "completion_tokens": 3199,
+          "mean_steps": 6.5,
+          "mean_agent_wall_clock_s": 36.13,
+          "gateway_usd": 0.00343508,
+          "gateway_usd_per_success": 0.00171754,
+          "model_and_compute_usd_per_success": 0.0032442691666666667
+        },
+        "bench04_thousands_sep": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 57255,
+          "completion_tokens": 3097,
+          "mean_steps": 8,
+          "mean_agent_wall_clock_s": 34.035000000000004,
+          "gateway_usd": 0.003367205,
+          "gateway_usd_per_success": 0.0016836025,
+          "model_and_compute_usd_per_success": 0.0031230525
+        },
+        "bench05_shared_errors": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 38990,
+          "completion_tokens": 1305,
+          "mean_steps": 6,
+          "mean_agent_wall_clock_s": 24.64,
+          "gateway_usd": 0.002234195,
+          "gateway_usd_per_success": 0.0011170975,
+          "model_and_compute_usd_per_success": 0.0021650141666666664
+        },
+        "bench06_csv_delimiter": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 49665,
+          "completion_tokens": 1314,
+          "mean_steps": 8,
+          "mean_agent_wall_clock_s": 35.505,
+          "gateway_usd": 0.002285515,
+          "gateway_usd_per_success": 0.0011427575,
+          "model_and_compute_usd_per_success": 0.0026433325
+        },
+        "bench07_parse_loose": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 29896,
+          "completion_tokens": 884,
+          "mean_steps": 6,
+          "mean_agent_wall_clock_s": 23.415,
+          "gateway_usd": 0.0016460299999999997,
+          "gateway_usd_per_success": 0.0008230149999999999,
+          "model_and_compute_usd_per_success": 0.00181979
+        },
+        "bench08_default_stages": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 134010,
+          "completion_tokens": 3759,
+          "mean_steps": 11.5,
+          "mean_agent_wall_clock_s": 48.385,
+          "gateway_usd": 0.005280205,
+          "gateway_usd_per_success": 0.0026401025,
+          "model_and_compute_usd_per_success": 0.004677631666666666
+        },
+        "bench09_project_root": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 65810,
+          "completion_tokens": 1340,
+          "mean_steps": 9,
+          "mean_agent_wall_clock_s": 25.44,
+          "gateway_usd": 0.00265763,
+          "gateway_usd_per_success": 0.001328815,
+          "model_and_compute_usd_per_success": 0.00241014
+        },
+        "bench10_deprecated_decorator": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 58733,
+          "completion_tokens": 1422,
+          "mean_steps": 7,
+          "mean_agent_wall_clock_s": 27.095,
+          "gateway_usd": 0.002887405,
+          "gateway_usd_per_success": 0.0014437025,
+          "model_and_compute_usd_per_success": 0.0025937608333333334
+        }
+      },
+      "common_tasks": {
+        "attempts": 20,
+        "successes": 20,
+        "success_rate": 1.0,
+        "prompt_tokens": 613804,
+        "completion_tokens": 20349,
+        "mean_steps": 7.95,
+        "mean_agent_wall_clock_s": 38.4425,
+        "gateway_usd": 0.029736034999999997,
+        "gateway_usd_per_success": 0.0014868017499999999,
+        "model_and_compute_usd_per_success": 0.003109743833333333
+      }
+    },
+    {
+      "runner_result": "bench_full_replay_none_plan_execute_20261209_223640.json",
+      "loop": "plan_execute",
+      "model": "openai.gpt-6-luna",
+      "runs": [
+        "bench_full_replay_none_plan_execute_20261209_223640_run1",
+        "bench_full_replay_none_plan_execute_20261209_223640_run2"
+      ],
+      "all_tasks": {
+        "attempts": 20,
+        "successes": 20,
+        "success_rate": 1.0,
+        "prompt_tokens": 924495,
+        "completion_tokens": 36935,
+        "mean_steps": 12.2,
+        "mean_agent_wall_clock_s": 45.7605,
+        "gateway_usd": 0.046614105,
+        "gateway_usd_per_success": 0.00233070525,
+        "model_and_compute_usd_per_success": 0.0042652215
+      },
+      "by_task": {
+        "bench01_to_str_none": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 40929,
+          "completion_tokens": 1857,
+          "mean_steps": 8,
+          "mean_agent_wall_clock_s": 30.450000000000003,
+          "gateway_usd": 0.00293704,
+          "gateway_usd_per_success": 0.00146852,
+          "model_and_compute_usd_per_success": 0.0027642075
+        },
+        "bench02_validation_index": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 78144,
+          "completion_tokens": 3244,
+          "mean_steps": 12,
+          "mean_agent_wall_clock_s": 48.355000000000004,
+          "gateway_usd": 0.004166049999999999,
+          "gateway_usd_per_success": 0.0020830249999999996,
+          "model_and_compute_usd_per_success": 0.004124091666666666
+        },
+        "bench03_negative_amounts": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 74507,
+          "completion_tokens": 4352,
+          "mean_steps": 11.5,
+          "mean_agent_wall_clock_s": 43.974999999999994,
+          "gateway_usd": 0.004721474999999999,
+          "gateway_usd_per_success": 0.0023607374999999996,
+          "model_and_compute_usd_per_success": 0.004220991666666666
+        },
+        "bench04_thousands_sep": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 101882,
+          "completion_tokens": 6789,
+          "mean_steps": 14.5,
+          "mean_agent_wall_clock_s": 66.245,
+          "gateway_usd": 0.006234835,
+          "gateway_usd_per_success": 0.0031174175,
+          "model_and_compute_usd_per_success": 0.005905900833333333
+        },
+        "bench05_shared_errors": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 86849,
+          "completion_tokens": 3215,
+          "mean_steps": 12.5,
+          "mean_agent_wall_clock_s": 44.510000000000005,
+          "gateway_usd": 0.004406385,
+          "gateway_usd_per_success": 0.0022031925,
+          "model_and_compute_usd_per_success": 0.004085775833333334
+        },
+        "bench06_csv_delimiter": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 107495,
+          "completion_tokens": 3072,
+          "mean_steps": 14,
+          "mean_agent_wall_clock_s": 49.095,
+          "gateway_usd": 0.00459549,
+          "gateway_usd_per_success": 0.002297745,
+          "model_and_compute_usd_per_success": 0.0043712075
+        },
+        "bench07_parse_loose": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 45215,
+          "completion_tokens": 2524,
+          "mean_steps": 10,
+          "mean_agent_wall_clock_s": 38.2,
+          "gateway_usd": 0.00303323,
+          "gateway_usd_per_success": 0.001516615,
+          "model_and_compute_usd_per_success": 0.0031359816666666667
+        },
+        "bench08_default_stages": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 246910,
+          "completion_tokens": 6140,
+          "mean_steps": 19,
+          "mean_agent_wall_clock_s": 67.455,
+          "gateway_usd": 0.008498905000000001,
+          "gateway_usd_per_success": 0.0042494525000000005,
+          "model_and_compute_usd_per_success": 0.007090240000000001
+        },
+        "bench09_project_root": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 69977,
+          "completion_tokens": 3107,
+          "mean_steps": 10.5,
+          "mean_agent_wall_clock_s": 36.665,
+          "gateway_usd": 0.0040958,
+          "gateway_usd_per_success": 0.0020479,
+          "model_and_compute_usd_per_success": 0.003603495833333333
+        },
+        "bench10_deprecated_decorator": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 72587,
+          "completion_tokens": 2635,
+          "mean_steps": 10,
+          "mean_agent_wall_clock_s": 32.655,
+          "gateway_usd": 0.003924895,
+          "gateway_usd_per_success": 0.0019624475,
+          "model_and_compute_usd_per_success": 0.0033503225
+        }
+      },
+      "common_tasks": {
+        "attempts": 20,
+        "successes": 20,
+        "success_rate": 1.0,
+        "prompt_tokens": 924495,
+        "completion_tokens": 36935,
+        "mean_steps": 12.2,
+        "mean_agent_wall_clock_s": 45.7605,
+        "gateway_usd": 0.046614105,
+        "gateway_usd_per_success": 0.00233070525,
+        "model_and_compute_usd_per_success": 0.0042652215
+      }
+    }
+  ]
+}

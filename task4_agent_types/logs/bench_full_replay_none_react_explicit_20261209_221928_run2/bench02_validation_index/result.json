@@ -1,0 +1,24 @@
+{
+  "task_id": "bench02_validation_index",
+  "steps": 11,
+  "stop_reason": "submitted",
+  "submitted": "Fixed validation record numbering in `src/lumen/validation/rules.py`: missing-field and strict-mode empty-record errors now use the same zero-based index. Verified with `./run_checks.sh` (90 passed, 2 deselected; lint passed).",
+  "wall_clock_s": 46.65,
+  "peak_context_tokens": 5668,
+  "prompt_tokens": 45191,
+  "completion_tokens": 1392,
+  "cached_prompt_tokens": 38893,
+  "calls": 11,
+  "cache_hits": 0,
+  "tool_calls": 15,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 5.73s\n"
+  },
+  "success": true
+}

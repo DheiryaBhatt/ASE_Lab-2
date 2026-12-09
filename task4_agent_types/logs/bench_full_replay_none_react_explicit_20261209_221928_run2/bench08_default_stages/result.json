@@ -1,0 +1,24 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 13,
+  "stop_reason": "submitted",
+  "submitted": "Updated `Pipeline` to read `pipeline.default_stages` (matching project.toml) and import transforms before resolving their registered names. The configured defaults now run when constructing `Pipeline()` without arguments. Verification: `./run_checks.sh` passed (90 tests; lint clean), and the slow integration tests passed (2 tests).",
+  "wall_clock_s": 52.98,
+  "peak_context_tokens": 8728,
+  "prompt_tokens": 79946,
+  "completion_tokens": 2309,
+  "cached_prompt_tokens": 70472,
+  "calls": 13,
+  "cache_hits": 0,
+  "tool_calls": 22,
+  "tool_errors": 1,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 4.32s\n"
+  },
+  "success": true
+}

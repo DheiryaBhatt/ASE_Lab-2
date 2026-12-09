@@ -1,0 +1,24 @@
+{
+  "task_id": "bench03_negative_amounts",
+  "steps": 11,
+  "stop_reason": "submitted",
+  "submitted": "Updated `src/lumen/util/money.py` so parsing applies the negative sign to the full amount (including fractional cents) and formatting uses the absolute magnitude before adding the sign. This fixes refunds such as `-12,50` being parsed incorrectly and negative amounts printed with a malformed whole-unit portion.\n\nVerification: the money-helper tests passed (2 passed); `./run_checks.sh` passed (90 passed, 2 deselected; lint clean).",
+  "wall_clock_s": 43.66,
+  "peak_context_tokens": 5277,
+  "prompt_tokens": 34274,
+  "completion_tokens": 1991,
+  "cached_prompt_tokens": 26297,
+  "calls": 11,
+  "cache_hits": 0,
+  "tool_calls": 12,
+  "tool_errors": 1,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 5.48s\n"
+  },
+  "success": true
+}

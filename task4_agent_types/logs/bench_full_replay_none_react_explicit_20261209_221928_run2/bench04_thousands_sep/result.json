@@ -1,0 +1,24 @@
+{
+  "task_id": "bench04_thousands_sep",
+  "steps": 11,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `to_cents()` in `src/lumen/util/money.py`: it searched for the first normalized decimal separator, so `1.234,56 EUR` was split at the thousands separator. It now uses the last separator, consistent with the documented parsing rule. `./run_checks.sh` passes: 90 tests passed and lint reports 0 problems.",
+  "wall_clock_s": 45.34,
+  "peak_context_tokens": 5148,
+  "prompt_tokens": 41044,
+  "completion_tokens": 2101,
+  "cached_prompt_tokens": 35289,
+  "calls": 11,
+  "cache_hits": 0,
+  "tool_calls": 14,
+  "tool_errors": 2,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 6.13s\n"
+  },
+  "success": true
+}

@@ -12,6 +12,10 @@ runs/
 results/
 logs/
 
+# Include the evidence used for the Task 4 report.
+!/task4_agent_types/logs/
+!/task4_agent_types/results/
+
 # OpenCode files
 opencode.json
 

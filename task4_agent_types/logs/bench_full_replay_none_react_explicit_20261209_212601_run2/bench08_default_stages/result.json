@@ -1,0 +1,24 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 13,
+  "stop_reason": "submitted",
+  "submitted": "Fixed the default stages issue in the Pipeline class by correcting the configuration key to 'pipeline.default_stages'. All project checks passed successfully.",
+  "wall_clock_s": 38.83,
+  "peak_context_tokens": 6782,
+  "prompt_tokens": 43412,
+  "completion_tokens": 915,
+  "cached_prompt_tokens": 36224,
+  "calls": 13,
+  "cache_hits": 0,
+  "tool_calls": 14,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 4.62s\n"
+  },
+  "success": true
+}

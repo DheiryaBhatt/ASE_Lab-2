@@ -1,0 +1,416 @@
+{
+  "shared_task_ids": [
+    "bench01_to_str_none",
+    "bench03_negative_amounts",
+    "bench04_thousands_sep",
+    "bench05_shared_errors",
+    "bench09_project_root"
+  ],
+  "configurations": [
+    {
+      "runner_result": "bench_full_replay_none_react_explicit_20261209_212601.json",
+      "loop": "react_explicit",
+      "model": "openai.gpt-4o-mini",
+      "runs": [
+        "bench_full_replay_none_react_explicit_20261209_212601_run1",
+        "bench_full_replay_none_react_explicit_20261209_212601_run2"
+      ],
+      "all_tasks": {
+        "attempts": 20,
+        "successes": 13,
+        "success_rate": 0.65,
+        "prompt_tokens": 1380093,
+        "completion_tokens": 19359,
+        "mean_steps": 12.65,
+        "mean_agent_wall_clock_s": 50.836999999999996,
+        "gateway_usd": 0.12698774999999998,
+        "gateway_usd_per_success": 0.00976828846153846,
+        "model_and_compute_usd_per_success": 0.013027070512820513
+      },
+      "by_task": {
+        "bench01_to_str_none": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 30072,
+          "completion_tokens": 820,
+          "mean_steps": 7.5,
+          "mean_agent_wall_clock_s": 27.965,
+          "gateway_usd": 0.0033803999999999996,
+          "gateway_usd_per_success": 0.0016901999999999998,
+          "model_and_compute_usd_per_success": 0.0028554083333333334
+        },
+        "bench02_validation_index": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 74051,
+          "completion_tokens": 1965,
+          "mean_steps": 12,
+          "mean_agent_wall_clock_s": 45.585,
+          "gateway_usd": 0.007601849999999999,
+          "gateway_usd_per_success": 0.0038009249999999997,
+          "model_and_compute_usd_per_success": 0.0057003
+        },
+        "bench03_negative_amounts": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 74981,
+          "completion_tokens": 1609,
+          "mean_steps": 12.5,
+          "mean_agent_wall_clock_s": 32.675,
+          "gateway_usd": 0.007566150000000001,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        },
+        "bench04_thousands_sep": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 33567,
+          "completion_tokens": 1273,
+          "mean_steps": 7.5,
+          "mean_agent_wall_clock_s": 28.47,
+          "gateway_usd": 0.00397485,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        },
+        "bench05_shared_errors": {
+          "attempts": 2,
+          "successes": 1,
+          "success_rate": 0.5,
+          "prompt_tokens": 465961,
+          "completion_tokens": 4539,
+          "mean_steps": 26.5,
+          "mean_agent_wall_clock_s": 144.675,
+          "gateway_usd": 0.04061115,
+          "gateway_usd_per_success": 0.04061115,
+          "model_and_compute_usd_per_success": 0.052667399999999996
+        },
+        "bench06_csv_delimiter": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 19343,
+          "completion_tokens": 499,
+          "mean_steps": 5,
+          "mean_agent_wall_clock_s": 14.51,
+          "gateway_usd": 0.0023368499999999997,
+          "gateway_usd_per_success": 0.0011684249999999998,
+          "model_and_compute_usd_per_success": 0.0017730083333333333
+        },
+        "bench07_parse_loose": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 19313,
+          "completion_tokens": 486,
+          "mean_steps": 5,
+          "mean_agent_wall_clock_s": 19.31,
+          "gateway_usd": 0.00232455,
+          "gateway_usd_per_success": 0.001162275,
+          "model_and_compute_usd_per_success": 0.0019668583333333333
+        },
+        "bench08_default_stages": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 101875,
+          "completion_tokens": 1861,
+          "mean_steps": 13.5,
+          "mean_agent_wall_clock_s": 38.345,
+          "gateway_usd": 0.009917849999999999,
+          "gateway_usd_per_success": 0.0049589249999999994,
+          "model_and_compute_usd_per_success": 0.006556633333333334
+        },
+        "bench09_project_root": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 33697,
+          "completion_tokens": 784,
+          "mean_steps": 7.5,
+          "mean_agent_wall_clock_s": 21.07,
+          "gateway_usd": 0.00368175,
+          "gateway_usd_per_success": 0.001840875,
+          "model_and_compute_usd_per_success": 0.0027187916666666667
+        },
+        "bench10_deprecated_decorator": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 527233,
+          "completion_tokens": 5523,
+          "mean_steps": 29.5,
+          "mean_agent_wall_clock_s": 135.765,
+          "gateway_usd": 0.04559234999999999,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        }
+      },
+      "common_tasks": {
+        "attempts": 10,
+        "successes": 5,
+        "success_rate": 0.5,
+        "prompt_tokens": 638278,
+        "completion_tokens": 9025,
+        "mean_steps": 12.3,
+        "mean_agent_wall_clock_s": 50.971,
+        "gateway_usd": 0.059214300000000004,
+        "gateway_usd_per_success": 0.01184286,
+        "model_and_compute_usd_per_success": 0.016090443333333336
+      }
+    },
+    {
+      "runner_result": "bench_full_replay_none_plan_execute_20261209_215019.json",
+      "loop": "plan_execute",
+      "model": "openai.gpt-4o-mini",
+      "runs": [
+        "bench_full_replay_none_plan_execute_20261209_215019_run1",
+        "bench_full_replay_none_plan_execute_20261209_215019_run2"
+      ],
+      "all_tasks": {
+        "attempts": 20,
+        "successes": 9,
+        "success_rate": 0.45,
+        "prompt_tokens": 1696509,
+        "completion_tokens": 24022,
+        "mean_steps": 14.45,
+        "mean_agent_wall_clock_s": 64.2955,
+        "gateway_usd": 0.15777914999999998,
+        "gateway_usd_per_success": 0.017531016666666663,
+        "model_and_compute_usd_per_success": 0.023484303703703704
+      },
+      "by_task": {
+        "bench01_to_str_none": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 16613,
+          "completion_tokens": 1100,
+          "mean_steps": 7,
+          "mean_agent_wall_clock_s": 35.29,
+          "gateway_usd": 0.0025471499999999998,
+          "gateway_usd_per_success": 0.0012735749999999999,
+          "model_and_compute_usd_per_success": 0.0027439916666666666
+        },
+        "bench02_validation_index": {
+          "attempts": 2,
+          "successes": 1,
+          "success_rate": 0.5,
+          "prompt_tokens": 105580,
+          "completion_tokens": 1885,
+          "mean_steps": 13.5,
+          "mean_agent_wall_clock_s": 66.69500000000001,
+          "gateway_usd": 0.010324799999999999,
+          "gateway_usd_per_success": 0.010324799999999999,
+          "model_and_compute_usd_per_success": 0.015882716666666664
+        },
+        "bench03_negative_amounts": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 269340,
+          "completion_tokens": 2322,
+          "mean_steps": 27,
+          "mean_agent_wall_clock_s": 70.705,
+          "gateway_usd": 0.023611800000000002,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        },
+        "bench04_thousands_sep": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 36012,
+          "completion_tokens": 1684,
+          "mean_steps": 8,
+          "mean_agent_wall_clock_s": 24.32,
+          "gateway_usd": 0.0047034,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        },
+        "bench05_shared_errors": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 579129,
+          "completion_tokens": 3247,
+          "mean_steps": 30,
+          "mean_agent_wall_clock_s": 165.79000000000002,
+          "gateway_usd": 0.049591949999999996,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        },
+        "bench06_csv_delimiter": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 25553,
+          "completion_tokens": 1283,
+          "mean_steps": 7,
+          "mean_agent_wall_clock_s": 33.485,
+          "gateway_usd": 0.0035851499999999996,
+          "gateway_usd_per_success": 0.0017925749999999998,
+          "model_and_compute_usd_per_success": 0.0031877833333333327
+        },
+        "bench07_parse_loose": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 22570,
+          "completion_tokens": 1194,
+          "mean_steps": 7.5,
+          "mean_agent_wall_clock_s": 25.15,
+          "gateway_usd": 0.0031611,
+          "gateway_usd_per_success": 0.00158055,
+          "model_and_compute_usd_per_success": 0.0026284666666666666
+        },
+        "bench08_default_stages": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 43120,
+          "completion_tokens": 1595,
+          "mean_steps": 9,
+          "mean_agent_wall_clock_s": 29.845,
+          "gateway_usd": 0.005245799999999999,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        },
+        "bench09_project_root": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 81322,
+          "completion_tokens": 1912,
+          "mean_steps": 13,
+          "mean_agent_wall_clock_s": 46.055,
+          "gateway_usd": 0.0084783,
+          "gateway_usd_per_success": 0.00423915,
+          "model_and_compute_usd_per_success": 0.006158108333333333
+        },
+        "bench10_deprecated_decorator": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 517270,
+          "completion_tokens": 7800,
+          "mean_steps": 22.5,
+          "mean_agent_wall_clock_s": 145.62,
+          "gateway_usd": 0.04652969999999999,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        }
+      },
+      "common_tasks": {
+        "attempts": 10,
+        "successes": 4,
+        "success_rate": 0.4,
+        "prompt_tokens": 982416,
+        "completion_tokens": 10265,
+        "mean_steps": 17,
+        "mean_agent_wall_clock_s": 68.432,
+        "gateway_usd": 0.0889326,
+        "gateway_usd_per_success": 0.02223315,
+        "model_and_compute_usd_per_success": 0.02936148333333333
+      }
+    },
+    {
+      "runner_result": "bench_full_replay_none_act_only_20261209_211511.json",
+      "loop": "act_only",
+      "model": "openai.gpt-4o-mini",
+      "runs": [
+        "bench_full_replay_none_act_only_20261209_211511_run1",
+        "bench_full_replay_none_act_only_20261209_211511_run2"
+      ],
+      "all_tasks": {
+        "attempts": 10,
+        "successes": 4,
+        "success_rate": 0.4,
+        "prompt_tokens": 321879,
+        "completion_tokens": 3727,
+        "mean_steps": 10.5,
+        "mean_agent_wall_clock_s": 34.6,
+        "gateway_usd": 0.03055965,
+        "gateway_usd_per_success": 0.0076399125,
+        "model_and_compute_usd_per_success": 0.011244079166666667
+      },
+      "by_task": {
+        "bench01_to_str_none": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 49406,
+          "completion_tokens": 611,
+          "mean_steps": 11,
+          "mean_agent_wall_clock_s": 35.03,
+          "gateway_usd": 0.004830299999999999,
+          "gateway_usd_per_success": 0.0024151499999999996,
+          "model_and_compute_usd_per_success": 0.003874733333333333
+        },
+        "bench03_negative_amounts": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 162503,
+          "completion_tokens": 1699,
+          "mean_steps": 19,
+          "mean_agent_wall_clock_s": 61.375,
+          "gateway_usd": 0.014489250000000002,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        },
+        "bench04_thousands_sep": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 27679,
+          "completion_tokens": 471,
+          "mean_steps": 7,
+          "mean_agent_wall_clock_s": 19.195,
+          "gateway_usd": 0.00300405,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        },
+        "bench05_shared_errors": {
+          "attempts": 2,
+          "successes": 0,
+          "success_rate": 0.0,
+          "prompt_tokens": 52008,
+          "completion_tokens": 521,
+          "mean_steps": 8.5,
+          "mean_agent_wall_clock_s": 30.394999999999996,
+          "gateway_usd": 0.0050898,
+          "gateway_usd_per_success": null,
+          "model_and_compute_usd_per_success": null
+        },
+        "bench09_project_root": {
+          "attempts": 2,
+          "successes": 2,
+          "success_rate": 1.0,
+          "prompt_tokens": 30283,
+          "completion_tokens": 425,
+          "mean_steps": 7,
+          "mean_agent_wall_clock_s": 27.005,
+          "gateway_usd": 0.0031462499999999997,
+          "gateway_usd_per_success": 0.0015731249999999999,
+          "model_and_compute_usd_per_success": 0.002698333333333333
+        }
+      },
+      "common_tasks": {
+        "attempts": 10,
+        "successes": 4,
+        "success_rate": 0.4,
+        "prompt_tokens": 321879,
+        "completion_tokens": 3727,
+        "mean_steps": 10.5,
+        "mean_agent_wall_clock_s": 34.6,
+        "gateway_usd": 0.03055965,
+        "gateway_usd_per_success": 0.0076399125,
+        "model_and_compute_usd_per_success": 0.011244079166666667
+      }
+    }
+  ]
+}

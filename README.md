@@ -1,6 +1,19 @@
 # Lab 2 – Agentic Software Engineering (WS 2026/27)
 
+## Group members
+
+Add one row per group member and keep this list in sync with `CONTRIBUTIONS.md`.
+
+| Name | Matriculation number |
+|---|---|
+| Tobias Tappe | 7288061 |
+| Dheirya Bhatt | 4107917 |
+| Luca Alexander Bunse | 7279083 |
+| Simon Felix Wenzel | 7290224 |
+| Kaushal Chovatiya | 4086885 |
+
 Starter material for Lab 2. The tasks, deadlines and grading are on the lab sheet.
+
 
 ## Access to the UPB AI Gateway (do this first)
 

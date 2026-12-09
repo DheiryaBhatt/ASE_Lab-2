@@ -1,0 +1,7 @@
+# The bench executes this Bash script directly, including in WSL checkouts.
+/environment/lumen/run_checks.sh text eol=lf
+
+# Preserve the recorded log and result bytes across checkouts.
+/task4_agent_types/logs/**/*.jsonl text eol=lf
+/task4_agent_types/logs/**/*.json text eol=lf
+/task4_agent_types/results/*.json text eol=lf
