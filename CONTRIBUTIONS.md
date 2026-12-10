@@ -5,7 +5,6 @@ Replace the placeholders with the actual group members and summarize each person
 ## Tobias Tappe (7288061)
 - Task 1: Implemented the context policies P1 sliding window, P2 observation shaping and P3 compaction with a file-based scratchpad; wrote the report script (results table, pass@1/pass@3, context budget breakdown); ran the final evaluation (4 policies × 7 questions × 3 runs) and the compaction-loss analysis.
 - Task 2: Implemented M1 (rule-based memory file) and M2 (model-mediated store with ADD/UPDATE/DELETE/NOOP) with the write policy, and the confirmation-gate mitigation against the poisoned document; wrote the report script (learning curve, memory share, change and poison metrics); ran the final evaluation (4 configurations × 6 tasks × 2 runs) and reviewed all memory entries by hand.
-- Kept the decision logs (`plan.md`) and observation logs (`results.md`) for Tasks 1 and 2 as material for the video.
 
 ## Dheirya Bhatt (4107917)
 
