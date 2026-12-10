@@ -1,0 +1,9 @@
+policy,task_id,run,call,tag,type,system,tool_schemas,task,memory,notes_scratchpad,observations,history,total,log,position
+compaction,explore_unused_stages,1,1,step1,call,133,867,63,0,63,0,0,1126,task1_short_term/logs/compaction/explore_compaction_none_react_20261210_160324_run1/explore_unused_stages/llm.jsonl,first
+compaction,explore_unused_stages,1,30,step30,call,133,867,63,0,740,0,0,1803,task1_short_term/logs/compaction/explore_compaction_none_react_20261210_160324_run1/explore_unused_stages/llm.jsonl,last
+full_replay,explore_unused_stages,3,1,step1,call,133,867,63,0,0,0,0,1063,task1_short_term/logs/full_replay/explore_full_replay_none_react_20261210_160324_run3/explore_unused_stages/llm.jsonl,first
+full_replay,explore_unused_stages,3,7,step7,refused,133,867,63,0,0,7430,312,8805,task1_short_term/logs/full_replay/explore_full_replay_none_react_20261210_160324_run3/explore_unused_stages/llm.jsonl,last
+observation_shaping,explore_unused_stages,1,1,step1,call,133,867,63,0,0,0,0,1063,task1_short_term/logs/observation_shaping/explore_observation_shaping_none_react_20261210_160324_run1/explore_unused_stages/llm.jsonl,first
+observation_shaping,explore_unused_stages,1,23,step23,refused,133,867,63,0,0,6271,773,8107,task1_short_term/logs/observation_shaping/explore_observation_shaping_none_react_20261210_160324_run1/explore_unused_stages/llm.jsonl,last
+sliding_window,explore_unused_stages,1,1,step1,call,133,867,63,0,0,0,0,1063,task1_short_term/logs/sliding_window/explore_sliding_window_none_react_20261210_160324_run1/explore_unused_stages/llm.jsonl,first
+sliding_window,explore_unused_stages,1,14,step14,call,133,867,63,0,58,2409,88,3618,task1_short_term/logs/sliding_window/explore_sliding_window_none_react_20261210_160324_run1/explore_unused_stages/llm.jsonl,last

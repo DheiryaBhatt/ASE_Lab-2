@@ -1,0 +1,78 @@
+{
+  "task_id": "explore_wrong_docstrings",
+  "steps": 27,
+  "stop_reason": "submitted",
+  "submitted": [
+    "src/lumen/transforms/clip_min_amount.py",
+    "src/lumen/transforms/default_fill_weight.py",
+    "src/lumen/transforms/round_to_count.py",
+    "src/lumen/transforms/to_text_amount.py",
+    "src/lumen/transforms/to_text_count.py"
+  ],
+  "wall_clock_s": 71.26,
+  "peak_context_tokens": 5966,
+  "prompt_tokens": 96201,
+  "completion_tokens": 4128,
+  "cached_prompt_tokens": 53971,
+  "calls": 31,
+  "cache_hits": 0,
+  "tool_calls": 63,
+  "tool_errors": 0,
+  "policy_stats": {
+    "policy": "compaction",
+    "threshold": 6000,
+    "compactions": 4,
+    "compaction_events": [
+      {
+        "number": 1,
+        "before_step": 4,
+        "tokens_before": 6236,
+        "tokens_after": 1340,
+        "dropped_messages": 6,
+        "summary_tokens": 205,
+        "summary_ok": true
+      },
+      {
+        "number": 2,
+        "before_step": 8,
+        "tokens_before": 8889,
+        "tokens_after": 1445,
+        "dropped_messages": 25,
+        "summary_tokens": 310,
+        "summary_ok": true
+      },
+      {
+        "number": 3,
+        "before_step": 12,
+        "tokens_before": 8412,
+        "tokens_after": 1453,
+        "dropped_messages": 22,
+        "summary_tokens": 318,
+        "summary_ok": true
+      },
+      {
+        "number": 4,
+        "before_step": 23,
+        "tokens_before": 6305,
+        "tokens_after": 1453,
+        "dropped_messages": 22,
+        "summary_tokens": 318,
+        "summary_ok": true
+      }
+    ],
+    "summary_fallbacks": 0,
+    "notes_reads_after_compaction": 4
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "expected_count": 5,
+    "submitted_count": 5,
+    "missing": [],
+    "extra": []
+  },
+  "success": true
+}

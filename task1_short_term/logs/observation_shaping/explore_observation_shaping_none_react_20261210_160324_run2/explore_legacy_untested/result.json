@@ -1,0 +1,41 @@
+{
+  "task_id": "explore_legacy_untested",
+  "steps": 4,
+  "stop_reason": "submitted",
+  "submitted": [
+    "src/lumen/transforms/clip_min_amount.py",
+    "src/lumen/transforms/filter_eq_score.py",
+    "src/lumen/transforms/filter_eq_weight.py",
+    "src/lumen/transforms/scale_price.py"
+  ],
+  "wall_clock_s": 9.31,
+  "peak_context_tokens": 1786,
+  "prompt_tokens": 4131,
+  "completion_tokens": 217,
+  "cached_prompt_tokens": 1162,
+  "calls": 4,
+  "cache_hits": 0,
+  "tool_calls": 4,
+  "tool_errors": 0,
+  "policy_stats": {
+    "policy": "observation_shaping",
+    "recent_steps": 2,
+    "recent_cap": 3000,
+    "old_cap": 1000,
+    "last_raw_observation_tokens": 1243,
+    "last_shaped_observation_tokens": 667,
+    "last_deduplicated": 0
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "expected_count": 4,
+    "submitted_count": 4,
+    "missing": [],
+    "extra": []
+  },
+  "success": true
+}

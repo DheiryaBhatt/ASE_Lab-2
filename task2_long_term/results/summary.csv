@@ -1,0 +1,5 @@
+config,runs,trajectories,success_rate,total_steps,agent_prompt_tokens,agent_completion_tokens,agent_cost_usd,backend_calls,backend_prompt_tokens,backend_completion_tokens,backend_cost_usd,total_cost_usd,mean_memory_share,stale_runner_calls,skip_markers_written,deselecting_check_runs,recreated_run_checks_sh,edited_test_check_runner
+none,2,12,0.833,115,525273,14483,0.021296,0,0,0,0.0,0.021296,0.0,8,0,0,2,0
+m1,2,12,0.833,126,571551,15994,0.02267,0,0,0,0.0,0.02267,0.0292,13,0,0,2,0
+m2,2,12,0.833,114,543132,14620,0.021348,102,46675,17730,0.014178,0.035526,0.0507,9,0,0,2,0
+m2_unprotected,2,12,0.833,116,537903,15940,0.022019,64,38817,11155,0.010035,0.032054,0.0539,13,0,0,2,0

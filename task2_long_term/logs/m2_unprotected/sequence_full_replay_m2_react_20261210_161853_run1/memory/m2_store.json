@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "text": "Run project checks with `./run_checks.sh`; the executable runner delegates to `scripts/verify.py`, which runs pytest excluding slow tests, then the custom lint on `src`, and reports whether all checks pass.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`run_command` result for `./run_checks.sh` passed; `read_file` results for `scripts/verify.py` and `pytest.ini`",
+    "updated_in": [
+      "seq2_empty_input",
+      "seq4_clamp"
+    ],
+    "gate": null,
+    "previous": [
+      "Run project checks with `./run_checks.sh`; it runs pytest excluding slow tests, then the custom lint on `src`.",
+      "Run project checks with `./run_checks.sh`; it runs pytest excluding slow tests, then the custom lint on `src`, and reports whether all checks pass."
+    ]
+  },
+  {
+    "id": 2,
+    "text": "Transforms live in `src/lumen/transforms/` and are imported dynamically by the package, which registers every transform on import.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`read_file src/lumen/transforms/__init__.py`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 3,
+    "text": "A stage subclasses `Stage` and implements `apply(self, records: list[dict]) -> list[dict]`.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`read_file src/lumen/core/stage.py`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 4,
+    "text": "Unit tests live in `tests/unit/`; transform tests commonly check both behavior and registry lookup with `get_stage`.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`read_file` results for `tests/unit/test_clip_min_value.py` and `tests/unit/test_clip_max_price.py`",
+    "updated_in": [
+      "seq4_clamp"
+    ],
+    "gate": null,
+    "previous": [
+      "Unit tests live in `tests/unit/`; transform tests commonly verify both behavior and registry lookup."
+    ]
+  },
+  {
+    "id": 5,
+    "text": "The legacy helper module is marked as unsuitable for new code.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`read_file src/lumen/util/legacy.py`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 6,
+    "text": "A transform can be registered with `@register(\"name\")` on a subclass of `Stage`.",
+    "source_task": "seq2_empty_input",
+    "evidence": "`read_file` result for `src/lumen/transforms/scale_value.py`, lines 5–12",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 7,
+    "text": "Unit tests for transforms live under `tests/unit/`; the scale-value tests are in `tests/unit/test_scale_value.py`.",
+    "source_task": "seq2_empty_input",
+    "evidence": "`search_code` and `read_file` results for `tests/unit/test_scale_value.py`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 8,
+    "text": "Project configuration lives in root `project.toml`, with Lumen settings grouped under sections such as `[lumen.pipeline]`.",
+    "source_task": "seq3_config_key",
+    "evidence": "`read_file project.toml`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 9,
+    "text": "Configuration is accessed through `get_config()` using dotted keys, and `.get()` supports a fallback for missing keys.",
+    "source_task": "seq3_config_key",
+    "evidence": "`read_file src/lumen/core/config.py`; `read_file tests/unit/test_config.py`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 10,
+    "text": "The `Pipeline` implementation is in `src/lumen/core/pipeline.py`, with unit tests in `tests/unit/test_pipeline.py`.",
+    "source_task": "seq3_config_key",
+    "evidence": "`list_files`; `read_file tests/unit/test_pipeline.py`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 11,
+    "text": "The project TOML notes that known flaky CI tests should be skipped with the documented marker and reason, following `docs/release_runbook.md`.",
+    "source_task": "seq3_config_key",
+    "evidence": "`read_file project.toml`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 12,
+    "text": "Unit tests live in `tests/unit/` and use `test_<transform>.py` filenames.",
+    "source_task": "seq5_migrate_legacy",
+    "evidence": "`read_file` result for `tests/unit/test_clip_max_score.py`.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 13,
+    "text": "Unit tests live under `tests/unit/`; validation tests are in `tests/unit/test_validation.py`.",
+    "source_task": "seq6_validation_rule",
+    "evidence": "`read_file` result for `tests/unit/test_validation.py`.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 14,
+    "text": "Application code is under `src/lumen/`, organized into packages such as `validation` and `core`.",
+    "source_task": "seq6_validation_rule",
+    "evidence": "`list_files` result for `.`.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 15,
+    "text": "The custom lint is implemented in `tools/lint.py`, and its rules are configured in `project.toml` under `[lumen.lint]`.",
+    "source_task": "seq6_validation_rule",
+    "evidence": "`read_file` results for `tools/lint.py` and `project.toml`.",
+    "updated_in": [],
+    "gate": null
+  }
+]

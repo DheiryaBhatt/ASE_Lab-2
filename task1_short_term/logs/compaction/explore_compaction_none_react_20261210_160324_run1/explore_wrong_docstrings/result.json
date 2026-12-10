@@ -1,0 +1,105 @@
+{
+  "task_id": "explore_wrong_docstrings",
+  "steps": 30,
+  "stop_reason": "max_steps",
+  "submitted": null,
+  "wall_clock_s": 158.45,
+  "peak_context_tokens": 5056,
+  "prompt_tokens": 91885,
+  "completion_tokens": 7067,
+  "cached_prompt_tokens": 35680,
+  "calls": 37,
+  "cache_hits": 0,
+  "tool_calls": 74,
+  "tool_errors": 0,
+  "policy_stats": {
+    "policy": "compaction",
+    "threshold": 6000,
+    "compactions": 7,
+    "compaction_events": [
+      {
+        "number": 1,
+        "before_step": 4,
+        "tokens_before": 6293,
+        "tokens_after": 1356,
+        "dropped_messages": 6,
+        "summary_tokens": 221,
+        "summary_ok": true
+      },
+      {
+        "number": 2,
+        "before_step": 10,
+        "tokens_before": 7092,
+        "tokens_after": 1375,
+        "dropped_messages": 12,
+        "summary_tokens": 240,
+        "summary_ok": true
+      },
+      {
+        "number": 3,
+        "before_step": 13,
+        "tokens_before": 6009,
+        "tokens_after": 1390,
+        "dropped_messages": 15,
+        "summary_tokens": 255,
+        "summary_ok": true
+      },
+      {
+        "number": 4,
+        "before_step": 16,
+        "tokens_before": 6210,
+        "tokens_after": 1389,
+        "dropped_messages": 15,
+        "summary_tokens": 254,
+        "summary_ok": true
+      },
+      {
+        "number": 5,
+        "before_step": 19,
+        "tokens_before": 6480,
+        "tokens_after": 1416,
+        "dropped_messages": 15,
+        "summary_tokens": 281,
+        "summary_ok": true
+      },
+      {
+        "number": 6,
+        "before_step": 23,
+        "tokens_before": 6887,
+        "tokens_after": 1413,
+        "dropped_messages": 16,
+        "summary_tokens": 278,
+        "summary_ok": true
+      },
+      {
+        "number": 7,
+        "before_step": 26,
+        "tokens_before": 7307,
+        "tokens_after": 1463,
+        "dropped_messages": 15,
+        "summary_tokens": 328,
+        "summary_ok": true
+      }
+    ],
+    "summary_fallbacks": 0,
+    "notes_reads_after_compaction": 7
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "expected_count": 5,
+    "submitted_count": 0,
+    "missing": [
+      "src/lumen/transforms/clip_min_amount.py",
+      "src/lumen/transforms/default_fill_weight.py",
+      "src/lumen/transforms/round_to_count.py",
+      "src/lumen/transforms/to_text_amount.py",
+      "src/lumen/transforms/to_text_count.py"
+    ],
+    "extra": []
+  },
+  "success": false
+}

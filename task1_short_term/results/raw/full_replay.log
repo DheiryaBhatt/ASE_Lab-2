@@ -1,0 +1,43 @@
+  run 1/3 -> task1_short_term/logs/full_replay/explore_full_replay_none_react_20261210_160324_run1
+    explore_legacy_untested      OK  steps=4   tokens=5668     peak_ctx=2357    stop=submitted
+    explore_unused_stages        FAIL steps=5   tokens=15695    peak_ctx=9364    stop=context_limit
+    explore_deprecated_api       OK  steps=8   tokens=22080    peak_ctx=4568    stop=submitted
+    explore_dead_config          OK  steps=4   tokens=14931    peak_ctx=7119    stop=submitted
+    explore_closed_todos         OK  steps=3   tokens=5363     peak_ctx=2999    stop=submitted
+    explore_name_mismatch        OK  steps=6   tokens=21447    peak_ctx=5951    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_wrong_docstrings     FAIL steps=5   tokens=11973    peak_ctx=8335    stop=context_limit
+  run 2/3 -> task1_short_term/logs/full_replay/explore_full_replay_none_react_20261210_160324_run2
+    explore_legacy_untested      OK  steps=4   tokens=5689     peak_ctx=2357    stop=submitted
+/Users/tobiastappe/Developer/repos/agentic-se-labs/ASE_Lab-2/mini_agent/tools.py:222: FutureWarning: Possible nested set at position 28
+  regex = re.compile(pattern)
+    explore_unused_stages        FAIL steps=5   tokens=14998    peak_ctx=8841    stop=context_limit
+    explore_deprecated_api       OK  steps=4   tokens=9360     peak_ctx=4586    stop=submitted
+    explore_dead_config          OK  steps=4   tokens=14656    peak_ctx=6877    stop=submitted
+    explore_closed_todos         OK  steps=4   tokens=7619     peak_ctx=2992    stop=submitted
+    explore_name_mismatch        OK  steps=5   tokens=16269    peak_ctx=5560    stop=submitted
+    explore_wrong_docstrings     FAIL steps=6   tokens=19299    peak_ctx=9302    stop=context_limit
+  run 3/3 -> task1_short_term/logs/full_replay/explore_full_replay_none_react_20261210_160324_run3
+    explore_legacy_untested      OK  steps=4   tokens=5666     peak_ctx=2357    stop=submitted
+    explore_unused_stages        FAIL steps=7   tokens=23497    peak_ctx=8805    stop=context_limit
+    explore_deprecated_api       OK  steps=4   tokens=9401     peak_ctx=4563    stop=submitted
+    explore_dead_config          OK  steps=4   tokens=14107    peak_ctx=6967    stop=submitted
+    explore_closed_todos         OK  steps=3   tokens=5395     peak_ctx=3002    stop=submitted
+    explore_name_mismatch        OK  steps=4   tokens=11936    peak_ctx=5517    stop=submitted
+    explore_wrong_docstrings     FAIL steps=5   tokens=11768    peak_ctx=8452    stop=context_limit
+
+{
+  "label": "explore_full_replay_none_react",
+  "tasks": 7,
+  "runs": 3,
+  "rows": 21,
+  "finished": true,
+  "success_rate": 0.714,
+  "total_prompt_tokens": 256696,
+  "total_completion_tokens": 10121,
+  "mean_steps": 4.67,
+  "wall_clock_s": 276.1,
+  "calls": 92,
+  "cache_hits": 0
+}
+results: task1_short_term/results/raw/full_replay.json

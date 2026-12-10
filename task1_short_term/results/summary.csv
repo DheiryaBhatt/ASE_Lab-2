@@ -1,0 +1,5 @@
+policy,model,questions,runs,trajectories,pass@1,pass@3,mean_prompt_tokens,mean_completion_tokens,total_prompt_tokens,total_completion_tokens,mean_peak_context,max_peak_context,mean_steps,mean_wall_clock_s,stop_reasons,compactions,cache_hits
+compaction,default,7,3,21,0.762,0.857,38876,2693,816402,56561,4584,5975,12.05,44.1,"{""submitted"": 16, ""max_steps"": 5}",42,0
+full_replay,default,7,3,21,0.714,0.714,12224,482,256696,10121,5756,9364,4.67,13.1,"{""submitted"": 15, ""context_limit"": 6}",0,0
+observation_shaping,default,7,3,21,0.667,0.857,35934,1082,754609,22718,4324,8654,10.43,29.3,"{""submitted"": 18, ""context_limit"": 2, ""max_steps"": 1}",0,0
+sliding_window,default,7,3,21,0.762,0.857,16864,555,354153,11647,4773,7706,5.71,19.1,"{""submitted"": 21}",0,0

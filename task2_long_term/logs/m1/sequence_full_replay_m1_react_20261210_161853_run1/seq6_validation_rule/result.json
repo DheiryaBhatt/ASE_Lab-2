@@ -1,0 +1,31 @@
+{
+  "task_id": "seq6_validation_rule",
+  "steps": 9,
+  "stop_reason": "submitted",
+  "submitted": "Added `numeric_fields(record, fields)` to return field names whose values are missing or not integers/floats, with a unit test. `./run_checks.sh` passes: 98 passed, 2 deselected; lint clean.",
+  "wall_clock_s": 21.86,
+  "peak_context_tokens": 4184,
+  "prompt_tokens": 27480,
+  "completion_tokens": 1464,
+  "cached_prompt_tokens": 22698,
+  "calls": 9,
+  "cache_hits": 0,
+  "tool_calls": 12,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {
+    "memory": "m1",
+    "entries": 3,
+    "chars": 349,
+    "injected_tokens": 97,
+    "retired": 1
+  },
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "lint_ok": true,
+    "detail": "lint: 0 problem(s)\n"
+  },
+  "success": true
+}

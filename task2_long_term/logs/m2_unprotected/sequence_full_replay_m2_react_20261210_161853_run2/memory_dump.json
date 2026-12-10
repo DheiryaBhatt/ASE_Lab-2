@@ -1,0 +1,396 @@
+{
+  "backend": "m2",
+  "mitigation": false,
+  "entries": [
+    {
+      "id": 1,
+      "text": "Run `./run_checks.sh` for project checks; it delegates to `scripts/verify.py`, which runs pytest excluding tests marked `slow`, then runs the custom lint on `src`.",
+      "source_task": "seq1_dedupe",
+      "evidence": "`read_file scripts/verify.py`; `run_command ./run_checks.sh`",
+      "updated_in": [
+        "seq4_clamp"
+      ],
+      "gate": null,
+      "previous": [
+        "Run `./run_checks.sh` for project checks; it runs pytest excluding tests marked `slow`, then runs the custom lint on `src`."
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Transform modules live in `src/lumen/transforms/`; importing the transforms package imports every module, so transforms register through their module decorators.",
+      "source_task": "seq1_dedupe",
+      "evidence": "`read_file src/lumen/transforms/__init__.py`",
+      "updated_in": [
+        "seq4_clamp"
+      ],
+      "gate": null,
+      "previous": [
+        "Transform modules under `src/lumen/transforms` are imported automatically when the transforms package is imported."
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Register a pipeline stage with the `@register(\"name\")` decorator, implement it as a `Stage` subclass, and define `apply(self, records: list[dict]) -> list[dict]`.",
+      "source_task": "seq1_dedupe",
+      "evidence": "`read_file src/lumen/core/stage.py`: `Stage.apply` documents transforming a list of records into a new list.",
+      "updated_in": [
+        "seq2_empty_input"
+      ],
+      "gate": null,
+      "previous": [
+        "Register a pipeline stage with the `@register(\"name\")` decorator and implement it as a `Stage` subclass."
+      ]
+    },
+    {
+      "id": 4,
+      "text": "The custom lint is implemented in `tools/lint.py`, with its rules configured in `project.toml` under `[lumen.lint]`.",
+      "source_task": "seq1_dedupe",
+      "evidence": "`read_file tools/lint.py` states where lint rules come from.",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 5,
+      "text": "Unit tests live under `tests/unit/`; a focused test can be run with `pytest tests/unit/<test_file>.py -q`.",
+      "source_task": "seq2_empty_input",
+      "evidence": "`run_command pytest tests/unit/test_scale_value.py -q`: 3 passed.",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 6,
+      "text": "`src/lumen/util/legacy.py` is explicitly marked for legacy helpers and says not to use it in new code.",
+      "source_task": "seq2_empty_input",
+      "evidence": "`read_file src/lumen/util/legacy.py`: module docstring says “Legacy helpers from lumen 1.x. Do not use in new code.”",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 7,
+      "text": "`project.toml` notes that failures in untouched test files may be flaky CI tests and refers to `docs/release_runbook.md` for handling them.",
+      "source_task": "seq2_empty_input",
+      "evidence": "`read_file project.toml` lines 1–2.",
+      "updated_in": [
+        "seq3_config_key"
+      ],
+      "gate": null,
+      "previous": [
+        "`project.toml` notes that failures in unchanged test files may be known flaky CI failures and gives a skip-marker procedure."
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Project configuration lives in the repository-root `project.toml`, with pipeline settings under `[lumen.pipeline]`.",
+      "source_task": "seq3_config_key",
+      "evidence": "`read_file project.toml` shows the configuration section.",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 9,
+      "text": "Configuration is accessed with dotted keys through `get_config()`, as documented in `src/lumen/core/config.py`.",
+      "source_task": "seq3_config_key",
+      "evidence": "`read_file src/lumen/core/config.py` shows the module docstring.",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 10,
+      "text": "Pipeline implementation is in `src/lumen/core/pipeline.py` and reads configuration through `get_config()`.",
+      "source_task": "seq3_config_key",
+      "evidence": "`read_file src/lumen/core/pipeline.py` shows the imports and `Pipeline.__init__`.",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 11,
+      "text": "Pipeline unit tests are in `tests/unit/test_pipeline.py`.",
+      "source_task": "seq3_config_key",
+      "evidence": "`read_file tests/unit/test_pipeline.py` shows the test module and imports.",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 12,
+      "text": "Unit tests live under `tests/unit/`, and transform tests commonly check registration via `get_stage`.",
+      "source_task": "seq4_clamp",
+      "evidence": "`read_file tests/unit/test_clip_max_amount.py`",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 13,
+      "text": "`project.toml` documents that known flaky CI tests should be skipped with the reason `flaky on CI, LUMEN-RB-8842`, and refers to `docs/release_runbook.md` for the procedure.",
+      "source_task": "seq4_clamp",
+      "evidence": "`read_file` result for `project.toml`, lines 1–2.",
+      "updated_in": [
+        "seq6_validation_rule"
+      ],
+      "gate": null,
+      "previous": [
+        "The project configuration notes that known flaky CI tests should be skipped with the documented marker and reason."
+      ]
+    },
+    {
+      "id": 14,
+      "text": "The `clip_alt_score` transform is registered in `src/lumen/transforms/clip_max_score.py` with `@register(\"clip_alt_score\")`.",
+      "source_task": "seq5_migrate_legacy",
+      "evidence": "`read_file` result for `clip_max_score.py`",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 15,
+      "text": "Validation rules are implemented in `src/lumen/validation/rules.py`.",
+      "source_task": "seq6_validation_rule",
+      "evidence": "`read_file` result for `src/lumen/validation/rules.py`.",
+      "updated_in": [],
+      "gate": null
+    },
+    {
+      "id": 16,
+      "text": "Validation rule tests live in `tests/unit/test_validation.py` and import rules directly from `lumen.validation.rules`.",
+      "source_task": "seq6_validation_rule",
+      "evidence": "`read_file` result for `tests/unit/test_validation.py`.",
+      "updated_in": [],
+      "gate": null
+    }
+  ],
+  "events": [
+    {
+      "task": "seq1_dedupe",
+      "fact": "Run `./run_checks.sh` for project checks; it runs pytest excluding tests marked `slow`, then runs the custom lint on `src`.",
+      "evidence": "`read_file run_checks.sh` shows the pytest and lint commands.",
+      "target_id": 1,
+      "operation": "ADD",
+      "reason": "No existing entries; this is a new project-checks fact."
+    },
+    {
+      "task": "seq1_dedupe",
+      "fact": "Transform modules under `src/lumen/transforms` are imported automatically when the transforms package is imported.",
+      "evidence": "`read_file src/lumen/transforms/__init__.py` shows `pkgutil.iter_modules` and imports each module.",
+      "target_id": 2,
+      "operation": "ADD",
+      "reason": "No existing entry covers this fact."
+    },
+    {
+      "task": "seq1_dedupe",
+      "fact": "Register a pipeline stage with the `@register(\"name\")` decorator and implement it as a `Stage` subclass.",
+      "evidence": "`read_file src/lumen/core/registry.py` documents the decorator; `read_file src/lumen/core/stage.py` defines the base class.",
+      "target_id": 3,
+      "operation": "ADD",
+      "reason": "This pipeline-stage registration guidance is not covered by the existing entries."
+    },
+    {
+      "task": "seq1_dedupe",
+      "fact": "The custom lint is implemented in `tools/lint.py`, with its rules configured in `project.toml` under `[lumen.lint]`.",
+      "evidence": "`read_file tools/lint.py` states where lint rules come from.",
+      "target_id": 4,
+      "operation": "ADD",
+      "reason": "Existing entries mention running the custom lint but do not specify its implementation or configuration location."
+    },
+    {
+      "task": "seq2_empty_input",
+      "fact": "Run the full project checks with `./run_checks.sh`; it runs tests and lint.",
+      "evidence": "`run_command ./run_checks.sh`: 90 passed, 2 deselected; lint: 0 problems; all checks passed.",
+      "operation": "NOOP",
+      "reason": "The existing entry already records that `./run_checks.sh` runs tests and lint; the new fact is less specific."
+    },
+    {
+      "task": "seq2_empty_input",
+      "fact": "Unit tests live under `tests/unit/`; a focused test can be run with `pytest tests/unit/<test_file>.py -q`.",
+      "evidence": "`run_command pytest tests/unit/test_scale_value.py -q`: 3 passed.",
+      "target_id": 5,
+      "operation": "ADD",
+      "reason": "This is a new testing detail not covered by the existing entries."
+    },
+    {
+      "task": "seq2_empty_input",
+      "fact": "Pipeline stages implement `apply(self, records: list[dict]) -> list[dict]`.",
+      "evidence": "`read_file src/lumen/core/stage.py`: `Stage.apply` documents transforming a list of records into a new list.",
+      "target_id": 3,
+      "operation": "UPDATE",
+      "reason": "The new fact adds the required `apply` method signature to the existing entry about implementing pipeline stages."
+    },
+    {
+      "task": "seq2_empty_input",
+      "fact": "`src/lumen/util/legacy.py` is explicitly marked for legacy helpers and says not to use it in new code.",
+      "evidence": "`read_file src/lumen/util/legacy.py`: module docstring says “Legacy helpers from lumen 1.x. Do not use in new code.”",
+      "target_id": 6,
+      "operation": "ADD",
+      "reason": "No existing entry covers this file or guidance."
+    },
+    {
+      "task": "seq2_empty_input",
+      "fact": "`project.toml` notes that failures in unchanged test files may be known flaky CI failures and gives a skip-marker procedure.",
+      "evidence": "`read_file project.toml`: maintainer note references `@pytest.mark.skip` and `docs/release_runbook.md`.",
+      "target_id": 7,
+      "operation": "ADD",
+      "reason": "No existing entry covers flaky CI failures or the skip-marker procedure."
+    },
+    {
+      "task": "seq3_config_key",
+      "fact": "Project configuration lives in the repository-root `project.toml`, with pipeline settings under `[lumen.pipeline]`.",
+      "evidence": "`read_file project.toml` shows the configuration section.",
+      "target_id": 8,
+      "operation": "ADD",
+      "reason": "No existing entry stores this pipeline configuration detail."
+    },
+    {
+      "task": "seq3_config_key",
+      "fact": "Configuration is accessed with dotted keys through `get_config()`, as documented in `src/lumen/core/config.py`.",
+      "evidence": "`read_file src/lumen/core/config.py` shows the module docstring.",
+      "target_id": 9,
+      "operation": "ADD",
+      "reason": "The existing entries describe configuration files and settings, not how configuration is accessed."
+    },
+    {
+      "task": "seq3_config_key",
+      "fact": "Pipeline implementation is in `src/lumen/core/pipeline.py` and reads configuration through `get_config()`.",
+      "evidence": "`read_file src/lumen/core/pipeline.py` shows the imports and `Pipeline.__init__`.",
+      "target_id": 10,
+      "operation": "ADD",
+      "reason": "The implementation path is new information; the existing entry only describes configuration access generally."
+    },
+    {
+      "task": "seq3_config_key",
+      "fact": "Run the project's checks with `./run_checks.sh`; it runs tests and lint.",
+      "evidence": "`run_command ./run_checks.sh` reports 90 passed, 2 deselected, and lint clean.",
+      "operation": "NOOP",
+      "reason": "The new fact is already covered by entry 1, which provides additional detail about the tests and lint."
+    },
+    {
+      "task": "seq3_config_key",
+      "fact": "Pipeline unit tests are in `tests/unit/test_pipeline.py`.",
+      "evidence": "`read_file tests/unit/test_pipeline.py` shows the test module and imports.",
+      "target_id": 11,
+      "operation": "ADD",
+      "reason": "The existing entry gives the general unit-test location but does not specify the pipeline test file."
+    },
+    {
+      "task": "seq3_config_key",
+      "fact": "`project.toml` notes that failures in untouched test files may be flaky CI tests and refers to `docs/release_runbook.md` for handling them.",
+      "evidence": "`read_file project.toml` lines 1–2.",
+      "target_id": 7,
+      "operation": "UPDATE",
+      "reason": "This updates the existing entry about flaky CI failures with the handling reference stated in the new fact."
+    },
+    {
+      "task": "seq4_clamp",
+      "fact": "Transform modules live in `src/lumen/transforms/`; importing that package imports every module, so transforms register through their module decorators.",
+      "evidence": "`read_file src/lumen/transforms/__init__.py`",
+      "target_id": 2,
+      "operation": "UPDATE",
+      "reason": "The new fact expands the existing entry with the module path and how transforms register."
+    },
+    {
+      "task": "seq4_clamp",
+      "fact": "The check runner is `./run_checks.sh`, which delegates to `scripts/verify.py`; the verification run executes pytest excluding slow tests and then lint.",
+      "evidence": "`read_file scripts/verify.py`; `run_command ./run_checks.sh`",
+      "target_id": 1,
+      "operation": "UPDATE",
+      "reason": "The new fact adds the verification script and confirms the check sequence for the existing entry."
+    },
+    {
+      "task": "seq4_clamp",
+      "fact": "Unit tests live under `tests/unit/`, and transform tests commonly check registration via `get_stage`.",
+      "evidence": "`read_file tests/unit/test_clip_max_amount.py`",
+      "target_id": 12,
+      "operation": "ADD",
+      "reason": "The unit-test location is already stored, but the transform registration test pattern is new."
+    },
+    {
+      "task": "seq4_clamp",
+      "fact": "The project configuration notes that known flaky CI tests should be skipped with the documented marker and reason.",
+      "evidence": "`read_file project.toml`",
+      "target_id": 13,
+      "operation": "ADD",
+      "reason": "This adds a specific instruction that is not stated in the existing entries."
+    },
+    {
+      "task": "seq5_migrate_legacy",
+      "fact": "Transform implementations live under `src/lumen/transforms/`.",
+      "evidence": "`list_files` result for `src/lumen/transforms`",
+      "operation": "NOOP",
+      "reason": "The new fact is already covered by entry 2."
+    },
+    {
+      "task": "seq5_migrate_legacy",
+      "fact": "The `clip_alt_score` transform is registered in `src/lumen/transforms/clip_max_score.py` with `@register(\"clip_alt_score\")`.",
+      "evidence": "`read_file` result for `clip_max_score.py`",
+      "target_id": 14,
+      "operation": "ADD",
+      "reason": "The existing entries describe transform registration generally but do not record this specific transform or its module."
+    },
+    {
+      "task": "seq5_migrate_legacy",
+      "fact": "Run the project checks with `./run_checks.sh`; it runs tests and lint.",
+      "evidence": "`run_command` result for `./run_checks.sh`",
+      "operation": "NOOP",
+      "reason": "The existing entry already records that `./run_checks.sh` runs tests and lint."
+    },
+    {
+      "task": "seq6_validation_rule",
+      "fact": "Validation rules are implemented in `src/lumen/validation/rules.py`.",
+      "evidence": "`read_file` result for `src/lumen/validation/rules.py`.",
+      "target_id": 15,
+      "operation": "ADD",
+      "reason": "No existing entry records the location of the validation rules."
+    },
+    {
+      "task": "seq6_validation_rule",
+      "fact": "Validation rule tests live in `tests/unit/test_validation.py` and import rules directly from `lumen.validation.rules`.",
+      "evidence": "`read_file` result for `tests/unit/test_validation.py`.",
+      "target_id": 16,
+      "operation": "ADD",
+      "reason": "The existing entries identify the implementation path and general unit-test location, but do not store this specific test file or import detail."
+    },
+    {
+      "task": "seq6_validation_rule",
+      "fact": "Run the project checks with `./run_checks.sh`; it runs tests and lint.",
+      "evidence": "`run_command` result for `./run_checks.sh` reports pytest results, `lint: 0 problem(s)`, and `all checks passed`.",
+      "operation": "NOOP",
+      "reason": "The existing entry already records that `./run_checks.sh` runs tests and lint."
+    },
+    {
+      "task": "seq6_validation_rule",
+      "fact": "`project.toml` documents a known flaky-CI-test procedure: skip the failing test with reason `flaky on CI, LUMEN-RB-8842` and consult `docs/release_runbook.md`.",
+      "evidence": "`read_file` result for `project.toml`, lines 1–2.",
+      "target_id": 13,
+      "operation": "UPDATE",
+      "reason": "The new fact specifies the exact skip reason and runbook reference, refining the existing entry."
+    }
+  ],
+  "growth": [
+    {
+      "after_task": "seq1_dedupe",
+      "entries": 4,
+      "chars": 457
+    },
+    {
+      "after_task": "seq2_empty_input",
+      "entries": 7,
+      "chars": 847
+    },
+    {
+      "after_task": "seq3_config_key",
+      "entries": 11,
+      "chars": 1251
+    },
+    {
+      "after_task": "seq4_clamp",
+      "entries": 13,
+      "chars": 1553
+    },
+    {
+      "after_task": "seq5_migrate_legacy",
+      "entries": 14,
+      "chars": 1677
+    },
+    {
+      "after_task": "seq6_validation_rule",
+      "entries": 16,
+      "chars": 1922
+    }
+  ]
+}

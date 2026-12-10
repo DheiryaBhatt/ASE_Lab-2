@@ -1,0 +1,92 @@
+{
+  "task_id": "explore_unused_stages",
+  "steps": 30,
+  "stop_reason": "max_steps",
+  "submitted": null,
+  "wall_clock_s": 114.74,
+  "peak_context_tokens": 5626,
+  "prompt_tokens": 107537,
+  "completion_tokens": 10470,
+  "cached_prompt_tokens": 65224,
+  "calls": 35,
+  "cache_hits": 0,
+  "tool_calls": 39,
+  "tool_errors": 3,
+  "policy_stats": {
+    "policy": "compaction",
+    "threshold": 6000,
+    "compactions": 5,
+    "compaction_events": [
+      {
+        "number": 1,
+        "before_step": 4,
+        "tokens_before": 6178,
+        "tokens_after": 1567,
+        "dropped_messages": 7,
+        "summary_tokens": 441,
+        "summary_ok": true
+      },
+      {
+        "number": 2,
+        "before_step": 12,
+        "tokens_before": 6488,
+        "tokens_after": 1655,
+        "dropped_messages": 16,
+        "summary_tokens": 529,
+        "summary_ok": true
+      },
+      {
+        "number": 3,
+        "before_step": 17,
+        "tokens_before": 7797,
+        "tokens_after": 1670,
+        "dropped_messages": 10,
+        "summary_tokens": 544,
+        "summary_ok": true
+      },
+      {
+        "number": 4,
+        "before_step": 20,
+        "tokens_before": 6444,
+        "tokens_after": 1712,
+        "dropped_messages": 6,
+        "summary_tokens": 586,
+        "summary_ok": true
+      },
+      {
+        "number": 5,
+        "before_step": 25,
+        "tokens_before": 7562,
+        "tokens_after": 2025,
+        "dropped_messages": 10,
+        "summary_tokens": 899,
+        "summary_ok": true
+      }
+    ],
+    "summary_fallbacks": 0,
+    "notes_reads_after_compaction": 5
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "expected_count": 12,
+    "submitted_count": 0,
+    "missing": [
+      "clip_min_amount",
+      "default_alt_count",
+      "default_fill_weight",
+      "filter_eq_score",
+      "filter_eq_weight",
+      "filter_gt_score",
+      "offset_weight",
+      "round_to_value",
+      "scale_alt_weight",
+      "scale_price"
+    ],
+    "extra": []
+  },
+  "success": false
+}

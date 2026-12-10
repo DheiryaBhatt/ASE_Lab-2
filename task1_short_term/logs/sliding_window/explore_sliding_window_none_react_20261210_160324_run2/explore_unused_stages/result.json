@@ -1,0 +1,58 @@
+{
+  "task_id": "explore_unused_stages",
+  "steps": 6,
+  "stop_reason": "submitted",
+  "submitted": [
+    "clip_min_amount",
+    "clip_max_score",
+    "default_alt_count",
+    "filter_eq_score",
+    "filter_gt_score",
+    "offset_weight",
+    "rename_score",
+    "round_to_price",
+    "scale_price",
+    "tag_price",
+    "to_text_weight"
+  ],
+  "wall_clock_s": 16.41,
+  "peak_context_tokens": 7518,
+  "prompt_tokens": 24136,
+  "completion_tokens": 940,
+  "cached_prompt_tokens": 6855,
+  "calls": 6,
+  "cache_hits": 0,
+  "tool_calls": 7,
+  "tool_errors": 0,
+  "policy_stats": {
+    "policy": "sliding_window",
+    "keep_last": 3,
+    "max_dropped_steps": 2,
+    "dropped_tokens_peak": 4283
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "precision": 0.545,
+    "recall": 0.5,
+    "f1": 0.522,
+    "expected_count": 12,
+    "submitted_count": 11,
+    "missing": [
+      "default_fill_weight",
+      "filter_eq_weight",
+      "round_to_value",
+      "scale_alt_weight",
+      "tag_amount",
+      "to_text_count"
+    ],
+    "extra": [
+      "clip_max_score",
+      "rename_score",
+      "round_to_price",
+      "tag_price",
+      "to_text_weight"
+    ]
+  },
+  "success": false
+}

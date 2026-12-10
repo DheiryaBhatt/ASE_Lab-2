@@ -1,0 +1,3 @@
+- Configuration lives in project.toml, sections [lumen.<area>] (e.g. [lumen.pipeline]). (learned in seq1_dedupe)
+- Unit tests live in tests/unit/test_<module>.py. (learned in seq1_dedupe)
+- Run the project's checks with `./run_checks.sh` from the repository root (it runs the tests without the slow ones AND the custom lint). (learned in seq4_clamp)

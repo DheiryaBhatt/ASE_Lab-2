@@ -1,0 +1,42 @@
+  run 1/3 -> task1_short_term/logs/compaction/explore_compaction_none_react_20261210_160324_run1
+    explore_legacy_untested      OK  steps=4   tokens=5956     peak_ctx=2420    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_unused_stages        FAIL steps=30  tokens=127829   peak_ctx=5967    stop=max_steps
+    explore_deprecated_api       OK  steps=4   tokens=10835    peak_ctx=5142    stop=submitted
+    explore_dead_config          OK  steps=6   tokens=15186    peak_ctx=5594    stop=submitted
+    explore_closed_todos         OK  steps=3   tokens=5581     peak_ctx=3084    stop=submitted
+    explore_name_mismatch        OK  steps=4   tokens=12179    peak_ctx=5570    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_wrong_docstrings     FAIL steps=30  tokens=98952    peak_ctx=5056    stop=max_steps
+  run 2/3 -> task1_short_term/logs/compaction/explore_compaction_none_react_20261210_160324_run2
+    explore_legacy_untested      OK  steps=4   tokens=5973     peak_ctx=2420    stop=submitted
+    explore_unused_stages        FAIL steps=30  tokens=107692   peak_ctx=5318    stop=max_steps
+    explore_deprecated_api       OK  steps=4   tokens=9644     peak_ctx=4630    stop=submitted
+    explore_dead_config          OK  steps=19  tokens=66364    peak_ctx=5578    stop=submitted
+    explore_closed_todos         OK  steps=3   tokens=5621     peak_ctx=3079    stop=submitted
+    explore_name_mismatch        OK  steps=3   tokens=6071     peak_ctx=3549    stop=submitted
+    explore_wrong_docstrings     FAIL steps=30  tokens=121870   peak_ctx=5975    stop=max_steps
+  run 3/3 -> task1_short_term/logs/compaction/explore_compaction_none_react_20261210_160324_run3
+    explore_legacy_untested      OK  steps=3   tokens=4383     peak_ctx=2425    stop=submitted
+    explore_unused_stages        FAIL steps=30  tokens=118007   peak_ctx=5626    stop=max_steps
+    explore_deprecated_api       OK  steps=4   tokens=9603     peak_ctx=4648    stop=submitted
+    explore_dead_config          OK  steps=7   tokens=20876    peak_ctx=5592    stop=submitted
+    explore_closed_todos         OK  steps=4   tokens=7843     peak_ctx=3055    stop=submitted
+    explore_name_mismatch        OK  steps=4   tokens=12169    peak_ctx=5579    stop=submitted
+    explore_wrong_docstrings     OK  steps=27  tokens=100329   peak_ctx=5966    stop=submitted
+
+{
+  "label": "explore_compaction_none_react",
+  "tasks": 7,
+  "runs": 3,
+  "rows": 21,
+  "finished": true,
+  "success_rate": 0.762,
+  "total_prompt_tokens": 816402,
+  "total_completion_tokens": 56561,
+  "mean_steps": 12.05,
+  "wall_clock_s": 927.4,
+  "calls": 295,
+  "cache_hits": 0
+}
+results: task1_short_term/results/raw/compaction.json

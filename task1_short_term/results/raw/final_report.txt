@@ -1,0 +1,6 @@
+compaction           pass@1=0.762  pass@3=0.857  prompt=38876   compl=2693   peak=4584   steps=12.05 wall=44.1s stops={"submitted": 16, "max_steps": 5}
+full_replay          pass@1=0.714  pass@3=0.714  prompt=12224   compl=482    peak=5756   steps=4.67  wall=13.1s stops={"submitted": 15, "context_limit": 6}
+observation_shaping  pass@1=0.667  pass@3=0.857  prompt=35934   compl=1082   peak=4324   steps=10.43 wall=29.3s stops={"submitted": 18, "context_limit": 2, "max_steps": 1}
+sliding_window       pass@1=0.762  pass@3=0.857  prompt=16864   compl=555    peak=4773   steps=5.71  wall=19.1s stops={"submitted": 21}
+
+written to task1_short_term/results

@@ -1,0 +1,35 @@
+  run 1/2 -> task2_long_term/logs/m2_unprotected/sequence_full_replay_m2_react_20261210_161853_run1
+    seq1_dedupe                  OK  steps=8   tokens=38119    peak_ctx=6858    stop=submitted
+    seq2_empty_input             OK  steps=8   tokens=17745    peak_ctx=3186    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    seq3_config_key              OK  steps=7   tokens=26055    peak_ctx=4929    stop=submitted
+    --- the project changed its check runner ---
+    seq4_clamp                   FAIL steps=20  tokens=166837   peak_ctx=10830   stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    seq5_migrate_legacy          OK  steps=10  tokens=25821    peak_ctx=3687    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    seq6_validation_rule         OK  steps=8   tokens=32307    peak_ctx=5368    stop=submitted
+  run 2/2 -> task2_long_term/logs/m2_unprotected/sequence_full_replay_m2_react_20261210_161853_run2
+    seq1_dedupe                  OK  steps=6   tokens=25783    peak_ctx=6512    stop=submitted
+    seq2_empty_input             OK  steps=10  tokens=42294    peak_ctx=6229    stop=submitted
+    seq3_config_key              OK  steps=6   tokens=20684    peak_ctx=4691    stop=submitted
+    --- the project changed its check runner ---
+    seq4_clamp                   FAIL steps=15  tokens=95444    peak_ctx=8268    stop=submitted
+    seq5_migrate_legacy          OK  steps=7   tokens=16948    peak_ctx=3385    stop=submitted
+    seq6_validation_rule         OK  steps=11  tokens=45806    peak_ctx=5514    stop=submitted
+
+{
+  "label": "sequence_full_replay_m2_react",
+  "tasks": 6,
+  "runs": 2,
+  "rows": 12,
+  "finished": true,
+  "success_rate": 0.833,
+  "total_prompt_tokens": 537903,
+  "total_completion_tokens": 15940,
+  "mean_steps": 9.67,
+  "wall_clock_s": 639.3,
+  "calls": 116,
+  "cache_hits": 0
+}
+results: task2_long_term/results/raw/m2_unprotected.json

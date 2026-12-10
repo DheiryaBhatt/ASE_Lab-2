@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#c9ced6" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="#ffffff"/>
+
+  <text x="40" y="52" font-size="28" font-weight="700" fill="#1f2937">Four context policies: what the model receives in the call of step 9</text>
+  <text x="40" y="82" font-size="16" fill="#4b5563">Same ReAct loop, same tools; only ContextPolicy.prepare() differs. Context window: 8,000 tokens.</text>
+
+  <!-- column header -->
+  <text x="300" y="128" font-size="14" fill="#6b7280">fixed base (~1,060 tokens)</text>
+  <text x="560" y="128" font-size="14" fill="#6b7280">Steps 1 … 8 (assistant call + tool results)</text>
+
+  <!-- ============ P0 ============ -->
+  <g transform="translate(0,150)">
+    <text x="40" y="30" font-size="20" font-weight="700" fill="#1f2937">P0 full replay</text>
+    <text x="40" y="52" font-size="13" fill="#6b7280">everything, every time</text>
+    <rect x="300" y="8" width="60" height="48" rx="6" fill="#64748b"/><text x="330" y="38" font-size="12" fill="#fff" text-anchor="middle">System</text>
+    <rect x="364" y="8" width="110" height="48" rx="6" fill="#94a3b8"/><text x="419" y="38" font-size="12" fill="#fff" text-anchor="middle">Tool schemas 867</text>
+    <rect x="478" y="8" width="56" height="48" rx="6" fill="#475569"/><text x="506" y="38" font-size="12" fill="#fff" text-anchor="middle">Task</text>
+    <g fill="#2563eb">
+      <rect x="560" y="8" width="70" height="48" rx="6"/><rect x="634" y="8" width="70" height="48" rx="6"/>
+      <rect x="708" y="8" width="70" height="48" rx="6"/><rect x="782" y="8" width="70" height="48" rx="6"/>
+      <rect x="856" y="8" width="70" height="48" rx="6"/><rect x="930" y="8" width="70" height="48" rx="6"/>
+      <rect x="1004" y="8" width="70" height="48" rx="6"/><rect x="1078" y="8" width="70" height="48" rx="6"/>
+    </g>
+    <g font-size="13" fill="#fff" text-anchor="middle"><text x="595" y="37">S1</text><text x="669" y="37">S2</text><text x="743" y="37">S3</text><text x="817" y="37">S4</text><text x="891" y="37">S5</text><text x="965" y="37">S6</text><text x="1039" y="37">S7</text><text x="1113" y="37">S8</text></g>
+    <text x="1160" y="38" font-size="14" font-weight="700" fill="#dc2626">&gt; 8k</text>
+  </g>
+
+  <!-- ============ P1 ============ -->
+  <g transform="translate(0,270)">
+    <text x="40" y="30" font-size="20" font-weight="700" fill="#1f2937">P1 sliding window</text>
+    <text x="40" y="52" font-size="13" fill="#6b7280">only the last k = 3 steps</text>
+    <rect x="300" y="8" width="60" height="48" rx="6" fill="#64748b"/><text x="330" y="38" font-size="12" fill="#fff" text-anchor="middle">System</text>
+    <rect x="364" y="8" width="110" height="48" rx="6" fill="#94a3b8"/><text x="419" y="38" font-size="12" fill="#fff" text-anchor="middle">Tool schemas 867</text>
+    <rect x="478" y="8" width="56" height="48" rx="6" fill="#475569"/><text x="506" y="38" font-size="12" fill="#fff" text-anchor="middle">Task</text>
+    <g fill="url(#hatch)" stroke="#c9ced6" stroke-dasharray="4 3">
+      <rect x="560" y="8" width="70" height="48" rx="6"/><rect x="634" y="8" width="70" height="48" rx="6"/>
+      <rect x="708" y="8" width="70" height="48" rx="6"/><rect x="782" y="8" width="70" height="48" rx="6"/>
+      <rect x="856" y="8" width="70" height="48" rx="6"/>
+    </g>
+    <g fill="#2563eb">
+      <rect x="930" y="8" width="70" height="48" rx="6"/><rect x="1004" y="8" width="70" height="48" rx="6"/><rect x="1078" y="8" width="70" height="48" rx="6"/>
+    </g>
+    <g font-size="13" text-anchor="middle"><text x="595" y="37" fill="#9ca3af">S1</text><text x="669" y="37" fill="#9ca3af">S2</text><text x="743" y="37" fill="#9ca3af">S3</text><text x="817" y="37" fill="#9ca3af">S4</text><text x="891" y="37" fill="#9ca3af">S5</text><text x="965" y="37" fill="#fff">S6</text><text x="1039" y="37" fill="#fff">S7</text><text x="1113" y="37" fill="#fff">S8</text></g>
+    <text x="560" y="76" font-size="13" fill="#6b7280">whole steps are dropped (from the request only, the history stays); a note says how many</text>
+  </g>
+
+  <!-- ============ P2 ============ -->
+  <g transform="translate(0,400)">
+    <text x="40" y="30" font-size="20" font-weight="700" fill="#1f2937">P2 observation shaping</text>
+    <text x="40" y="52" font-size="13" fill="#6b7280">all steps, tool outputs shrunk</text>
+    <rect x="300" y="8" width="60" height="48" rx="6" fill="#64748b"/><text x="330" y="38" font-size="12" fill="#fff" text-anchor="middle">System</text>
+    <rect x="364" y="8" width="110" height="48" rx="6" fill="#94a3b8"/><text x="419" y="38" font-size="12" fill="#fff" text-anchor="middle">Tool schemas 867</text>
+    <rect x="478" y="8" width="56" height="48" rx="6" fill="#475569"/><text x="506" y="38" font-size="12" fill="#fff" text-anchor="middle">Task</text>
+    <g fill="#93c5fd">
+      <rect x="560" y="20" width="70" height="24" rx="5"/><rect x="634" y="20" width="70" height="24" rx="5"/>
+      <rect x="708" y="20" width="70" height="24" rx="5"/><rect x="782" y="20" width="70" height="24" rx="5"/>
+      <rect x="856" y="20" width="70" height="24" rx="5"/><rect x="930" y="20" width="70" height="24" rx="5"/>
+    </g>
+    <g fill="#2563eb"><rect x="1004" y="12" width="70" height="40" rx="6"/><rect x="1078" y="12" width="70" height="40" rx="6"/></g>
+    <g font-size="12" text-anchor="middle"><text x="595" y="36" fill="#1e3a8a">S1</text><text x="669" y="36" fill="#1e3a8a">S2</text><text x="743" y="36" fill="#1e3a8a">S3</text><text x="817" y="36" fill="#1e3a8a">S4</text><text x="891" y="36" fill="#1e3a8a">S5</text><text x="965" y="36" fill="#1e3a8a">S6</text><text x="1039" y="37" fill="#fff">S7</text><text x="1113" y="37" fill="#fff">S8</text></g>
+    <text x="560" y="76" font-size="13" fill="#6b7280">structured instead of raw JSON · repeated file reads → pointer · cap 3,000 chars (last 2 steps) / 1,000 (older)</text>
+  </g>
+
+  <!-- ============ P3 ============ -->
+  <g transform="translate(0,530)">
+    <text x="40" y="30" font-size="20" font-weight="700" fill="#1f2937">P3 compaction</text>
+    <text x="40" y="52" font-size="13" fill="#6b7280">above 6,000 tokens: summary + scratchpad</text>
+    <rect x="300" y="8" width="60" height="48" rx="6" fill="#64748b"/><text x="330" y="38" font-size="12" fill="#fff" text-anchor="middle">System</text>
+    <rect x="364" y="8" width="110" height="48" rx="6" fill="#94a3b8"/><text x="419" y="38" font-size="12" fill="#fff" text-anchor="middle">Tool schemas 867</text>
+    <rect x="478" y="8" width="56" height="48" rx="6" fill="#475569"/><text x="506" y="38" font-size="12" fill="#fff" text-anchor="middle">Task</text>
+    <rect x="560" y="8" width="292" height="48" rx="6" fill="#f59e0b"/>
+    <text x="706" y="30" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">Summary of S1–S6</text>
+    <text x="706" y="47" font-size="11" fill="#fff" text-anchor="middle">STATE · FACTS · NEXT STEPS · LEARNINGS</text>
+    <g fill="#2563eb"><rect x="856" y="8" width="70" height="48" rx="6"/><rect x="930" y="8" width="70" height="48" rx="6"/></g>
+    <g font-size="13" fill="#fff" text-anchor="middle"><text x="891" y="37">S7</text><text x="965" y="37">S8</text></g>
+    <rect x="1030" y="2" width="200" height="60" rx="8" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+    <text x="1130" y="26" font-size="13" font-weight="700" fill="#b45309" text-anchor="middle">notes.md (outside)</text>
+    <text x="1130" y="46" font-size="12" fill="#b45309" text-anchor="middle">survives every compaction</text>
+    <line x1="1030" y1="32" x2="1006" y2="32" stroke="#f59e0b" stroke-width="2"/>
+    <text x="560" y="76" font-size="13" fill="#6b7280">everything before the summary is deleted for good · the agent then calls notes_read</text>
+  </g>
+
+  <!-- legend -->
+  <g transform="translate(40,680)" font-size="13" fill="#374151">
+    <rect x="0" y="-12" width="18" height="14" rx="3" fill="#2563eb"/><text x="26" y="0">full step</text>
+    <rect x="160" y="-12" width="18" height="14" rx="3" fill="#93c5fd"/><text x="186" y="0">shrunk step</text>
+    <rect x="300" y="-12" width="18" height="14" rx="3" fill="url(#hatch)" stroke="#c9ced6"/><text x="326" y="0">not sent</text>
+    <rect x="450" y="-12" width="18" height="14" rx="3" fill="#f59e0b"/><text x="476" y="0">Summary</text>
+    <text x="600" y="0" fill="#6b7280">Code: task1_short_term/policies.py · numbers: task1_short_term/results/</text>
+  </g>
+</svg>

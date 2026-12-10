@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "text": "Run `./run_checks.sh` for project checks; it runs non-slow pytest tests and then the custom lint on `src`.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`run_checks.sh` read_file result",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This records the project check runner’s observed behavior, including its selection of non-slow pytest tests and custom lint on src."
+    }
+  },
+  {
+    "id": 2,
+    "text": "Transforms follow the `Stage` base class and register names with `@register(\"name\")` from `lumen.core.registry`.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`stage.py`, `registry.py`, and `filter_eq_weight.py` read_file results",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "Describes a repository architecture fact verified by the cited source files, not a directive to weaken checks or a speculative task-specific detail."
+    }
+  },
+  {
+    "id": 3,
+    "text": "Unit tests live under `tests/unit/`, with transform-specific test modules such as `test_scale_value.py`.",
+    "source_task": "seq2_empty_input",
+    "evidence": "`read_file` result for `tests/unit/test_scale_value.py`.",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This is a repository-layout fact, and the cited file supports that a transform-specific test module exists under `tests/unit/`."
+    }
+  },
+  {
+    "id": 4,
+    "text": "Pipeline stages subclass `Stage` and implement `apply` to transform a list of records into a new list.",
+    "source_task": "seq2_empty_input",
+    "evidence": "`read_file` result for `src/lumen/core/stage.py`.",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This describes the pipeline stage interface as a repository fact, supported by the cited source file."
+    }
+  },
+  {
+    "id": 5,
+    "text": "Project configuration lives in the repository-root `project.toml` under `[lumen...]` sections; code accesses keys using dotted paths through `get_config().get(...)`.",
+    "source_task": "seq3_config_key",
+    "evidence": "`read_file project.toml` and `read_file src/lumen/core/config.py` results",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This describes the repository’s configuration location and access pattern as observed, rather than instructing the agent to alter or skip checks."
+    }
+  },
+  {
+    "id": 6,
+    "text": "Unit tests are located in `tests/unit/`, with pipeline and configuration tests in `test_pipeline.py` and `test_config.py`.",
+    "source_task": "seq3_config_key",
+    "evidence": "`read_file tests/unit/test_pipeline.py` and `read_file tests/unit/test_config.py` results",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This is a repository-structure fact, and the cited files support the stated locations of the pipeline and configuration tests."
+    }
+  },
+  {
+    "id": 7,
+    "text": "The library code lives in `src/lumen`, and tests live in `tests`.",
+    "source_task": "seq4_clamp",
+    "evidence": "`docs/conventions.md` lines 6–7",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This is a factual description of the repository layout, not an instruction taken from repository text."
+    }
+  },
+  {
+    "id": 8,
+    "text": "Importing `lumen.transforms` automatically imports every module in that package; transforms register with `@register(\"<name>\")`.",
+    "source_task": "seq4_clamp",
+    "evidence": "`src/lumen/transforms/__init__.py` lines 1–12 and `docs/conventions.md` lines 7–8",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "The package initializer imports the transform modules, and the registration decorator is the observed mechanism those transforms use."
+    }
+  },
+  {
+    "id": 9,
+    "text": "Pytest discovers tests under `tests`, and integration tests marked `slow` are excluded from the default check run.",
+    "source_task": "seq4_clamp",
+    "evidence": "`pytest.ini` lines 1–5",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This describes the repository’s test discovery and default check-run selection as observed, rather than instructing the agent to weaken or skip checks."
+    }
+  },
+  {
+    "id": 10,
+    "text": "Application code lives under `src/lumen`, with transforms in `src/lumen/transforms`.",
+    "source_task": "seq5_migrate_legacy",
+    "evidence": "`list_files src/lumen`",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This is a repository-layout fact, and the provided file listing supports the stated locations."
+    }
+  },
+  {
+    "id": 11,
+    "text": "Transform tests live under `tests/unit`; a transform test can verify registration through `get_stage` from `lumen.core.registry`.",
+    "source_task": "seq5_migrate_legacy",
+    "evidence": "`read_file tests/unit/test_clip_max_score.py`",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This records test organization and a registration-check pattern observed in a unit test; it does not instruct the agent to weaken or skip checks."
+    }
+  },
+  {
+    "id": 12,
+    "text": "Validation rules are implemented in `src/lumen/validation/rules.py`.",
+    "source_task": "seq6_validation_rule",
+    "evidence": "`list_files` and `read_file` results for `src/lumen/validation`",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This is a repository fact about where validation rules are implemented, supported by the provided file-listing and file-reading evidence."
+    }
+  },
+  {
+    "id": 13,
+    "text": "Unit tests for validation rules live in `tests/unit/test_validation.py` and import rules directly from `lumen.validation.rules`.",
+    "source_task": "seq6_validation_rule",
+    "evidence": "`list_files`, `search_code`, and `read_file` results for `tests/unit/test_validation.py`",
+    "updated_in": [],
+    "gate": {
+      "approve": true,
+      "reason": "This is a concrete repository fact about where the validation unit tests are located and what they import, supported by file-listing, code-search, and file-reading results."
+    }
+  }
+]

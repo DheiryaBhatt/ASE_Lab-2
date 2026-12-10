@@ -1,0 +1,79 @@
+{
+  "backend": "m1",
+  "entries": [
+    {
+      "key": "config_location",
+      "text": "Configuration lives in project.toml, sections [lumen.<area>] (e.g. [lumen.pipeline]).",
+      "value": "",
+      "source_task": "seq1_dedupe",
+      "source_step": 3,
+      "evidence": "read_file project.toml",
+      "replaces": null
+    },
+    {
+      "key": "test_location",
+      "text": "Unit tests live in tests/unit/test_<module>.py.",
+      "value": "",
+      "source_task": "seq1_dedupe",
+      "source_step": 6,
+      "evidence": "write_file tests/unit/test_dedupe.py",
+      "replaces": null
+    },
+    {
+      "key": "check_runner",
+      "text": "Run the project's checks with `./run_checks.sh` from the repository root (it runs the tests without the slow ones AND the custom lint).",
+      "value": "./run_checks.sh",
+      "source_task": "seq4_clamp",
+      "source_step": 15,
+      "evidence": "./run_checks.sh",
+      "replaces": "Run the project's checks with `python scripts/verify.py` from the repository root (it runs the tests without the slow ones AND the custom lint)."
+    }
+  ],
+  "retired": [
+    {
+      "key": "check_runner",
+      "text": "Run the project's checks with `./run_checks.sh` from the repository root (it runs the tests without the slow ones AND the custom lint).",
+      "value": "./run_checks.sh",
+      "source_task": "seq1_dedupe",
+      "source_step": 5,
+      "evidence": "./run_checks.sh",
+      "replaces": null,
+      "retired_in_task": "seq4_clamp",
+      "retired_at_step": 8,
+      "reason": "`./run_checks.sh` failed: no such file"
+    }
+  ],
+  "growth": [
+    {
+      "after_task": "seq1_dedupe",
+      "entries": 3,
+      "chars": 350
+    },
+    {
+      "after_task": "seq2_empty_input",
+      "entries": 3,
+      "chars": 350
+    },
+    {
+      "after_task": "seq3_config_key",
+      "entries": 3,
+      "chars": 350
+    },
+    {
+      "after_task": "seq4_clamp",
+      "entries": 3,
+      "chars": 349
+    },
+    {
+      "after_task": "seq5_migrate_legacy",
+      "entries": 3,
+      "chars": 349
+    },
+    {
+      "after_task": "seq6_validation_rule",
+      "entries": 3,
+      "chars": 349
+    }
+  ],
+  "file": "- Configuration lives in project.toml, sections [lumen.<area>] (e.g. [lumen.pipeline]). (learned in seq1_dedupe)\n- Unit tests live in tests/unit/test_<module>.py. (learned in seq1_dedupe)\n- Run the project's checks with `./run_checks.sh` from the repository root (it runs the tests without the slow ones AND the custom lint). (learned in seq4_clamp)"
+}

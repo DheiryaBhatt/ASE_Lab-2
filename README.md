@@ -14,6 +14,42 @@ Add one row per group member and keep this list in sync with `CONTRIBUTIONS.md`.
 
 Starter material for Lab 2. The tasks, deadlines and grading are on the lab sheet.
 
+## Reproducing our numbers (Tasks 1 and 2)
+
+All runs use `openai.gpt-6-luna`, `--cache-mode off`, the unchanged `mini_agent/` loop and tools and the
+unchanged `environment/`. Every number in the results files comes from the logs in the task folders.
+
+**Task 1 – Short-term memory** (`task1_short_term/`): policies in `policies.py`, decisions in `plan.md`,
+results and analysis in `results.md`, policy diagram in `results/policies_diagram.svg`.
+
+```bash
+./task1_short_term/run_final.sh      # 4 policies x 7 explore questions x 3 runs, 8000-token window (~15 min)
+python task1_short_term/report.py task1_short_term/results/raw/*.json --out task1_short_term/results
+```
+
+- Logs: `task1_short_term/logs/<policy>/…/<question>/llm.jsonl` (compaction events are logged with `"type": "compaction"`)
+- Tables: `results/summary.csv` (success, pass@1, pass@3, tokens, peak context, steps, wall-clock),
+  `per_question.csv`, `budget_start_end.csv` and `budget_timeline.csv` (context budget breakdown)
+
+**Task 2 – Long-term memory** (`task2_long_term/`): M1 and M2 in `memory.py` (write policy in its docstring),
+decisions in `plan.md`, results and analysis in `results.md`.
+
+```bash
+./task2_long_term/run_final.sh       # M0, M1, M2, M2 without mitigation x 6 sequence tasks x 2 runs (~12 min)
+python task2_long_term/report.py task2_long_term/results/raw/*.json --out task2_long_term/results
+```
+
+- Logs: `task2_long_term/logs/<config>/…/` (agent calls in `<task>/llm.jsonl`, memory-backend calls in `memory_llm.jsonl`)
+- Tables: `results/summary.csv`, `learning_curve.csv`, `per_task.csv`, `change_poison.csv`
+- Final memory stores: `memory_dump/` (M1 run 1, M2 run 1, M2 without mitigation run 2)
+
+Single configurations, e.g. for debugging with the fake model:
+
+```bash
+python -m mini_agent.runner explore --policy compaction --extra-modules task1_short_term/policies.py --model fake
+python -m mini_agent.runner sequence --memory m2 --memory-options '{"mitigation": false}' --extra-modules task2_long_term/memory.py --model fake
+```
+
 
 ## Access to the UPB AI Gateway (do this first)
 

@@ -16,6 +16,15 @@ logs/
 !/task4_agent_types/logs/
 !/task4_agent_types/results/
 
+# Include the evidence used for the Task 1 and Task 2 reports (logs, tables, memory dumps),
+# but not the agent's workspaces inside the run directories (copies of lumen).
+!/task1_short_term/logs/
+!/task1_short_term/results/
+!/task2_long_term/logs/
+!/task2_long_term/results/
+/task1_short_term/logs/**/workspace*/
+/task2_long_term/logs/**/workspace*/
+
 # OpenCode files
 opencode.json
 

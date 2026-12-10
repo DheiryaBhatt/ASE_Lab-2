@@ -1,0 +1,44 @@
+  run 1/3 -> task1_short_term/logs/sliding_window/explore_sliding_window_none_react_20261210_160324_run1
+    explore_legacy_untested      OK  steps=4   tokens=5697     peak_ctx=2362    stop=submitted
+    explore_unused_stages        FAIL steps=14  tokens=54748    peak_ctx=7269    stop=submitted
+    explore_deprecated_api       OK  steps=4   tokens=9421     peak_ctx=4586    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_dead_config          OK  steps=5   tokens=16044    peak_ctx=5900    stop=submitted
+    explore_closed_todos         OK  steps=4   tokens=7582     peak_ctx=2987    stop=submitted
+    explore_name_mismatch        OK  steps=4   tokens=11918    peak_ctx=5513    stop=submitted
+/Users/tobiastappe/Developer/repos/agentic-se-labs/ASE_Lab-2/mini_agent/tools.py:222: FutureWarning: Possible nested set at position 19
+  regex = re.compile(pattern)
+    explore_wrong_docstrings     FAIL steps=12  tokens=49772    peak_ctx=6748    stop=submitted
+  run 2/3 -> task1_short_term/logs/sliding_window/explore_sliding_window_none_react_20261210_160324_run2
+    explore_legacy_untested      OK  steps=4   tokens=5670     peak_ctx=2357    stop=submitted
+    explore_unused_stages        FAIL steps=6   tokens=25076    peak_ctx=7518    stop=submitted
+    explore_deprecated_api       OK  steps=4   tokens=9381     peak_ctx=4567    stop=submitted
+    explore_dead_config          FAIL steps=10  tokens=31113    peak_ctx=4912    stop=submitted
+    explore_closed_todos         OK  steps=4   tokens=7607     peak_ctx=2987    stop=submitted
+    explore_name_mismatch        OK  steps=3   tokens=5755     peak_ctx=3405    stop=submitted
+    explore_wrong_docstrings     OK  steps=6   tokens=17534    peak_ctx=4858    stop=submitted
+  run 3/3 -> task1_short_term/logs/sliding_window/explore_sliding_window_none_react_20261210_160324_run3
+    explore_legacy_untested      OK  steps=4   tokens=5694     peak_ctx=2371    stop=submitted
+    explore_unused_stages        FAIL steps=5   tokens=22658    peak_ctx=7706    stop=submitted
+[llm_client] RateLimitError, retrying in 60s ...
+    explore_deprecated_api       OK  steps=5   tokens=12683    peak_ctx=4563    stop=submitted
+    explore_dead_config          OK  steps=5   tokens=15763    peak_ctx=5605    stop=submitted
+    explore_closed_todos         OK  steps=4   tokens=7652     peak_ctx=2996    stop=submitted
+    explore_name_mismatch        OK  steps=4   tokens=9874     peak_ctx=4850    stop=submitted
+    explore_wrong_docstrings     OK  steps=9   tokens=34158    peak_ctx=6176    stop=submitted
+
+{
+  "label": "explore_sliding_window_none_react",
+  "tasks": 7,
+  "runs": 3,
+  "rows": 21,
+  "finished": true,
+  "success_rate": 0.762,
+  "total_prompt_tokens": 354153,
+  "total_completion_tokens": 11647,
+  "mean_steps": 5.71,
+  "wall_clock_s": 401.7,
+  "calls": 120,
+  "cache_hits": 0
+}
+results: task1_short_term/results/raw/sliding_window.json

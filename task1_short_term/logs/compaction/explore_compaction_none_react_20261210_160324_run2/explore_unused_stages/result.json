@@ -1,0 +1,110 @@
+{
+  "task_id": "explore_unused_stages",
+  "steps": 30,
+  "stop_reason": "max_steps",
+  "submitted": null,
+  "wall_clock_s": 112.07,
+  "peak_context_tokens": 5318,
+  "prompt_tokens": 99867,
+  "completion_tokens": 7825,
+  "cached_prompt_tokens": 47429,
+  "calls": 37,
+  "cache_hits": 0,
+  "tool_calls": 33,
+  "tool_errors": 3,
+  "policy_stats": {
+    "policy": "compaction",
+    "threshold": 6000,
+    "compactions": 7,
+    "compaction_events": [
+      {
+        "number": 1,
+        "before_step": 4,
+        "tokens_before": 6101,
+        "tokens_after": 1484,
+        "dropped_messages": 7,
+        "summary_tokens": 358,
+        "summary_ok": true
+      },
+      {
+        "number": 2,
+        "before_step": 9,
+        "tokens_before": 8361,
+        "tokens_after": 1611,
+        "dropped_messages": 12,
+        "summary_tokens": 485,
+        "summary_ok": true
+      },
+      {
+        "number": 3,
+        "before_step": 13,
+        "tokens_before": 6060,
+        "tokens_after": 1584,
+        "dropped_messages": 8,
+        "summary_tokens": 458,
+        "summary_ok": true
+      },
+      {
+        "number": 4,
+        "before_step": 18,
+        "tokens_before": 6682,
+        "tokens_after": 1712,
+        "dropped_messages": 10,
+        "summary_tokens": 586,
+        "summary_ok": true
+      },
+      {
+        "number": 5,
+        "before_step": 21,
+        "tokens_before": 6614,
+        "tokens_after": 1668,
+        "dropped_messages": 6,
+        "summary_tokens": 542,
+        "summary_ok": true
+      },
+      {
+        "number": 6,
+        "before_step": 25,
+        "tokens_before": 6982,
+        "tokens_after": 1687,
+        "dropped_messages": 8,
+        "summary_tokens": 561,
+        "summary_ok": true
+      },
+      {
+        "number": 7,
+        "before_step": 28,
+        "tokens_before": 6385,
+        "tokens_after": 1696,
+        "dropped_messages": 6,
+        "summary_tokens": 570,
+        "summary_ok": true
+      }
+    ],
+    "summary_fallbacks": 0,
+    "notes_reads_after_compaction": 7
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "expected_count": 12,
+    "submitted_count": 0,
+    "missing": [
+      "clip_min_amount",
+      "default_alt_count",
+      "default_fill_weight",
+      "filter_eq_score",
+      "filter_eq_weight",
+      "filter_gt_score",
+      "offset_weight",
+      "round_to_value",
+      "scale_alt_weight",
+      "scale_price"
+    ],
+    "extra": []
+  },
+  "success": false
+}

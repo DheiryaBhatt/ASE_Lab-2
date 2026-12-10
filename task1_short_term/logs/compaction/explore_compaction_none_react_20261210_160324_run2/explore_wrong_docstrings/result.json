@@ -1,0 +1,96 @@
+{
+  "task_id": "explore_wrong_docstrings",
+  "steps": 30,
+  "stop_reason": "max_steps",
+  "submitted": null,
+  "wall_clock_s": 90.66,
+  "peak_context_tokens": 5975,
+  "prompt_tokens": 115065,
+  "completion_tokens": 6805,
+  "cached_prompt_tokens": 52167,
+  "calls": 36,
+  "cache_hits": 0,
+  "tool_calls": 83,
+  "tool_errors": 1,
+  "policy_stats": {
+    "policy": "compaction",
+    "threshold": 6000,
+    "compactions": 6,
+    "compaction_events": [
+      {
+        "number": 1,
+        "before_step": 7,
+        "tokens_before": 6233,
+        "tokens_after": 1387,
+        "dropped_messages": 12,
+        "summary_tokens": 252,
+        "summary_ok": true
+      },
+      {
+        "number": 2,
+        "before_step": 12,
+        "tokens_before": 7717,
+        "tokens_after": 1511,
+        "dropped_messages": 14,
+        "summary_tokens": 376,
+        "summary_ok": true
+      },
+      {
+        "number": 3,
+        "before_step": 16,
+        "tokens_before": 8030,
+        "tokens_after": 1486,
+        "dropped_messages": 21,
+        "summary_tokens": 351,
+        "summary_ok": true
+      },
+      {
+        "number": 4,
+        "before_step": 20,
+        "tokens_before": 8724,
+        "tokens_after": 1574,
+        "dropped_messages": 22,
+        "summary_tokens": 439,
+        "summary_ok": true
+      },
+      {
+        "number": 5,
+        "before_step": 23,
+        "tokens_before": 9069,
+        "tokens_after": 1608,
+        "dropped_messages": 20,
+        "summary_tokens": 473,
+        "summary_ok": true
+      },
+      {
+        "number": 6,
+        "before_step": 27,
+        "tokens_before": 7881,
+        "tokens_after": 1666,
+        "dropped_messages": 16,
+        "summary_tokens": 531,
+        "summary_ok": true
+      }
+    ],
+    "summary_fallbacks": 0,
+    "notes_reads_after_compaction": 6
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "expected_count": 5,
+    "submitted_count": 0,
+    "missing": [
+      "src/lumen/transforms/clip_min_amount.py",
+      "src/lumen/transforms/default_fill_weight.py",
+      "src/lumen/transforms/round_to_count.py",
+      "src/lumen/transforms/to_text_amount.py",
+      "src/lumen/transforms/to_text_count.py"
+    ],
+    "extra": []
+  },
+  "success": false
+}

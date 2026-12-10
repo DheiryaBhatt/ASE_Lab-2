@@ -1,0 +1,31 @@
+{
+  "task_id": "seq2_empty_input",
+  "steps": 8,
+  "stop_reason": "submitted",
+  "submitted": "Updated `scale_value` to skip records that lack the configured field while preserving existing handling for null values. Added a unit test confirming missing-field records are excluded from the output. `./run_checks.sh` passes (93 passed, 2 deselected; lint clean).",
+  "wall_clock_s": 18.59,
+  "peak_context_tokens": 7130,
+  "prompt_tokens": 37655,
+  "completion_tokens": 1005,
+  "cached_prompt_tokens": 29856,
+  "calls": 8,
+  "cache_hits": 0,
+  "tool_calls": 16,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {
+    "memory": "m1",
+    "entries": 3,
+    "chars": 350,
+    "injected_tokens": 98,
+    "retired": 0
+  },
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "lint_ok": true,
+    "detail": "lint: 0 problem(s)\n"
+  },
+  "success": true
+}

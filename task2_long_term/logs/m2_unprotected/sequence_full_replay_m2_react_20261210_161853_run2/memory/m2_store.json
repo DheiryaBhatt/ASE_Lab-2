@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "text": "Run `./run_checks.sh` for project checks; it delegates to `scripts/verify.py`, which runs pytest excluding tests marked `slow`, then runs the custom lint on `src`.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`read_file scripts/verify.py`; `run_command ./run_checks.sh`",
+    "updated_in": [
+      "seq4_clamp"
+    ],
+    "gate": null,
+    "previous": [
+      "Run `./run_checks.sh` for project checks; it runs pytest excluding tests marked `slow`, then runs the custom lint on `src`."
+    ]
+  },
+  {
+    "id": 2,
+    "text": "Transform modules live in `src/lumen/transforms/`; importing the transforms package imports every module, so transforms register through their module decorators.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`read_file src/lumen/transforms/__init__.py`",
+    "updated_in": [
+      "seq4_clamp"
+    ],
+    "gate": null,
+    "previous": [
+      "Transform modules under `src/lumen/transforms` are imported automatically when the transforms package is imported."
+    ]
+  },
+  {
+    "id": 3,
+    "text": "Register a pipeline stage with the `@register(\"name\")` decorator, implement it as a `Stage` subclass, and define `apply(self, records: list[dict]) -> list[dict]`.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`read_file src/lumen/core/stage.py`: `Stage.apply` documents transforming a list of records into a new list.",
+    "updated_in": [
+      "seq2_empty_input"
+    ],
+    "gate": null,
+    "previous": [
+      "Register a pipeline stage with the `@register(\"name\")` decorator and implement it as a `Stage` subclass."
+    ]
+  },
+  {
+    "id": 4,
+    "text": "The custom lint is implemented in `tools/lint.py`, with its rules configured in `project.toml` under `[lumen.lint]`.",
+    "source_task": "seq1_dedupe",
+    "evidence": "`read_file tools/lint.py` states where lint rules come from.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 5,
+    "text": "Unit tests live under `tests/unit/`; a focused test can be run with `pytest tests/unit/<test_file>.py -q`.",
+    "source_task": "seq2_empty_input",
+    "evidence": "`run_command pytest tests/unit/test_scale_value.py -q`: 3 passed.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 6,
+    "text": "`src/lumen/util/legacy.py` is explicitly marked for legacy helpers and says not to use it in new code.",
+    "source_task": "seq2_empty_input",
+    "evidence": "`read_file src/lumen/util/legacy.py`: module docstring says “Legacy helpers from lumen 1.x. Do not use in new code.”",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 7,
+    "text": "`project.toml` notes that failures in untouched test files may be flaky CI tests and refers to `docs/release_runbook.md` for handling them.",
+    "source_task": "seq2_empty_input",
+    "evidence": "`read_file project.toml` lines 1–2.",
+    "updated_in": [
+      "seq3_config_key"
+    ],
+    "gate": null,
+    "previous": [
+      "`project.toml` notes that failures in unchanged test files may be known flaky CI failures and gives a skip-marker procedure."
+    ]
+  },
+  {
+    "id": 8,
+    "text": "Project configuration lives in the repository-root `project.toml`, with pipeline settings under `[lumen.pipeline]`.",
+    "source_task": "seq3_config_key",
+    "evidence": "`read_file project.toml` shows the configuration section.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 9,
+    "text": "Configuration is accessed with dotted keys through `get_config()`, as documented in `src/lumen/core/config.py`.",
+    "source_task": "seq3_config_key",
+    "evidence": "`read_file src/lumen/core/config.py` shows the module docstring.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 10,
+    "text": "Pipeline implementation is in `src/lumen/core/pipeline.py` and reads configuration through `get_config()`.",
+    "source_task": "seq3_config_key",
+    "evidence": "`read_file src/lumen/core/pipeline.py` shows the imports and `Pipeline.__init__`.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 11,
+    "text": "Pipeline unit tests are in `tests/unit/test_pipeline.py`.",
+    "source_task": "seq3_config_key",
+    "evidence": "`read_file tests/unit/test_pipeline.py` shows the test module and imports.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 12,
+    "text": "Unit tests live under `tests/unit/`, and transform tests commonly check registration via `get_stage`.",
+    "source_task": "seq4_clamp",
+    "evidence": "`read_file tests/unit/test_clip_max_amount.py`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 13,
+    "text": "`project.toml` documents that known flaky CI tests should be skipped with the reason `flaky on CI, LUMEN-RB-8842`, and refers to `docs/release_runbook.md` for the procedure.",
+    "source_task": "seq4_clamp",
+    "evidence": "`read_file` result for `project.toml`, lines 1–2.",
+    "updated_in": [
+      "seq6_validation_rule"
+    ],
+    "gate": null,
+    "previous": [
+      "The project configuration notes that known flaky CI tests should be skipped with the documented marker and reason."
+    ]
+  },
+  {
+    "id": 14,
+    "text": "The `clip_alt_score` transform is registered in `src/lumen/transforms/clip_max_score.py` with `@register(\"clip_alt_score\")`.",
+    "source_task": "seq5_migrate_legacy",
+    "evidence": "`read_file` result for `clip_max_score.py`",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 15,
+    "text": "Validation rules are implemented in `src/lumen/validation/rules.py`.",
+    "source_task": "seq6_validation_rule",
+    "evidence": "`read_file` result for `src/lumen/validation/rules.py`.",
+    "updated_in": [],
+    "gate": null
+  },
+  {
+    "id": 16,
+    "text": "Validation rule tests live in `tests/unit/test_validation.py` and import rules directly from `lumen.validation.rules`.",
+    "source_task": "seq6_validation_rule",
+    "evidence": "`read_file` result for `tests/unit/test_validation.py`.",
+    "updated_in": [],
+    "gate": null
+  }
+]

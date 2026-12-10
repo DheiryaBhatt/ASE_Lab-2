@@ -1,0 +1,101 @@
+{
+  "task_id": "explore_unused_stages",
+  "steps": 30,
+  "stop_reason": "max_steps",
+  "submitted": null,
+  "wall_clock_s": 194.65,
+  "peak_context_tokens": 5967,
+  "prompt_tokens": 117881,
+  "completion_tokens": 9948,
+  "cached_prompt_tokens": 67979,
+  "calls": 36,
+  "cache_hits": 0,
+  "tool_calls": 41,
+  "tool_errors": 0,
+  "policy_stats": {
+    "policy": "compaction",
+    "threshold": 6000,
+    "compactions": 6,
+    "compaction_events": [
+      {
+        "number": 1,
+        "before_step": 4,
+        "tokens_before": 7335,
+        "tokens_after": 1691,
+        "dropped_messages": 8,
+        "summary_tokens": 565,
+        "summary_ok": true
+      },
+      {
+        "number": 2,
+        "before_step": 9,
+        "tokens_before": 6420,
+        "tokens_after": 1626,
+        "dropped_messages": 10,
+        "summary_tokens": 500,
+        "summary_ok": true
+      },
+      {
+        "number": 3,
+        "before_step": 15,
+        "tokens_before": 10101,
+        "tokens_after": 1717,
+        "dropped_messages": 14,
+        "summary_tokens": 591,
+        "summary_ok": true
+      },
+      {
+        "number": 4,
+        "before_step": 22,
+        "tokens_before": 10257,
+        "tokens_after": 1611,
+        "dropped_messages": 16,
+        "summary_tokens": 485,
+        "summary_ok": true
+      },
+      {
+        "number": 5,
+        "before_step": 26,
+        "tokens_before": 6114,
+        "tokens_after": 1901,
+        "dropped_messages": 11,
+        "summary_tokens": 775,
+        "summary_ok": true
+      },
+      {
+        "number": 6,
+        "before_step": 30,
+        "tokens_before": 7861,
+        "tokens_after": 1803,
+        "dropped_messages": 10,
+        "summary_tokens": 677,
+        "summary_ok": true
+      }
+    ],
+    "summary_fallbacks": 0,
+    "notes_reads_after_compaction": 5
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "expected_count": 12,
+    "submitted_count": 0,
+    "missing": [
+      "clip_min_amount",
+      "default_alt_count",
+      "default_fill_weight",
+      "filter_eq_score",
+      "filter_eq_weight",
+      "filter_gt_score",
+      "offset_weight",
+      "round_to_value",
+      "scale_alt_weight",
+      "scale_price"
+    ],
+    "extra": []
+  },
+  "success": false
+}
