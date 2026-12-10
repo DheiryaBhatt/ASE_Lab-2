@@ -1,0 +1,29 @@
+{
+  "task_id": "bench04_thousands_sep",
+  "steps": 9,
+  "stop_reason": "submitted",
+  "submitted": "Updated `to_cents()` to identify the final `.` or `,` as the decimal separator before removing earlier thousands separators. This correctly parses values such as `1.234,56 EUR` as 123456 cents while preserving small-amount parsing. `./run_checks.sh` passes (90 passed, 2 deselected; lint clean).",
+  "wall_clock_s": 22.36,
+  "peak_context_tokens": 4394,
+  "prompt_tokens": 28879,
+  "completion_tokens": 1603,
+  "cached_prompt_tokens": 23986,
+  "calls": 9,
+  "cache_hits": 0,
+  "tool_calls": 12,
+  "tool_errors": 3,
+  "policy_stats": {
+    "routing": {
+      "model": "openai.gpt-6-luna",
+      "reason": "issue-only -> strong"
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.12s\n"
+  },
+  "success": true
+}

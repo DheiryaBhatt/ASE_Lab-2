@@ -1,0 +1,67 @@
+{
+  "task_id": "bench10_deprecated_decorator",
+  "steps": 38,
+  "stop_reason": "token_budget",
+  "submitted": null,
+  "wall_clock_s": 211.03,
+  "peak_context_tokens": 20869,
+  "prompt_tokens": 413484,
+  "completion_tokens": 3582,
+  "cached_prompt_tokens": 366336,
+  "calls": 37,
+  "cache_hits": 0,
+  "tool_calls": 53,
+  "tool_errors": 0,
+  "policy_stats": {
+    "retry": {
+      "mode": "same_context",
+      "attempts_allowed": 3,
+      "attempts_used": 3,
+      "solved_on_attempt": null,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": false,
+          "stop_reason": "submitted",
+          "steps": 17,
+          "wall_clock_s": 160.19,
+          "calls": 17,
+          "prompt_tokens": 85890,
+          "cached_prompt_tokens": 76672,
+          "completion_tokens": 1613
+        },
+        {
+          "attempt": 2,
+          "success": false,
+          "stop_reason": "submitted",
+          "steps": 11,
+          "wall_clock_s": 33.61,
+          "calls": 11,
+          "prompt_tokens": 150407,
+          "cached_prompt_tokens": 133632,
+          "completion_tokens": 1393
+        },
+        {
+          "attempt": 3,
+          "success": false,
+          "stop_reason": "token_budget",
+          "steps": 10,
+          "wall_clock_s": 17.23,
+          "calls": 9,
+          "prompt_tokens": 177187,
+          "cached_prompt_tokens": 156032,
+          "completion_tokens": 576
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": true,
+    "detail": "URES ===================================\n______________ test_deprecated_functions_still_return_their_value ______________\n\n    def test_deprecated_functions_still_return_their_value():\n>       assert coerce({\"a\": 1}) == {\"a\": \"1\"}\nE       AssertionError: assert None == {'a': '1'}\nE        +  where None = coerce({'a': 1})\n\ntests/hidden/test_bench10_deprecated_decorator.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/hidden/test_bench10_deprecated_decorator.py::test_deprecated_functions_still_return_their_value\n1 failed in 0.01s\n"
+  },
+  "success": false
+}

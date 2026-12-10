@@ -22,6 +22,10 @@ logs/
 !/task1_short_term/results/
 !/task2_long_term/logs/
 !/task2_long_term/results/
+# Task 3 evidence
+!/task3_economics/logs/
+!/task3_economics/results/
+/task3_economics/logs/**/workspace*/
 /task1_short_term/logs/**/workspace*/
 /task2_long_term/logs/**/workspace*/
 

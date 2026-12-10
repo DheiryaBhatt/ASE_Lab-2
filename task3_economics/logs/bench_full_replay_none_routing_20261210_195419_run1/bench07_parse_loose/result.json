@@ -1,0 +1,29 @@
+{
+  "task_id": "bench07_parse_loose",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `parse_loose` in `src/lumen/util/dates.py` to pass the parsed German-format month and day to `date` in the correct order. Project checks pass: 90 tests passed, 2 deselected, and lint reports 0 problems.",
+  "wall_clock_s": 11.77,
+  "peak_context_tokens": 4077,
+  "prompt_tokens": 19719,
+  "completion_tokens": 414,
+  "cached_prompt_tokens": 15192,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 10,
+  "tool_errors": 0,
+  "policy_stats": {
+    "routing": {
+      "model": "openai.gpt-6-luna",
+      "reason": "issue-only -> strong"
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.15s\n"
+  },
+  "success": true
+}

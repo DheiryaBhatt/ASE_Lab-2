@@ -1,0 +1,67 @@
+{
+  "task_id": "bench10_deprecated_decorator",
+  "steps": 49,
+  "stop_reason": "token_budget",
+  "submitted": null,
+  "wall_clock_s": 86.15,
+  "peak_context_tokens": 0,
+  "prompt_tokens": 404670,
+  "completion_tokens": 2470,
+  "cached_prompt_tokens": 375808,
+  "calls": 47,
+  "cache_hits": 0,
+  "tool_calls": 49,
+  "tool_errors": 3,
+  "policy_stats": {
+    "retry": {
+      "mode": "same_context",
+      "attempts_allowed": 3,
+      "attempts_used": 3,
+      "solved_on_attempt": null,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": false,
+          "stop_reason": "max_steps",
+          "steps": 30,
+          "wall_clock_s": 44.11,
+          "calls": 30,
+          "prompt_tokens": 169466,
+          "cached_prompt_tokens": 158976,
+          "completion_tokens": 951
+        },
+        {
+          "attempt": 2,
+          "success": false,
+          "stop_reason": "token_budget",
+          "steps": 18,
+          "wall_clock_s": 42.04,
+          "calls": 17,
+          "prompt_tokens": 235204,
+          "cached_prompt_tokens": 216832,
+          "completion_tokens": 1519
+        },
+        {
+          "attempt": 3,
+          "success": false,
+          "stop_reason": "token_budget",
+          "steps": 1,
+          "wall_clock_s": 0.0,
+          "calls": 0,
+          "prompt_tokens": 0,
+          "cached_prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": false,
+    "detail": "URES ===================================\n______________ test_deprecated_functions_still_return_their_value ______________\n\n    def test_deprecated_functions_still_return_their_value():\n>       assert coerce({\"a\": 1}) == {\"a\": \"1\"}\nE       AssertionError: assert None == {'a': '1'}\nE        +  where None = coerce({'a': 1})\n\ntests/hidden/test_bench10_deprecated_decorator.py:6: AssertionError\n=========================== short test summary info ============================\nFAILED tests/hidden/test_bench10_deprecated_decorator.py::test_deprecated_functions_still_return_their_value\n1 failed in 0.01s\n"
+  },
+  "success": false
+}

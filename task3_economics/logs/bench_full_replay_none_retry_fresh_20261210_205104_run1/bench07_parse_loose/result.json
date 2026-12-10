@@ -1,0 +1,45 @@
+{
+  "task_id": "bench07_parse_loose",
+  "steps": 6,
+  "stop_reason": "submitted",
+  "submitted": "Fixed the date parsing in `parse_loose` function in `src/lumen/util/dates.py` to correctly interpret German format (DD.MM.YYYY) by adjusting the order of arguments in the `date` constructor.",
+  "wall_clock_s": 12.14,
+  "peak_context_tokens": 3161,
+  "prompt_tokens": 10159,
+  "completion_tokens": 394,
+  "cached_prompt_tokens": 6656,
+  "calls": 6,
+  "cache_hits": 0,
+  "tool_calls": 6,
+  "tool_errors": 0,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 1,
+      "solved_on_attempt": 1,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 6,
+          "wall_clock_s": 12.14,
+          "calls": 6,
+          "prompt_tokens": 10159,
+          "cached_prompt_tokens": 6656,
+          "completion_tokens": 394
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

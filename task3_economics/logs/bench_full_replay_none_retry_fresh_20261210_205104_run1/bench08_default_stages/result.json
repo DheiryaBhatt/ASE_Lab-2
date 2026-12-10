@@ -1,0 +1,47 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 12,
+  "stop_reason": "submitted",
+  "submitted": [
+    "Changed the key in Pipeline class from 'pipeline.default_stage' to 'pipeline.default_stages' to fix the issue of default stages not being recognized."
+  ],
+  "wall_clock_s": 18.51,
+  "peak_context_tokens": 4453,
+  "prompt_tokens": 28362,
+  "completion_tokens": 464,
+  "cached_prompt_tokens": 23296,
+  "calls": 12,
+  "cache_hits": 0,
+  "tool_calls": 12,
+  "tool_errors": 1,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 1,
+      "solved_on_attempt": 1,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 12,
+          "wall_clock_s": 18.51,
+          "calls": 12,
+          "prompt_tokens": 28362,
+          "cached_prompt_tokens": 23296,
+          "completion_tokens": 464
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

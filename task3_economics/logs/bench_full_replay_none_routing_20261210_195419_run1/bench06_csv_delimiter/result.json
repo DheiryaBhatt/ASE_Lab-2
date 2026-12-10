@@ -1,0 +1,29 @@
+{
+  "task_id": "bench06_csv_delimiter",
+  "steps": 6,
+  "stop_reason": "submitted",
+  "submitted": "Fixed CsvSource delimiter selection: an explicit delimiter is now used directly, while the project configuration is consulted only when delimiter is None. Verified with ./run_checks.sh (90 passed, 2 deselected; lint passed).",
+  "wall_clock_s": 11.94,
+  "peak_context_tokens": 4716,
+  "prompt_tokens": 19226,
+  "completion_tokens": 525,
+  "cached_prompt_tokens": 14048,
+  "calls": 6,
+  "cache_hits": 0,
+  "tool_calls": 11,
+  "tool_errors": 0,
+  "policy_stats": {
+    "routing": {
+      "model": "openai.gpt-6-luna",
+      "reason": "issue-only -> strong"
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.12s\n"
+  },
+  "success": true
+}

@@ -1,0 +1,45 @@
+{
+  "task_id": "bench09_project_root",
+  "steps": 10,
+  "stop_reason": "submitted",
+  "submitted": "Updated the configuration loading logic in src/lumen/core/config.py to correctly check for project.toml instead of pyproject.toml.",
+  "wall_clock_s": 12.99,
+  "peak_context_tokens": 4088,
+  "prompt_tokens": 27248,
+  "completion_tokens": 421,
+  "cached_prompt_tokens": 22528,
+  "calls": 10,
+  "cache_hits": 0,
+  "tool_calls": 10,
+  "tool_errors": 0,
+  "policy_stats": {
+    "retry": {
+      "mode": "same_context",
+      "attempts_allowed": 3,
+      "attempts_used": 1,
+      "solved_on_attempt": 1,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 10,
+          "wall_clock_s": 12.99,
+          "calls": 10,
+          "prompt_tokens": 27248,
+          "cached_prompt_tokens": 22528,
+          "completion_tokens": 421
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

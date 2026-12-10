@@ -1,0 +1,24 @@
+{
+  "task_id": "bench06_csv_delimiter",
+  "steps": 6,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `CsvSource` delimiter selection in `src/lumen/io_/csv_source.py`: an explicitly supplied delimiter is now used directly, while `None` falls back to the configured delimiter. Verified with `./run_checks.sh` (90 passed, 2 deselected; lint passed).",
+  "wall_clock_s": 15.09,
+  "peak_context_tokens": 5161,
+  "prompt_tokens": 20978,
+  "completion_tokens": 603,
+  "cached_prompt_tokens": 15329,
+  "calls": 6,
+  "cache_hits": 0,
+  "tool_calls": 13,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.08s\n"
+  },
+  "success": true
+}

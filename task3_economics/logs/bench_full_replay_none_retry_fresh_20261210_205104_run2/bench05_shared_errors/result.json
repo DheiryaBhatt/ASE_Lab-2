@@ -1,0 +1,67 @@
+{
+  "task_id": "bench05_shared_errors",
+  "steps": 58,
+  "stop_reason": "token_budget",
+  "submitted": null,
+  "wall_clock_s": 100.84,
+  "peak_context_tokens": 21902,
+  "prompt_tokens": 415439,
+  "completion_tokens": 2080,
+  "cached_prompt_tokens": 378624,
+  "calls": 57,
+  "cache_hits": 0,
+  "tool_calls": 59,
+  "tool_errors": 5,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 3,
+      "solved_on_attempt": null,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": false,
+          "stop_reason": "submitted",
+          "steps": 15,
+          "wall_clock_s": 21.27,
+          "calls": 15,
+          "prompt_tokens": 65040,
+          "cached_prompt_tokens": 56064,
+          "completion_tokens": 582
+        },
+        {
+          "attempt": 2,
+          "success": false,
+          "stop_reason": "submitted",
+          "steps": 13,
+          "wall_clock_s": 17.82,
+          "calls": 13,
+          "prompt_tokens": 27933,
+          "cached_prompt_tokens": 23808,
+          "completion_tokens": 359
+        },
+        {
+          "attempt": 3,
+          "success": false,
+          "stop_reason": "token_budget",
+          "steps": 30,
+          "wall_clock_s": 61.75,
+          "calls": 29,
+          "prompt_tokens": 322466,
+          "cached_prompt_tokens": 298752,
+          "completion_tokens": 1139
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": false,
+    "detail": "n.core.errors import LumenError\nsrc/lumen/__init__.py:3: in <module>\n    from lumen.core.pipeline import Pipeline\nE     File \"/home/bhatt/ASE_Lab-2/runs/bench_full_replay_none_retry_fresh_20261210_205104_run2/workspace_bench05_shared_errors/src/lumen/core/pipeline.py\", line 17\nE       14 |     def clear_errors(self):\nE                ^^^\nE   SyntaxError: invalid syntax\n=========================== short test summary info ============================\nERROR tests/hidden/test_bench05_shared_errors.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.06s\n"
+  },
+  "success": false
+}

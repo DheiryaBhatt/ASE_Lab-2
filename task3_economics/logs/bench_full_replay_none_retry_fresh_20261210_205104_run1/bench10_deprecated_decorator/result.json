@@ -1,0 +1,45 @@
+{
+  "task_id": "bench10_deprecated_decorator",
+  "steps": 11,
+  "stop_reason": "submitted",
+  "submitted": "The `@deprecated` decorator was modified to return the result of the decorated function, resolving the issue of transforms returning None.",
+  "wall_clock_s": 23.16,
+  "peak_context_tokens": 6808,
+  "prompt_tokens": 42399,
+  "completion_tokens": 630,
+  "cached_prompt_tokens": 34944,
+  "calls": 11,
+  "cache_hits": 0,
+  "tool_calls": 11,
+  "tool_errors": 0,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 1,
+      "solved_on_attempt": 1,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 11,
+          "wall_clock_s": 23.16,
+          "calls": 11,
+          "prompt_tokens": 42399,
+          "cached_prompt_tokens": 34944,
+          "completion_tokens": 630
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

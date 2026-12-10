@@ -1,0 +1,1 @@
+The money helper function 'to_cents' parses monetary values and returns an integer cent value. However, the function does not seem to have explicit checks or handling for negative amounts.

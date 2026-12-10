@@ -1,0 +1,29 @@
+{
+  "task_id": "bench02_validation_index",
+  "steps": 19,
+  "stop_reason": "submitted",
+  "submitted": "Validation error messages have been corrected to report the proper record numbers, aligning with zero-based indexing.",
+  "wall_clock_s": 41.54,
+  "peak_context_tokens": 5628,
+  "prompt_tokens": 56586,
+  "completion_tokens": 1214,
+  "cached_prompt_tokens": 50048,
+  "calls": 19,
+  "cache_hits": 0,
+  "tool_calls": 21,
+  "tool_errors": 4,
+  "policy_stats": {
+    "routing": {
+      "model": "openai.gpt-4o-mini",
+      "reason": "failing-test -> cheap"
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.12s\n"
+  },
+  "success": true
+}

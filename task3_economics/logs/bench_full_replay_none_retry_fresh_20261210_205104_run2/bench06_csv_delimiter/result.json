@@ -1,0 +1,47 @@
+{
+  "task_id": "bench06_csv_delimiter",
+  "steps": 5,
+  "stop_reason": "submitted",
+  "submitted": [
+    "Fixed the delimiter issue in CsvSource by updating the initialization logic to prioritize the provided delimiter argument over the project configuration."
+  ],
+  "wall_clock_s": 6.91,
+  "peak_context_tokens": 3168,
+  "prompt_tokens": 8674,
+  "completion_tokens": 170,
+  "cached_prompt_tokens": 5120,
+  "calls": 5,
+  "cache_hits": 0,
+  "tool_calls": 5,
+  "tool_errors": 0,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 1,
+      "solved_on_attempt": 1,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 5,
+          "wall_clock_s": 6.91,
+          "calls": 5,
+          "prompt_tokens": 8674,
+          "cached_prompt_tokens": 5120,
+          "completion_tokens": 170
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

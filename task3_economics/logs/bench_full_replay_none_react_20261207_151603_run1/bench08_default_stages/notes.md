@@ -1,0 +1,1 @@
+Fixed the default stages issue in the Pipeline class by updating the key used to retrieve default stages from the configuration file. Changed from `pipeline.default_stage` to `lumen.pipeline.default_stages` in `src/lumen/core/pipeline.py`. Verified that all tests passed after the change.

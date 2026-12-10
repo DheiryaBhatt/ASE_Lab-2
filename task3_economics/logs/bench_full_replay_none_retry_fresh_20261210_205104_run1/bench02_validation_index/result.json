@@ -1,0 +1,45 @@
+{
+  "task_id": "bench02_validation_index",
+  "steps": 16,
+  "stop_reason": "submitted",
+  "submitted": "Fixed validation error reporting in validate_all function to correctly use record index.",
+  "wall_clock_s": 27.75,
+  "peak_context_tokens": 4863,
+  "prompt_tokens": 41333,
+  "completion_tokens": 897,
+  "cached_prompt_tokens": 35584,
+  "calls": 16,
+  "cache_hits": 0,
+  "tool_calls": 17,
+  "tool_errors": 3,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 1,
+      "solved_on_attempt": 1,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 16,
+          "wall_clock_s": 27.75,
+          "calls": 16,
+          "prompt_tokens": 41333,
+          "cached_prompt_tokens": 35584,
+          "completion_tokens": 897
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

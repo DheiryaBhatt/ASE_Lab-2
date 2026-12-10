@@ -1,0 +1,31 @@
+{
+  "task_id": "bench09_project_root",
+  "steps": 8,
+  "stop_reason": "submitted",
+  "submitted": [
+    "Fixed the path check in project_root function of src/lumen/core/config.py to look for project.toml instead of pyproject.toml."
+  ],
+  "wall_clock_s": 13.23,
+  "peak_context_tokens": 2993,
+  "prompt_tokens": 14966,
+  "completion_tokens": 342,
+  "cached_prompt_tokens": 11392,
+  "calls": 8,
+  "cache_hits": 0,
+  "tool_calls": 8,
+  "tool_errors": 0,
+  "policy_stats": {
+    "cascade": {
+      "escalated": false,
+      "reason": "accepted"
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

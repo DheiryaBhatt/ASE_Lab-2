@@ -1,0 +1,1 @@
+Fixed the issue where a clean pipeline run reported errors from other runs by implementing a `shared_errors` list in the `Pipeline` class. This list captures and separates errors for clarity, ensuring that the `.errors` attribute only reflects the current pipeline run's issues.

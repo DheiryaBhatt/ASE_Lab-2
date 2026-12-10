@@ -1,0 +1,1 @@
+Fixed the issue of shared errors in pipeline runs by resetting the errors list at the beginning of the run method in the Pipeline class. Confirmed that all tests passed after the change.

@@ -1,0 +1,45 @@
+{
+  "task_id": "bench09_project_root",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "Changes made in src/lumen/core/config.py:\n- Updated file check from 'pyproject.toml' to 'project.toml' in the project_root() function to resolve ConfigError.",
+  "wall_clock_s": 12.82,
+  "peak_context_tokens": 3703,
+  "prompt_tokens": 14065,
+  "completion_tokens": 408,
+  "cached_prompt_tokens": 9856,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 7,
+  "tool_errors": 0,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 1,
+      "solved_on_attempt": 1,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 7,
+          "wall_clock_s": 12.82,
+          "calls": 7,
+          "prompt_tokens": 14065,
+          "cached_prompt_tokens": 9856,
+          "completion_tokens": 408
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

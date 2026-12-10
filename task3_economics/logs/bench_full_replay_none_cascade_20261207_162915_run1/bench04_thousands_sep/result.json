@@ -1,0 +1,29 @@
+{
+  "task_id": "bench04_thousands_sep",
+  "steps": 18,
+  "stop_reason": "submitted",
+  "submitted": "The parsing logic in `to_cents` was fixed to correctly handle amounts with thousands separators and decimal commas.",
+  "wall_clock_s": 68.03,
+  "peak_context_tokens": 7359,
+  "prompt_tokens": 72575,
+  "completion_tokens": 3106,
+  "cached_prompt_tokens": 66304,
+  "calls": 18,
+  "cache_hits": 0,
+  "tool_calls": 18,
+  "tool_errors": 2,
+  "policy_stats": {
+    "cascade": {
+      "escalated": false,
+      "reason": "accepted"
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": true,
+    "detail": "__________________ test_thousands_separators ___________________________\n\n    def test_thousands_separators():\n        assert to_cents(\"1.234,56 EUR\") == 123456\n        assert to_cents(\"12.345.678,90\") == 1234567890\n>       assert to_cents(\"1,234.56\") == 123456\nE       AssertionError: assert 123 == 123456\nE        +  where 123 = to_cents('1,234.56')\n\ntests/hidden/test_bench04_thousands_sep.py:7: AssertionError\n=========================== short test summary info ============================\nFAILED tests/hidden/test_bench04_thousands_sep.py::test_thousands_separators\n1 failed, 1 passed in 0.01s\n"
+  },
+  "success": false
+}
