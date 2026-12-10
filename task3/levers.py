@@ -50,5 +50,32 @@ class Cascade(Agent):
         return second
 
 
+class Routing(Agent):
+    name = "routing"
+
+    def __init__(self, *args, cheap="openai.gpt-4o-mini", strong="openai.gpt-6-luna",
+                 cheap_for=("failing-test",), **kwargs):
+        super().__init__(*args, **kwargs)
+        self.cheap = cheap
+        self.strong = strong
+        self.cheap_for = tuple(cheap_for)                 # feedback types that go to the cheap model
+
+    def choose_model(self, task):
+        # decided BEFORE the run, only from what the agent sees: the hint in its prompt comes from task["feedback"]
+        feedback = task.get("feedback", "")
+        if feedback in self.cheap_for:
+            return self.cheap, f"{feedback} -> cheap"
+        return self.strong, f"{feedback} -> strong"
+
+    def run(self, task):
+        model, reason = self.choose_model(task)
+        self.llm.model = model                            # one model for the whole task, no second try
+        self.llm.log({"type": "routing", "model": model, "reason": reason})
+        result = super().run(task)
+        result.policy_stats["routing"] = {"model": model, "reason": reason}
+        return result
+
+
 LOOPS["cascade"] = Cascade
+LOOPS["routing"] = Routing
         

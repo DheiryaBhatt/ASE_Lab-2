@@ -221,9 +221,13 @@ if __name__ == "__main__":
               + (f'  ({r["disk_cache_calls"]} disk-cache calls skipped)' if r["disk_cache_calls"] else ""))
 
     # 2. group trajectories by configuration (run1, run2, ... of the same setup together)
+    run_model = {}                                          # NEW: a whole run gets the model of its first call,
+    for r in rows:                                          # so routing (two models in one run) stays one group
+        if r["model"]:
+            run_model.setdefault(r["run"], r["model"])
     groups = {}
     for r in rows:
-        groups.setdefault(f'{config_label(r["run"])} [{r["model"]}]', []).append(r)
+        groups.setdefault(f'{config_label(r["run"])} [{run_model.get(r["run"], "")}]', []).append(r)
 
     # 3. per configuration: the four terms, cache statistics and the component split
     report = {}
