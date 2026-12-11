@@ -2,42 +2,59 @@
 
 ## Configuration for production
 
-**[TODO: configuration]** – it costs **[TODO]** per successful task, **[TODO]** less than the
-baseline, at a success rate of **[TODO]** (baseline: **[TODO]**).
+**The provided ReAct loop with gpt-6-luna alone.** Compared with our baseline, ReAct with gpt-4o-mini, it
+saves **91% of the machine cost per solved task** and raises the success rate **from 35% to 100%**.
+Both levers help over the baseline, but neither beats luna alone: routing comes within one task of it,
+and the cascade costs five times as much per solved task.
 
 ## Evidence
 
-All numbers are from our own runs on the bench suite, priced with `pricing.json`, `--cache-mode off`.
+Bench suite, 10 tasks × 2 runs per configuration, `--cache-mode off`. Cost = model calls + compute
+per solved task, priced with `pricing.json`, failed attempts included (`results/cost_report.json`,
+`results/retry_report.json`).
 
-| Configuration | Model | Runs | Success rate | Cost per successful task | Latency per task |
-|---|---|---|---|---|---|
-| Baseline (provided ReAct loop) | gpt-6-luna | [TODO] | [TODO] | [TODO] | [TODO] |
-| Lever 1: [TODO] | [TODO] | [TODO] | [TODO] | [TODO] | [TODO] |
-| Lever 2: [TODO] | [TODO] | [TODO] | [TODO] | [TODO] | [TODO] |
-| Single attempt (attempt 1 of the retry runs) | gpt-4o-mini | 4 × 10 tasks | 55% | $0.010 | 46 s |
-| 3 retries, same context | gpt-4o-mini | 2 × 10 tasks | 60% | $0.023 | 79 s |
-| 3 attempts, fresh context | gpt-4o-mini | 2 × 10 tasks | 60% | $0.019 | 87 s |
+| Configuration | Solved | Cost per solved task | Time per task |
+|---|---|---|---|
+| **Baseline:** ReAct, gpt-4o-mini | 7/20 | $0.0276 | 48 s |
+| **Lever 1 – cascade:** gpt-4o-mini, escalate to luna on no submit or failing project checks | 17/20 | $0.0126 | 52 s |
+| **Lever 2 – routing:** gpt-4o-mini for failing-test tasks, luna for the rest | 19/20 | $0.0032 | 21 s |
+| ReAct, gpt-6-luna alone | 20/20 | $0.0024 | 23 s |
+| Retry, 3 attempts, same context, gpt-4o-mini | 12/20 | $0.0242 | 49 s |
+| Retry, 3 attempts, fresh context, gpt-4o-mini | 13/20 | $0.0215 | 55 s |
 
 ## Why
 
-[TODO: two or three sentences on why the chosen configuration wins: which component of the bill it
-reduces, and what it costs in success rate.]
+- **Cheaper per token is not cheaper per task.** gpt-4o-mini needs more than twice the steps of luna,
+  and its cached tokens get a smaller discount. So every task it runs costs more, and it fails most.
+- **Where the money goes:** in our longest trajectory (a cascade task: 30 gpt-4o-mini steps, then luna
+  solved it in 12), replayed history was two thirds of the cost. The failed first tier was 92% of it.
+- **The cascade misses failures it cannot see.** All 5 escalations were solved by luna, but 3 failures
+  were never escalated. All 3 were issue-only tasks: the weak model submitted, and the project's tests
+  passed even with the bug still in place.
+- **Retries:** the third attempt in the same context cost 2.6× a first attempt and solved nothing,
+  because it replays both failures. In a fresh context, it cost about the same as a first attempt and
+  solved 2 tasks. If we retry, we start fresh. The failure signal was the hidden bench check, used only
+  for measuring; the agent never sees it.
 
-**Retries are not a lever we would use.** With gpt-4o-mini, three attempts raised the success rate only
-from 55% to 60%, but almost doubled the cost per successful task. Most tasks were either always or never
-solved, so a second attempt of the same model rarely changes the outcome. If a task is retried at all,
-it should start with a fresh context: same success, 18% cheaper than retrying in the same conversation.
-Retries also depend on knowing that an attempt failed: in our runs, two thirds of the failed attempts
-ended with the agent calling `submit`, and on the issue-only tasks the project's own tests pass even
-when the bug is still there. For the retry measurement we used the hidden bench check as the failure
-signal; a production agent does not have it.
+## The four cost terms, and who reviews
+
+- **Call costs net of caching:** measured from the gateway's usage data in our logs. This matches the
+  gateway's own cost exactly for gpt-4o-mini, and to within about 1% for luna.
+- **Infrastructure:** estimated, from the measured wall-clock time × compute price from `pricing.json`.
+  For luna this was over a third of the machine cost.
+- **Retry-amplified:** derived from measured values: cost per solved task minus cost per completed task.
+- **Human review and rework:** estimated with the rates in `pricing.json`. By default every task run is
+  reviewed once (`--reviewed all`); `results/cost_report_reviewed_successful.json` reviews only accepted
+  outputs. Each failed task counts as rework. These terms are far larger than the machine cost, so the
+  success rate matters most.
 
 ## Limits of our measurement
 
-- **Few runs:** [TODO: runs per configuration]; the retry measurement used 2 runs × 10 tasks per style.
-  Differences of one or two tasks are within the noise between runs, and we do not claim them.
-- **Small benchmark:** 10 bench tasks, all from the same project. Most are either always or never solved
-  by gpt-4o-mini, so success rates move in steps of whole tasks.
-- **Estimated terms:** [TODO: which of the four cost terms are estimated from `pricing.json` and which
-  attempts a person reviews].
-- **One budget:** all runs used the runner defaults (30 steps per attempt, 400k prompt tokens per task).
+- 2 runs × 10 tasks from one project: a difference of one or two tasks is noise (routing vs. luna,
+  fresh vs. same-context retries).
+- The routing rule was chosen by us and tested on the same tasks.
+- The cascade ran with an 800k prompt-token budget, because its two tiers share one budget; the retry
+  runs used the default 400k. Only one cascade task went over 400k. No baseline or routing task came
+  close to 400k, so the budget made no difference there.
+- The split by component is an estimate (the gateway reports only total prompt tokens). Compute and
+  human costs use shared prices, not real bills. These are our least trustworthy numbers.

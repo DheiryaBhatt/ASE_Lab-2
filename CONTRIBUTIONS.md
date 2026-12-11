@@ -17,3 +17,4 @@ Replace the placeholders with the actual group members and summarize each person
 - Video for Task 2
 
 ## Kaushal Chovatiya (4086885)
+- Task 3: Implemented the retry measurement in retries.py (3 retries in the same context vs. 3 attempts with a fresh context) and retry_report.py for its success rate and cost. Implemented the Routing lever in levers.py: before the run, tasks with a failing test go to gpt-4o-mini and all other tasks (issue-only and misleading) go to luna. Wrote trajectory_breakdown.py for the step-by-step cost of one long trajectory, and wrote recommendation.md.

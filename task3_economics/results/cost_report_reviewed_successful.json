@@ -4,7 +4,7 @@
       "attempts": 20,
       "successes": 17,
       "reviewed": "successful",
-      "term1_calls": 0.170833225,
+      "term1_calls": 0.17083322499999998,
       "term1_of_which_memory": 0.0,
       "term2_infra": 0.04308125,
       "term3_retry_per_success": 0.001887480661764706,
@@ -661,7 +661,7 @@
       "attempts": 20,
       "successes": 20,
       "reviewed": "successful",
-      "term1_calls": 0.029284394999999998,
+      "term1_calls": 0.029284395,
       "term1_of_which_memory": 0.0,
       "term2_infra": 0.018824999999999998,
       "term3_retry_per_success": 0.0,
@@ -1970,12 +1970,1326 @@
       }
     ]
   },
+  "bench_full_replay_none_retry_fresh [openai.gpt-4o-mini]": {
+    "four_terms": {
+      "attempts": 20,
+      "successes": 13,
+      "reviewed": "successful",
+      "term1_calls": 0.23374050000000002,
+      "term1_of_which_memory": 0.0,
+      "term2_infra": 0.04566625,
+      "term3_retry_per_success": 0.0075224894230769244,
+      "term4_review": 130.0,
+      "term4_rework": 70.0,
+      "cost_per_completed_task": 0.013970337500000003,
+      "cost_per_successful_task_machine": 0.021492826923076927,
+      "cost_per_successful_task_total": 15.406108211538461
+    },
+    "cache": {
+      "hits": 2294912,
+      "misses": 282866,
+      "hit_rate": 0.8902675094596975
+    },
+    "components_usd": {
+      "tool_schemas": 0.03590242757731862,
+      "system_task": 0.008904643224764754,
+      "output": 0.019192200000000003,
+      "replayed_history": 0.1435565430261772,
+      "observations_new": 0.026184686171739413
+    },
+    "components_tokens": {
+      "tool_schemas": 434145.11717023875,
+      "system_task": 107590.72471397987,
+      "output": 31987.0,
+      "replayed_history": 1861477.5836375183,
+      "observations_new": 174564.57447826274
+    },
+    "trajectories": [
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench01_to_str_none",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 12,
+        "wall_clock_s": 29.52,
+        "calls": 12,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 41729,
+        "cached_prompt_tokens": 33408,
+        "completion_tokens": 1002,
+        "cost": 0.00435495,
+        "cost_gateway": 0.00435495,
+        "component_usd": {
+          "tool_schemas": 0.0007628723362483351,
+          "system_task": 0.00017685967656968317,
+          "output": 0.0006011999999999999,
+          "replayed_history": 0.0020054451005233403,
+          "observations_new": 0.0008085728866586413
+        },
+        "component_tokens": {
+          "tool_schemas": 8975.036024932495,
+          "system_task": 2080.7176943615123,
+          "output": 1002.0,
+          "replayed_history": 25282.760369648386,
+          "observations_new": 5390.485911057609
+        },
+        "cache_misses": 8321
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench02_validation_index",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 16,
+        "wall_clock_s": 27.75,
+        "calls": 16,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 41333,
+        "cached_prompt_tokens": 35584,
+        "completion_tokens": 897,
+        "cost": 0.00406935,
+        "cost_gateway": 0.004069349999999999,
+        "component_usd": {
+          "tool_schemas": 0.000999449810556151,
+          "system_task": 0.00022248421388389522,
+          "output": 0.0005382000000000001,
+          "replayed_history": 0.0018842583298011438,
+          "observations_new": 0.00042495764575880966
+        },
+        "component_tokens": {
+          "tool_schemas": 12132.943857984646,
+          "system_task": 2700.8744689631335,
+          "output": 897.0,
+          "replayed_history": 23666.130701326823,
+          "observations_new": 2833.050971725398
+        },
+        "cache_misses": 5749
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench03_negative_amounts",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "submitted",
+        "steps": 44,
+        "wall_clock_s": 67.34,
+        "calls": 44,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 168866,
+        "cached_prompt_tokens": 148352,
+        "completion_tokens": 2089,
+        "cost": 0.0154569,
+        "cost_gateway": 0.015456899999999997,
+        "component_usd": {
+          "tool_schemas": 0.002813316572761474,
+          "system_task": 0.0007300994565989986,
+          "output": 0.0012534000000000002,
+          "replayed_history": 0.008930160483125308,
+          "observations_new": 0.0017299234875142212
+        },
+        "component_tokens": {
+          "tool_schemas": 33890.97906609102,
+          "system_task": 8795.236781857531,
+          "output": 2089.0,
+          "replayed_history": 114646.96090195663,
+          "observations_new": 11532.823250094807
+        },
+        "cache_misses": 20514
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench04_thousands_sep",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "submitted",
+        "steps": 24,
+        "wall_clock_s": 49.44,
+        "calls": 24,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 53374,
+        "cached_prompt_tokens": 39680,
+        "completion_tokens": 1686,
+        "cost": 0.0060417,
+        "cost_gateway": 0.0060417,
+        "component_usd": {
+          "tool_schemas": 0.0015638982109789255,
+          "system_task": 0.0004004445246105209,
+          "output": 0.0010116,
+          "replayed_history": 0.0020445921542395135,
+          "observations_new": 0.0010211651101710388
+        },
+        "component_tokens": {
+          "tool_schemas": 17239.741022264498,
+          "system_task": 4414.328151029663,
+          "output": 1686.0,
+          "replayed_history": 24912.163425565584,
+          "observations_new": 6807.7674011402605
+        },
+        "cache_misses": 13694
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench05_shared_errors",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 46,
+        "wall_clock_s": 100.75,
+        "calls": 46,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 291085,
+        "cached_prompt_tokens": 260480,
+        "completion_tokens": 2577,
+        "cost": 0.025672949999999993,
+        "cost_gateway": 0.025672949999999996,
+        "component_usd": {
+          "tool_schemas": 0.0029684814332868693,
+          "system_task": 0.0007669432999495486,
+          "output": 0.0015461999999999997,
+          "replayed_history": 0.017198357624115663,
+          "observations_new": 0.0031929676426479168
+        },
+        "component_tokens": {
+          "tool_schemas": 35960.57408850036,
+          "system_task": 9290.85189829767,
+          "output": 2577.0,
+          "replayed_history": 224547.12306221586,
+          "observations_new": 21286.45095098612
+        },
+        "cache_misses": 30605
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench06_csv_delimiter",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 8,
+        "wall_clock_s": 11.92,
+        "calls": 8,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 14366,
+        "cached_prompt_tokens": 10496,
+        "completion_tokens": 258,
+        "cost": 0.0015225,
+        "cost_gateway": 0.0015225,
+        "component_usd": {
+          "tool_schemas": 0.0005096132276617452,
+          "system_task": 0.00012696246502299534,
+          "output": 0.0001548,
+          "replayed_history": 0.00046722707473960406,
+          "observations_new": 0.0002638972325756554
+        },
+        "component_tokens": {
+          "tool_schemas": 5592.026858736757,
+          "system_task": 1393.1693212077732,
+          "output": 258.0,
+          "replayed_history": 5621.488936217767,
+          "observations_new": 1759.3148838377024
+        },
+        "cache_misses": 3870
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench07_parse_loose",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 6,
+        "wall_clock_s": 12.14,
+        "calls": 6,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 10159,
+        "cached_prompt_tokens": 6656,
+        "completion_tokens": 394,
+        "cost": 0.0012610499999999999,
+        "cost_gateway": 0.0012610499999999999,
+        "component_usd": {
+          "tool_schemas": 0.00039842617630114107,
+          "system_task": 0.00010110006780421112,
+          "output": 0.0002364,
+          "replayed_history": 0.00029262352981564616,
+          "observations_new": 0.00023250022607900156
+        },
+        "component_tokens": {
+          "tool_schemas": 4107.77189686764,
+          "system_task": 1042.3411964370023,
+          "output": 394.0,
+          "replayed_history": 3458.8853995020127,
+          "observations_new": 1550.001507193344
+        },
+        "cache_misses": 3503
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench08_default_stages",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 12,
+        "wall_clock_s": 18.51,
+        "calls": 12,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 28362,
+        "cached_prompt_tokens": 23296,
+        "completion_tokens": 464,
+        "cost": 0.0027854999999999998,
+        "cost_gateway": 0.0027855,
+        "component_usd": {
+          "tool_schemas": 0.0007531000391692738,
+          "system_task": 0.00018849216666635808,
+          "output": 0.0002784,
+          "replayed_history": 0.0011695685257732133,
+          "observations_new": 0.0003959392683911548
+        },
+        "component_tokens": {
+          "tool_schemas": 8837.495449191902,
+          "system_task": 2211.9221597170035,
+          "output": 464.0,
+          "replayed_history": 14672.9872684834,
+          "observations_new": 2639.595122607699
+        },
+        "cache_misses": 5066
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench09_project_root",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 8,
+        "wall_clock_s": 14.77,
+        "calls": 8,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 21107,
+        "cached_prompt_tokens": 16640,
+        "completion_tokens": 432,
+        "cost": 0.0021772500000000004,
+        "cost_gateway": 0.00217725,
+        "component_usd": {
+          "tool_schemas": 0.0005346946151500403,
+          "system_task": 0.0001344445514448775,
+          "output": 0.0002592,
+          "replayed_history": 0.0009142710797225809,
+          "observations_new": 0.0003346397536825013
+        },
+        "component_tokens": {
+          "tool_schemas": 5886.2257948333045,
+          "system_task": 1480.0429334182936,
+          "output": 432.0,
+          "replayed_history": 11509.799580531726,
+          "observations_new": 2230.9316912166755
+        },
+        "cache_misses": 4467
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run1",
+        "task_id": "bench10_deprecated_decorator",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 11,
+        "wall_clock_s": 23.16,
+        "calls": 11,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 42399,
+        "cached_prompt_tokens": 34944,
+        "completion_tokens": 630,
+        "cost": 0.00411705,
+        "cost_gateway": 0.00411705,
+        "component_usd": {
+          "tool_schemas": 0.0007199647955155673,
+          "system_task": 0.00017770757351825994,
+          "output": 0.00037799999999999997,
+          "replayed_history": 0.0021263003901906804,
+          "observations_new": 0.0007150772407754914
+        },
+        "component_tokens": {
+          "tool_schemas": 8396.283367257542,
+          "system_task": 2072.4390318259675,
+          "output": 630.0,
+          "replayed_history": 27163.095995746546,
+          "observations_new": 4767.181605169943
+        },
+        "cache_misses": 7455
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench01_to_str_none",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 8,
+        "wall_clock_s": 9.9,
+        "calls": 8,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 14000,
+        "cached_prompt_tokens": 10112,
+        "completion_tokens": 209,
+        "cost": 0.001467,
+        "cost_gateway": 0.001467,
+        "component_usd": {
+          "tool_schemas": 0.0005075093784850548,
+          "system_task": 0.00011765788359342101,
+          "output": 0.0001254,
+          "replayed_history": 0.0004570925179186001,
+          "observations_new": 0.0002593402200029239
+        },
+        "component_tokens": {
+          "tool_schemas": 5570.196588088757,
+          "system_task": 1291.3604546780168,
+          "output": 209.0,
+          "replayed_history": 5409.508157213732,
+          "observations_new": 1728.9348000194927
+        },
+        "cache_misses": 3888
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench02_validation_index",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 81,
+        "wall_clock_s": 176.03,
+        "calls": 81,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 356798,
+        "cached_prompt_tokens": 331392,
+        "completion_tokens": 6273,
+        "cost": 0.0324291,
+        "cost_gateway": 0.0324291,
+        "component_usd": {
+          "tool_schemas": 0.005131060962313919,
+          "system_task": 0.001142208495647735,
+          "output": 0.003763800000000001,
+          "replayed_history": 0.020313048368381353,
+          "observations_new": 0.0020789821736569964
+        },
+        "component_tokens": {
+          "tool_schemas": 64834.67347377439,
+          "system_task": 14432.632042028223,
+          "output": 6273.0,
+          "replayed_history": 263670.8133264841,
+          "observations_new": 13859.881157713311
+        },
+        "cache_misses": 25406
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench03_negative_amounts",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "submitted",
+        "steps": 48,
+        "wall_clock_s": 112.41999999999999,
+        "calls": 48,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 191304,
+        "cached_prompt_tokens": 167680,
+        "completion_tokens": 3705,
+        "cost": 0.018342600000000004,
+        "cost_gateway": 0.0183426,
+        "component_usd": {
+          "tool_schemas": 0.0030573148626847064,
+          "system_task": 0.0007934208121154083,
+          "output": 0.0022230000000000006,
+          "replayed_history": 0.010122287568623127,
+          "observations_new": 0.0021465767565767586
+        },
+        "component_tokens": {
+          "tool_schemas": 37144.39004371945,
+          "system_task": 9639.547589200547,
+          "output": 3705.0,
+          "replayed_history": 130209.55065656827,
+          "observations_new": 14310.511710511724
+        },
+        "cache_misses": 23624
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench04_thousands_sep",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "submitted",
+        "steps": 21,
+        "wall_clock_s": 39.16,
+        "calls": 21,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 41468,
+        "cached_prompt_tokens": 29568,
+        "completion_tokens": 1294,
+        "cost": 0.004779,
+        "cost_gateway": 0.004779000000000001,
+        "component_usd": {
+          "tool_schemas": 0.001378225679482207,
+          "system_task": 0.00035290207709925015,
+          "output": 0.0007764,
+          "replayed_history": 0.0014723011260606774,
+          "observations_new": 0.0007991711173578655
+        },
+        "component_tokens": {
+          "tool_schemas": 14763.50280833548,
+          "system_task": 3780.274075490747,
+          "output": 1294.0,
+          "replayed_history": 17596.415667121335,
+          "observations_new": 5327.807449052436
+        },
+        "cache_misses": 11900
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench05_shared_errors",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "token_budget",
+        "steps": 58,
+        "wall_clock_s": 100.84,
+        "calls": 57,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 415439,
+        "cached_prompt_tokens": 378624,
+        "completion_tokens": 2080,
+        "cost": 0.035167050000000005,
+        "cost_gateway": 0.03516705,
+        "component_usd": {
+          "tool_schemas": 0.003644102821067006,
+          "system_task": 0.0009414983067116602,
+          "output": 0.001248,
+          "replayed_history": 0.025332202654436666,
+          "observations_new": 0.004001246217784666
+        },
+        "component_tokens": {
+          "tool_schemas": 44969.36042145609,
+          "system_task": 11618.381469903301,
+          "output": 2080.0,
+          "replayed_history": 332176.2833234095,
+          "observations_new": 26674.9747852311
+        },
+        "cache_misses": 36815
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench06_csv_delimiter",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 5,
+        "wall_clock_s": 6.91,
+        "calls": 5,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 8674,
+        "cached_prompt_tokens": 5120,
+        "completion_tokens": 170,
+        "cost": 0.0010191,
+        "cost_gateway": 0.0010191,
+        "component_usd": {
+          "tool_schemas": 0.00034567003904548827,
+          "system_task": 8.611848723624621e-05,
+          "output": 0.000102,
+          "replayed_history": 0.00023805108178358747,
+          "observations_new": 0.000247260391934678
+        },
+        "component_tokens": {
+          "tool_schemas": 3406.117677186665,
+          "system_task": 848.582950717785,
+          "output": 170.0,
+          "replayed_history": 2770.8967591976966,
+          "observations_new": 1648.4026128978533
+        },
+        "cache_misses": 3554
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench07_parse_loose",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 6,
+        "wall_clock_s": 14.12,
+        "calls": 6,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 10176,
+        "cached_prompt_tokens": 6656,
+        "completion_tokens": 416,
+        "cost": 0.0012768,
+        "cost_gateway": 0.0012768,
+        "component_usd": {
+          "tool_schemas": 0.0003985704144215622,
+          "system_task": 0.00010113666801931222,
+          "output": 0.0002496,
+          "replayed_history": 0.00029490667106498434,
+          "observations_new": 0.00023258624649414108
+        },
+        "component_tokens": {
+          "tool_schemas": 4109.191776077394,
+          "system_task": 1042.7014887393616,
+          "output": 416.0,
+          "replayed_history": 3473.5317585556368,
+          "observations_new": 1550.5749766276072
+        },
+        "cache_misses": 3520
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench08_default_stages",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "token_budget",
+        "steps": 83,
+        "wall_clock_s": 154.64,
+        "calls": 82,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 401063,
+        "cached_prompt_tokens": 365440,
+        "completion_tokens": 3854,
+        "cost": 0.03506385000000001,
+        "cost_gateway": 0.035063850000000014,
+        "component_usd": {
+          "tool_schemas": 0.0051638964433109,
+          "system_task": 0.0012924631236429826,
+          "output": 0.002312399999999998,
+          "replayed_history": 0.022706671355498063,
+          "observations_new": 0.003588419077548047
+        },
+        "component_tokens": {
+          "tool_schemas": 65242.05337601843,
+          "system_task": 16329.32593148327,
+          "output": 3854.0,
+          "replayed_history": 295568.826842178,
+          "observations_new": 23922.79385032031
+        },
+        "cache_misses": 35623
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench09_project_root",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 7,
+        "wall_clock_s": 12.82,
+        "calls": 7,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 14065,
+        "cached_prompt_tokens": 9856,
+        "completion_tokens": 408,
+        "cost": 0.00161535,
+        "cost_gateway": 0.00161535,
+        "component_usd": {
+          "tool_schemas": 0.0004599423509336733,
+          "system_task": 0.0001156487110767483,
+          "output": 0.0002448,
+          "replayed_history": 0.0004906967575443919,
+          "observations_new": 0.0003042621804451863
+        },
+        "component_tokens": {
+          "tool_schemas": 4928.815952227704,
+          "system_task": 1239.3101240895498,
+          "output": 408.0,
+          "replayed_history": 5868.459387381504,
+          "observations_new": 2028.4145363012424
+        },
+        "cache_misses": 4209
+      },
+      {
+        "run": "bench_full_replay_none_retry_fresh_20261210_205104_run2",
+        "task_id": "bench10_deprecated_decorator",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "token_budget",
+        "steps": 61,
+        "wall_clock_s": 113.85,
+        "calls": 59,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 412011,
+        "cached_prompt_tokens": 380928,
+        "completion_tokens": 3149,
+        "cost": 0.03512145,
+        "cost_gateway": 0.03512145,
+        "component_usd": {
+          "tool_schemas": 0.003792317407944572,
+          "system_task": 0.0009360506635526399,
+          "output": 0.0018894000000000007,
+          "replayed_history": 0.025096480632819076,
+          "observations_new": 0.0034072012956837166
+        },
+        "component_tokens": {
+          "tool_schemas": 48157.73762669426,
+          "system_task": 11886.684950533534,
+          "output": 3149.0,
+          "replayed_history": 329251.90211821406,
+          "observations_new": 22714.6753045581
+        },
+        "cache_misses": 31083
+      }
+    ]
+  },
+  "bench_full_replay_none_retry_same [openai.gpt-4o-mini]": {
+    "four_terms": {
+      "attempts": 20,
+      "successes": 12,
+      "reviewed": "successful",
+      "term1_calls": 0.2495451,
+      "term1_of_which_memory": 0.0,
+      "term2_infra": 0.04120375,
+      "term3_retry_per_success": 0.009691628333333334,
+      "term4_review": 120.0,
+      "term4_rework": 80.0,
+      "cost_per_completed_task": 0.0145374425,
+      "cost_per_successful_task_machine": 0.024229070833333335,
+      "cost_per_successful_task_total": 16.6908957375
+    },
+    "cache": {
+      "hits": 2443008,
+      "misses": 336430,
+      "hit_rate": 0.8789575446547108
+    },
+    "components_usd": {
+      "tool_schemas": 0.026406659690306467,
+      "system_task": 0.008112516597950932,
+      "output": 0.015854999999999998,
+      "replayed_history": 0.1790769837318723,
+      "observations_new": 0.02009393997987026
+    },
+    "components_tokens": {
+      "tool_schemas": 316135.74356046016,
+      "system_task": 96335.31487448508,
+      "output": 26425.0,
+      "replayed_history": 2232927.538420565,
+      "observations_new": 134039.40314449024
+    },
+    "trajectories": [
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench01_to_str_none",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 8,
+        "wall_clock_s": 19.43,
+        "calls": 8,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 14336,
+        "cached_prompt_tokens": 10368,
+        "completion_tokens": 505,
+        "cost": 0.0016757999999999999,
+        "cost_gateway": 0.0016757999999999999,
+        "component_usd": {
+          "tool_schemas": 0.0005084811126621002,
+          "system_task": 0.00011788316452719967,
+          "output": 0.000303,
+          "replayed_history": 0.0004865573163246663,
+          "observations_new": 0.00025987840648603397
+        },
+        "component_tokens": {
+          "tool_schemas": 5583.153043782696,
+          "system_task": 1294.364200461732,
+          "output": 505.0,
+          "replayed_history": 5725.96004584868,
+          "observations_new": 1732.522709906893
+        },
+        "cache_misses": 3968
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench02_validation_index",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 23,
+        "wall_clock_s": 38.379999999999995,
+        "calls": 23,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 124163,
+        "cached_prompt_tokens": 111872,
+        "completion_tokens": 732,
+        "cost": 0.01067325,
+        "cost_gateway": 0.010673249999999999,
+        "component_usd": {
+          "tool_schemas": 0.0014667080636316112,
+          "system_task": 0.0003841186894187619,
+          "output": 0.00043919999999999994,
+          "replayed_history": 0.007110091796220593,
+          "observations_new": 0.001273131450729033
+        },
+        "component_tokens": {
+          "tool_schemas": 18362.949951617753,
+          "system_task": 4739.331761361264,
+          "output": 732.0,
+          "replayed_history": 92573.17528216075,
+          "observations_new": 8487.543004860223
+        },
+        "cache_misses": 12291
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench03_negative_amounts",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "submitted",
+        "steps": 35,
+        "wall_clock_s": 61.66,
+        "calls": 35,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 265813,
+        "cached_prompt_tokens": 234112,
+        "completion_tokens": 1046,
+        "cost": 0.022941150000000004,
+        "cost_gateway": 0.022941150000000004,
+        "component_usd": {
+          "tool_schemas": 0.0023826719833271717,
+          "system_task": 0.0008716222522107032,
+          "output": 0.0006276,
+          "replayed_history": 0.017659971007092018,
+          "observations_new": 0.0013992847573701093
+        },
+        "component_tokens": {
+          "tool_schemas": 28860.723835999168,
+          "system_task": 10416.641187251145,
+          "output": 1046.0,
+          "replayed_history": 217207.06992761564,
+          "observations_new": 9328.56504913406
+        },
+        "cache_misses": 31701
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench04_thousands_sep",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "token_budget",
+        "steps": 43,
+        "wall_clock_s": 129.81,
+        "calls": 42,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 403066,
+        "cached_prompt_tokens": 364416,
+        "completion_tokens": 5270,
+        "cost": 0.0362907,
+        "cost_gateway": 0.036290699999999995,
+        "component_usd": {
+          "tool_schemas": 0.002837962002230892,
+          "system_task": 0.0010337877554015362,
+          "output": 0.003161999999999999,
+          "replayed_history": 0.027204358787303366,
+          "observations_new": 0.002052591455064208
+        },
+        "component_tokens": {
+          "tool_schemas": 34950.318020767845,
+          "system_task": 12670.402149182508,
+          "output": 5270.0,
+          "replayed_history": 341761.3367962884,
+          "observations_new": 13683.943033761381
+        },
+        "cache_misses": 38650
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench05_shared_errors",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "token_budget",
+        "steps": 34,
+        "wall_clock_s": 99.99,
+        "calls": 32,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 424684,
+        "cached_prompt_tokens": 370176,
+        "completion_tokens": 1152,
+        "cost": 0.03663059999999999,
+        "cost_gateway": 0.03663059999999999,
+        "component_usd": {
+          "tool_schemas": 0.0021295384766098803,
+          "system_task": 0.0005755848446632139,
+          "output": 0.0006911999999999998,
+          "replayed_history": 0.029562020035667217,
+          "observations_new": 0.003672256643059687
+        },
+        "component_tokens": {
+          "tool_schemas": 26319.81507141638,
+          "system_task": 6982.258475214067,
+          "output": 1152.0,
+          "replayed_history": 366900.21549963835,
+          "observations_new": 24481.710953731246
+        },
+        "cache_misses": 54508
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench06_csv_delimiter",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 8,
+        "wall_clock_s": 18.36,
+        "calls": 8,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 14729,
+        "cached_prompt_tokens": 11520,
+        "completion_tokens": 488,
+        "cost": 0.0016381499999999997,
+        "cost_gateway": 0.00163815,
+        "component_usd": {
+          "tool_schemas": 0.00051230472238627,
+          "system_task": 0.0001276330104214929,
+          "output": 0.00029279999999999996,
+          "replayed_history": 0.0005449953739709017,
+          "observations_new": 0.0001604168932213352
+        },
+        "component_tokens": {
+          "tool_schemas": 5627.812042897267,
+          "system_task": 1402.0846612062394,
+          "output": 488.0,
+          "replayed_history": 6629.657341087592,
+          "observations_new": 1069.4459548089017
+        },
+        "cache_misses": 3209
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench07_parse_loose",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 7,
+        "wall_clock_s": 18.49,
+        "calls": 7,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 13154,
+        "cached_prompt_tokens": 9472,
+        "completion_tokens": 430,
+        "cost": 0.0015206999999999998,
+        "cost_gateway": 0.0015206999999999998,
+        "component_usd": {
+          "tool_schemas": 0.0004568229597073331,
+          "system_task": 0.00011591816739978464,
+          "output": 0.000258,
+          "replayed_history": 0.00045474053006623014,
+          "observations_new": 0.00023521834282665214
+        },
+        "component_tokens": {
+          "tool_schemas": 4886.496656357422,
+          "system_task": 1239.9414814286422,
+          "output": 430.0,
+          "replayed_history": 5459.439576702922,
+          "observations_new": 1568.1222855110143
+        },
+        "cache_misses": 3682
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench08_default_stages",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "submitted",
+        "steps": 35,
+        "wall_clock_s": 73.57,
+        "calls": 35,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 233856,
+        "cached_prompt_tokens": 209536,
+        "completion_tokens": 2077,
+        "cost": 0.020609399999999996,
+        "cost_gateway": 0.020609399999999996,
+        "component_usd": {
+          "tool_schemas": 0.0023749338560970826,
+          "system_task": 0.0008658778994616569,
+          "output": 0.0012461999999999998,
+          "replayed_history": 0.014966535567118813,
+          "observations_new": 0.0011558526773224433
+        },
+        "component_tokens": {
+          "tool_schemas": 28789.443230344477,
+          "system_task": 10446.16763109543,
+          "output": 2077.0,
+          "replayed_history": 186914.70462307712,
+          "observations_new": 7705.6845154829525
+        },
+        "cache_misses": 24320
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench09_project_root",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 6,
+        "wall_clock_s": 11.29,
+        "calls": 6,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 12484,
+        "cached_prompt_tokens": 8192,
+        "completion_tokens": 351,
+        "cost": 0.0014688000000000001,
+        "cost_gateway": 0.0014688,
+        "component_usd": {
+          "tool_schemas": 0.0004060927371399705,
+          "system_task": 0.00010210866977683225,
+          "output": 0.0002106,
+          "replayed_history": 0.00042997803977180957,
+          "observations_new": 0.00032002055331138766
+        },
+        "component_tokens": {
+          "tool_schemas": 4210.821101645,
+          "system_task": 1058.776240090669,
+          "output": 351.0,
+          "replayed_history": 5080.932302855081,
+          "observations_new": 2133.470355409251
+        },
+        "cache_misses": 4292
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run1",
+        "task_id": "bench10_deprecated_decorator",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "token_budget",
+        "steps": 38,
+        "wall_clock_s": 211.03,
+        "calls": 37,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 413484,
+        "cached_prompt_tokens": 366336,
+        "completion_tokens": 3582,
+        "cost": 0.036696599999999996,
+        "cost_gateway": 0.036696599999999996,
+        "component_usd": {
+          "tool_schemas": 0.0025275414869917225,
+          "system_task": 0.0008289492117499488,
+          "output": 0.0021491999999999995,
+          "replayed_history": 0.02884347440189483,
+          "observations_new": 0.002347434899363494
+        },
+        "component_tokens": {
+          "tool_schemas": 30771.209808161904,
+          "system_task": 9954.300290627294,
+          "output": 3582.0,
+          "replayed_history": 357029.12062676565,
+          "observations_new": 15729.369274445162
+        },
+        "cache_misses": 47148
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench01_to_str_none",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 9,
+        "wall_clock_s": 17.92,
+        "calls": 9,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 27644,
+        "cached_prompt_tokens": 22016,
+        "completion_tokens": 826,
+        "cost": 0.0029909999999999997,
+        "cost_gateway": 0.0029909999999999997,
+        "component_usd": {
+          "tool_schemas": 0.0005923413638683215,
+          "system_task": 0.00013732481446082195,
+          "output": 0.0004955999999999999,
+          "replayed_history": 0.0012658023119585574,
+          "observations_new": 0.0004999315097122989
+        },
+        "component_tokens": {
+          "tool_schemas": 6701.392781417876,
+          "system_task": 1553.6100911937633,
+          "output": 826.0,
+          "replayed_history": 16056.120395973036,
+          "observations_new": 3332.8767314153256
+        },
+        "cache_misses": 5628
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench02_validation_index",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 17,
+        "wall_clock_s": 40.54,
+        "calls": 17,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 62323,
+        "cached_prompt_tokens": 53760,
+        "completion_tokens": 1725,
+        "cost": 0.00635145,
+        "cost_gateway": 0.00635145,
+        "component_usd": {
+          "tool_schemas": 0.0010708446572511526,
+          "system_task": 0.00023837718437078718,
+          "output": 0.001035,
+          "replayed_history": 0.0032131278645569365,
+          "observations_new": 0.000794100293821124
+        },
+        "component_tokens": {
+          "tool_schemas": 13084.875147251334,
+          "system_task": 2912.7807421216926,
+          "output": 1725.0,
+          "replayed_history": 41031.34215181948,
+          "observations_new": 5294.001958807494
+        },
+        "cache_misses": 8563
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench03_negative_amounts",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "submitted",
+        "steps": 24,
+        "wall_clock_s": 59.94,
+        "calls": 24,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 167716,
+        "cached_prompt_tokens": 139264,
+        "completion_tokens": 2233,
+        "cost": 0.016052399999999998,
+        "cost_gateway": 0.016052399999999994,
+        "component_usd": {
+          "tool_schemas": 0.0016867847656515833,
+          "system_task": 0.0006239667717039052,
+          "output": 0.0013398,
+          "replayed_history": 0.011113096756190623,
+          "observations_new": 0.0012887517064538892
+        },
+        "component_tokens": {
+          "tool_schemas": 19585.40460820487,
+          "system_task": 7086.101881049137,
+          "output": 2233.0,
+          "replayed_history": 132452.81546772007,
+          "observations_new": 8591.678043025926
+        },
+        "cache_misses": 28452
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench04_thousands_sep",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "submitted",
+        "steps": 17,
+        "wall_clock_s": 31.759999999999998,
+        "calls": 17,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 63849,
+        "cached_prompt_tokens": 46464,
+        "completion_tokens": 1416,
+        "cost": 0.00694215,
+        "cost_gateway": 0.00694215,
+        "component_usd": {
+          "tool_schemas": 0.0011926486194671362,
+          "system_task": 0.00040865303757710097,
+          "output": 0.0008496,
+          "replayed_history": 0.0037546730020132134,
+          "observations_new": 0.0007365753409425494
+        },
+        "component_tokens": {
+          "tool_schemas": 13050.953592381707,
+          "system_task": 4372.465124934444,
+          "output": 1416.0,
+          "replayed_history": 41515.07900973352,
+          "observations_new": 4910.50227295033
+        },
+        "cache_misses": 17385
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench05_shared_errors",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 13,
+        "wall_clock_s": 22.41,
+        "calls": 13,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 50600,
+        "cached_prompt_tokens": 43776,
+        "completion_tokens": 786,
+        "cost": 0.0047783999999999995,
+        "cost_gateway": 0.0047783999999999995,
+        "component_usd": {
+          "tool_schemas": 0.0008387121017962513,
+          "system_task": 0.00021669147728069237,
+          "output": 0.00047159999999999997,
+          "replayed_history": 0.0026552268307634117,
+          "observations_new": 0.0005961695901596448
+        },
+        "component_tokens": {
+          "tool_schemas": 9976.602293026463,
+          "system_task": 2577.576601658509,
+          "output": 786.0,
+          "replayed_history": 34071.3571709174,
+          "observations_new": 3974.4639343976323
+        },
+        "cache_misses": 6824
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench06_csv_delimiter",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 9,
+        "wall_clock_s": 12.54,
+        "calls": 9,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 16435,
+        "cached_prompt_tokens": 13184,
+        "completion_tokens": 432,
+        "cost": 0.00173565,
+        "cost_gateway": 0.00173565,
+        "component_usd": {
+          "tool_schemas": 0.0005667912881919736,
+          "system_task": 0.00014120751816547441,
+          "output": 0.0002592,
+          "replayed_history": 0.0006025537260491423,
+          "observations_new": 0.00016589746759340969
+        },
+        "component_tokens": {
+          "tool_schemas": 6354.400999139803,
+          "system_task": 1583.1033631074943,
+          "output": 432.0,
+          "replayed_history": 7391.512520463306,
+          "observations_new": 1105.983117289398
+        },
+        "cache_misses": 3251
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench07_parse_loose",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 6,
+        "wall_clock_s": 6.71,
+        "calls": 6,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 9893,
+        "cached_prompt_tokens": 6400,
+        "completion_tokens": 162,
+        "cost": 0.00110115,
+        "cost_gateway": 0.00110115,
+        "component_usd": {
+          "tool_schemas": 0.00039735543863593753,
+          "system_task": 0.00010082836966540514,
+          "output": 9.719999999999999e-05,
+          "replayed_history": 0.00027415593263170547,
+          "observations_new": 0.00023161025906695188
+        },
+        "component_tokens": {
+          "tool_schemas": 4093.4953946649257,
+          "system_task": 1038.7185545862558,
+          "output": 162.0,
+          "replayed_history": 3216.7176569691383,
+          "observations_new": 1544.0683937796794
+        },
+        "cache_misses": 3493
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench08_default_stages",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 11,
+        "wall_clock_s": 15.92,
+        "calls": 11,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 29291,
+        "cached_prompt_tokens": 23808,
+        "completion_tokens": 321,
+        "cost": 0.00280065,
+        "cost_gateway": 0.00280065,
+        "component_usd": {
+          "tool_schemas": 0.0007037923492531603,
+          "system_task": 0.00017615102628366295,
+          "output": 0.0001926,
+          "replayed_history": 0.0012966394236988204,
+          "observations_new": 0.00043146720076435636
+        },
+        "component_tokens": {
+          "tool_schemas": 8180.564488204986,
+          "system_task": 2047.4999930109368,
+          "output": 321.0,
+          "replayed_history": 16186.487513688367,
+          "observations_new": 2876.4480050957095
+        },
+        "cache_misses": 5483
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench09_project_root",
+        "model": "openai.gpt-4o-mini",
+        "success": true,
+        "stop_reason": "submitted",
+        "steps": 10,
+        "wall_clock_s": 12.99,
+        "calls": 10,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 27248,
+        "cached_prompt_tokens": 22528,
+        "completion_tokens": 421,
+        "cost": 0.0026502,
+        "cost_gateway": 0.0026501999999999997,
+        "component_usd": {
+          "tool_schemas": 0.0006537053093868988,
+          "system_task": 0.00016436880904999298,
+          "output": 0.0002526,
+          "replayed_history": 0.0012323956752492418,
+          "observations_new": 0.0003471302063138666
+        },
+        "component_tokens": {
+          "tool_schemas": 7473.03505132475,
+          "system_task": 1879.0330348198333,
+          "output": 421.0,
+          "replayed_history": 15581.730538429641,
+          "observations_new": 2314.201375425777
+        },
+        "cache_misses": 4720
+      },
+      {
+        "run": "bench_full_replay_none_retry_same_20261210_202302_run2",
+        "task_id": "bench10_deprecated_decorator",
+        "model": "openai.gpt-4o-mini",
+        "success": false,
+        "stop_reason": "token_budget",
+        "steps": 49,
+        "wall_clock_s": 86.15,
+        "calls": 47,
+        "disk_cache_calls": 0,
+        "prompt_tokens": 404670,
+        "cached_prompt_tokens": 375808,
+        "completion_tokens": 2470,
+        "cost": 0.033996900000000004,
+        "cost_gateway": 0.033996900000000004,
+        "component_usd": {
+          "tool_schemas": 0.0031006263960200136,
+          "system_task": 0.0008814639243619596,
+          "output": 0.0014819999999999998,
+          "replayed_history": 0.026406589353330248,
+          "observations_new": 0.0021262203262877827
+        },
+        "component_tokens": {
+          "tool_schemas": 39272.276441853544,
+          "system_task": 11080.157410084026,
+          "output": 2470.0,
+          "replayed_history": 340142.7639728105,
+          "observations_new": 14174.802175251882
+        },
+        "cache_misses": 28862
+      }
+    ]
+  },
   "bench_full_replay_none_routing [openai.gpt-4o-mini]": {
     "four_terms": {
       "attempts": 20,
       "successes": 19,
       "reviewed": "successful",
-      "term1_calls": 0.04228501500000001,
+      "term1_calls": 0.042285015,
       "term1_of_which_memory": 0.0,
       "term2_infra": 0.017714999999999998,
       "term3_retry_per_success": 0.00015789477631578943,
