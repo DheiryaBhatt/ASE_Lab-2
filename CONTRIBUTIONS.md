@@ -12,5 +12,7 @@ Replace the placeholders with the actual group members and summarize each person
 - Task 4: Implemented ReAct, plan-and-execute and act-only; Ran 90 benchmark attempts and compared success rates, steps, and costs; Prepared the Task 4 report, results tables, and logs.
 
 ## Simon Felix Wenzel (7290224)
+- Task 2 (together with Tobias): Implemented M1 (rule-based memory file) and M2 (model-mediated store with ADD/UPDATE/DELETE/NOOP) with the write policy, and the confirmation-gate mitigation against the poisoned document; wrote the report script (learning curve, memory share, change and poison metrics); ran the final evaluation (4 configurations × 6 tasks × 2 runs) and reviewed all memory entries by hand.
+- Video for Task 2
 
 ## Kaushal Chovatiya (4086885)
