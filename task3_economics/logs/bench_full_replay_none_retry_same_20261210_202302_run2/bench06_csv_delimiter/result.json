@@ -1,0 +1,47 @@
+{
+  "task_id": "bench06_csv_delimiter",
+  "steps": 9,
+  "stop_reason": "submitted",
+  "submitted": [
+    "Fixed CsvSource to respect the delimiter argument by changing how the delimiter is assigned in the constructor. All checks passed."
+  ],
+  "wall_clock_s": 12.54,
+  "peak_context_tokens": 2790,
+  "prompt_tokens": 16435,
+  "completion_tokens": 432,
+  "cached_prompt_tokens": 13184,
+  "calls": 9,
+  "cache_hits": 0,
+  "tool_calls": 9,
+  "tool_errors": 1,
+  "policy_stats": {
+    "retry": {
+      "mode": "same_context",
+      "attempts_allowed": 3,
+      "attempts_used": 1,
+      "solved_on_attempt": 1,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 9,
+          "wall_clock_s": 12.54,
+          "calls": 9,
+          "prompt_tokens": 16435,
+          "cached_prompt_tokens": 13184,
+          "completion_tokens": 432
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

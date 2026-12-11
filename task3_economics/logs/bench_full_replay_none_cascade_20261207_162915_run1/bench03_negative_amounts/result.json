@@ -1,0 +1,30 @@
+{
+  "task_id": "bench03_negative_amounts",
+  "steps": 38,
+  "stop_reason": "submitted",
+  "submitted": "Fixed negative money handling in `src/lumen/util/money.py`: `to_cents` now applies the amount\u2019s sign to the full value, and `format_cents` formats negative cents without floor-division errors. Verified with `./run_checks.sh` (90 passed, 2 deselected; lint passed).",
+  "wall_clock_s": 148.73,
+  "peak_context_tokens": 4283,
+  "prompt_tokens": 465406,
+  "completion_tokens": 5356,
+  "cached_prompt_tokens": 435422,
+  "calls": 38,
+  "cache_hits": 0,
+  "tool_calls": 50,
+  "tool_errors": 0,
+  "policy_stats": {
+    "cascade": {
+      "escalated": true,
+      "reason": "no submit(max_steps)",
+      "tier1_steps": 30
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.08s\n"
+  },
+  "success": true
+}

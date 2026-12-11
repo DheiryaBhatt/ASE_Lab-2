@@ -1,0 +1,29 @@
+{
+  "task_id": "bench07_parse_loose",
+  "steps": 7,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `parse_loose` to pass the German date components in the correct order to `date(year, month, day)`. Project checks pass: 90 passed, 2 deselected; lint clean.",
+  "wall_clock_s": 13.38,
+  "peak_context_tokens": 3808,
+  "prompt_tokens": 17412,
+  "completion_tokens": 366,
+  "cached_prompt_tokens": 13168,
+  "calls": 7,
+  "cache_hits": 0,
+  "tool_calls": 9,
+  "tool_errors": 0,
+  "policy_stats": {
+    "routing": {
+      "model": "openai.gpt-6-luna",
+      "reason": "issue-only -> strong"
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.10s\n"
+  },
+  "success": true
+}

@@ -1,0 +1,67 @@
+{
+  "task_id": "bench05_shared_errors",
+  "steps": 46,
+  "stop_reason": "submitted",
+  "submitted": "Fixed the issue of shared errors in pipeline runs by resetting the errors list at the beginning of the run method in the Pipeline class.",
+  "wall_clock_s": 100.75,
+  "peak_context_tokens": 5620,
+  "prompt_tokens": 291085,
+  "completion_tokens": 2577,
+  "cached_prompt_tokens": 260480,
+  "calls": 46,
+  "cache_hits": 0,
+  "tool_calls": 48,
+  "tool_errors": 2,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 3,
+      "solved_on_attempt": 3,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": false,
+          "stop_reason": "submitted",
+          "steps": 7,
+          "wall_clock_s": 10.03,
+          "calls": 7,
+          "prompt_tokens": 17576,
+          "cached_prompt_tokens": 12672,
+          "completion_tokens": 262
+        },
+        {
+          "attempt": 2,
+          "success": false,
+          "stop_reason": "submitted",
+          "steps": 26,
+          "wall_clock_s": 62.44,
+          "calls": 26,
+          "prompt_tokens": 229447,
+          "cached_prompt_tokens": 210048,
+          "completion_tokens": 1584
+        },
+        {
+          "attempt": 3,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 13,
+          "wall_clock_s": 28.28,
+          "calls": 13,
+          "prompt_tokens": 44062,
+          "cached_prompt_tokens": 37760,
+          "completion_tokens": 731
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

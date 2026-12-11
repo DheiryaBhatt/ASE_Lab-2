@@ -1,0 +1,1033 @@
+{
+  "trajectory": "task3_economics/logs/bench_full_replay_none_cascade_20261207_162915_run1/bench02_validation_index",
+  "success": true,
+  "stop_reason": "submitted",
+  "steps": 42,
+  "total_cost": 0.025892239999999993,
+  "growth": {
+    "system_task": {
+      "first_call_tokens": 115.43584905660377,
+      "last_call_tokens": 191.63010162929504,
+      "largest_tokens": 195.11960441481804,
+      "largest_at": "step30",
+      "total_tokens": 7571.490911089346,
+      "total_usd": 0.00048205552674966646,
+      "share_of_cost": 0.01861776063985451
+    },
+    "tool_schemas": {
+      "first_call_tokens": 518.5641509433962,
+      "last_call_tokens": 860.8461042103565,
+      "largest_tokens": 876.5217462572396,
+      "largest_at": "step30",
+      "total_tokens": 34012.86331561898,
+      "total_usd": 0.002165503324828812,
+      "share_of_cost": 0.083635225257792
+    },
+    "memory_notes": {
+      "first_call_tokens": 0,
+      "last_call_tokens": 0,
+      "largest_tokens": 0,
+      "largest_at": "step1",
+      "total_tokens": 0,
+      "total_usd": 0.0,
+      "share_of_cost": 0.0
+    },
+    "observations_new": {
+      "first_call_tokens": 0,
+      "last_call_tokens": 61.559929020809804,
+      "largest_tokens": 1035.9922178988327,
+      "largest_at": "step2",
+      "total_tokens": 16921.479806168445,
+      "total_usd": 0.002426066624579094,
+      "share_of_cost": 0.09369859944829395
+    },
+    "replayed_history": {
+      "first_call_tokens": 0,
+      "last_call_tokens": 5040.963865139539,
+      "largest_tokens": 17405.073106764285,
+      "largest_at": "step30",
+      "total_tokens": 252891.16596712323,
+      "total_usd": 0.017227014523842427,
+      "share_of_cost": 0.6653350395269946
+    },
+    "output": {
+      "first_call_tokens": 20,
+      "last_call_tokens": 63,
+      "largest_tokens": 372,
+      "largest_at": "step25",
+      "total_tokens": 6258,
+      "total_usd": 0.0035915999999999995,
+      "share_of_cost": 0.1387133751270651
+    }
+  },
+  "events": [
+    {
+      "timestamp": "2026-12-07T15:32:31.267673+00:00",
+      "run_id": "bench_full_replay_none_cascade_20261207_162915_run1/bench02_validation_index",
+      "type": "cascade",
+      "tier1_model": "openai.gpt-4o-mini",
+      "escalate": true,
+      "reason": "no submit(max_steps)"
+    }
+  ],
+  "calls": [
+    {
+      "call": 1,
+      "tag": "step1",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 634,
+      "cached_prompt_tokens": 0,
+      "tokens": {
+        "tool_schemas": 518.5641509433962,
+        "system_task": 115.43584905660377,
+        "output": 20
+      },
+      "usd": {
+        "tool_schemas": 7.778462264150941e-05,
+        "system_task": 1.7315377358490565e-05,
+        "output": 1.2e-05
+      },
+      "cost": 0.00010709999999999999,
+      "cumulative_cost": 0.00010709999999999999
+    },
+    {
+      "call": 2,
+      "tag": "step2",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 1446,
+      "cached_prompt_tokens": 0,
+      "tokens": {
+        "tool_schemas": 675.1114701130856,
+        "system_task": 150.2843295638126,
+        "replayed_history": 10.122778675282714,
+        "observations_new": 610.481421647819,
+        "output": 21
+      },
+      "usd": {
+        "tool_schemas": 0.00010126672051696284,
+        "system_task": 2.254264943457189e-05,
+        "replayed_history": 1.518416801292407e-06,
+        "observations_new": 9.157221324717286e-05,
+        "output": 1.26e-05
+      },
+      "cost": 0.0002295,
+      "cumulative_cost": 0.0003366
+    },
+    {
+      "call": 3,
+      "tag": "step3",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 1525,
+      "cached_prompt_tokens": 1408,
+      "tokens": {
+        "tool_schemas": 688.9916623241271,
+        "system_task": 153.37415320479414,
+        "replayed_history": 644.4893173527879,
+        "observations_new": 38.144867118290776,
+        "output": 31
+      },
+      "usd": {
+        "tool_schemas": 5.1674374674309536e-05,
+        "system_task": 1.150306149035956e-05,
+        "replayed_history": 5.425083376758727e-05,
+        "observations_new": 5.721730067743616e-06,
+        "output": 1.8599999999999998e-05
+      },
+      "cost": 0.00014175,
+      "cumulative_cost": 0.00047835
+    },
+    {
+      "call": 4,
+      "tag": "step4",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 1581,
+      "cached_prompt_tokens": 1536,
+      "tokens": {
+        "tool_schemas": 700.0648621041879,
+        "system_task": 155.8391215526047,
+        "replayed_history": 711.3692543411645,
+        "observations_new": 13.7267620020429,
+        "output": 31
+      },
+      "usd": {
+        "tool_schemas": 5.250486465781409e-05,
+        "system_task": 1.1687934116445351e-05,
+        "replayed_history": 5.569818692543412e-05,
+        "observations_new": 2.059014300306435e-06,
+        "output": 1.8599999999999998e-05
+      },
+      "cost": 0.00014054999999999997,
+      "cumulative_cost": 0.0006188999999999999
+    },
+    {
+      "call": 5,
+      "tag": "step5",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 1945,
+      "cached_prompt_tokens": 1536,
+      "tokens": {
+        "tool_schemas": 732.2253582283978,
+        "system_task": 162.99826313504124,
+        "replayed_history": 776.9865392965697,
+        "observations_new": 272.7898393399913,
+        "output": 31
+      },
+      "usd": {
+        "tool_schemas": 5.491690186712983e-05,
+        "system_task": 1.2224869735128093e-05,
+        "replayed_history": 6.84897524967434e-05,
+        "observations_new": 4.091847590099869e-05,
+        "output": 1.8599999999999998e-05
+      },
+      "cost": 0.00019514999999999997,
+      "cumulative_cost": 0.0008140499999999999
+    },
+    {
+      "call": 6,
+      "tag": "step6",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 2111,
+      "cached_prompt_tokens": 1920,
+      "tokens": {
+        "tool_schemas": 747.0355102040817,
+        "system_task": 166.29510204081632,
+        "replayed_history": 1089.965306122449,
+        "observations_new": 107.70408163265306,
+        "output": 329
+      },
+      "usd": {
+        "tool_schemas": 5.6027663265306126e-05,
+        "system_task": 1.2472132653061223e-05,
+        "replayed_history": 8.799459183673469e-05,
+        "observations_new": 1.6155612244897958e-05,
+        "output": 0.0001974
+      },
+      "cost": 0.00037005,
+      "cumulative_cost": 0.0011841
+    },
+    {
+      "call": 7,
+      "tag": "step7",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 2479,
+      "cached_prompt_tokens": 2304,
+      "tokens": {
+        "tool_schemas": 768.977817531306,
+        "system_task": 171.17960644007155,
+        "replayed_history": 1515.7821109123436,
+        "observations_new": 23.06046511627907,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 5.767333631484794e-05,
+        "system_task": 1.2838470483005365e-05,
+        "replayed_history": 0.00012507912343470484,
+        "observations_new": 3.4590697674418604e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.00020924999999999996,
+      "cumulative_cost": 0.00139335
+    },
+    {
+      "call": 8,
+      "tag": "step8",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 3523,
+      "cached_prompt_tokens": 2432,
+      "tokens": {
+        "tool_schemas": 800.4300314465409,
+        "system_task": 178.18107966457023,
+        "replayed_history": 1611.0154612159329,
+        "observations_new": 933.3734276729559,
+        "output": 240
+      },
+      "usd": {
+        "tool_schemas": 6.003225235849056e-05,
+        "system_task": 1.3363580974842766e-05,
+        "replayed_history": 0.00013264815251572327,
+        "observations_new": 0.00014000601415094338,
+        "output": 0.000144
+      },
+      "cost": 0.00049005,
+      "cumulative_cost": 0.0018834
+    },
+    {
+      "call": 9,
+      "tag": "step9",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 3802,
+      "cached_prompt_tokens": 3712,
+      "tokens": {
+        "tool_schemas": 809.9100737100737,
+        "system_task": 180.29140049140048,
+        "replayed_history": 2787.510565110565,
+        "observations_new": 24.287960687960688,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.074325552825552e-05,
+        "system_task": 1.3521855036855036e-05,
+        "replayed_history": 0.00021399169533169532,
+        "observations_new": 3.6431941031941027e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.00030209999999999997,
+      "cumulative_cost": 0.0021855
+    },
+    {
+      "call": 10,
+      "tag": "step10",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 4846,
+      "cached_prompt_tokens": 3712,
+      "tokens": {
+        "tool_schemas": 825.2763700648202,
+        "system_task": 183.71204085641327,
+        "replayed_history": 2874.6650952661557,
+        "observations_new": 962.3464938126104,
+        "output": 301
+      },
+      "usd": {
+        "tool_schemas": 6.189572775486152e-05,
+        "system_task": 1.3778403064230995e-05,
+        "replayed_history": 0.00022847389510901586,
+        "observations_new": 0.00014435197407189156,
+        "output": 0.0001806
+      },
+      "cost": 0.0006291000000000001,
+      "cumulative_cost": 0.0028146
+    },
+    {
+      "call": 11,
+      "tag": "step11",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 5186,
+      "cached_prompt_tokens": 5120,
+      "tokens": {
+        "tool_schemas": 831.2556849694953,
+        "system_task": 185.04307635422444,
+        "replayed_history": 4144.773155851359,
+        "observations_new": 24.92808282492143,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.234417637271214e-05,
+        "system_task": 1.3878230726566833e-05,
+        "replayed_history": 0.00031393838047698286,
+        "observations_new": 3.739212423738214e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.00040409999999999996,
+      "cumulative_cost": 0.0032187
+    },
+    {
+      "call": 12,
+      "tag": "step12",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 6230,
+      "cached_prompt_tokens": 5120,
+      "tokens": {
+        "tool_schemas": 840.0326594090202,
+        "system_task": 186.99688958009332,
+        "replayed_history": 4223.4167962674965,
+        "observations_new": 979.5536547433903,
+        "output": 241
+      },
+      "usd": {
+        "tool_schemas": 6.300244945567651e-05,
+        "system_task": 1.4024766718506999e-05,
+        "replayed_history": 0.00032653973561430784,
+        "observations_new": 0.00014693304821150854,
+        "output": 0.0001446
+      },
+      "cost": 0.0006951,
+      "cumulative_cost": 0.0039138
+    },
+    {
+      "call": 13,
+      "tag": "step13",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 6510,
+      "cached_prompt_tokens": 6400,
+      "tokens": {
+        "tool_schemas": 843.7987741067424,
+        "system_task": 187.8352519061145,
+        "replayed_history": 5453.061743160412,
+        "observations_new": 25.304230826730453,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.328490805800567e-05,
+        "system_task": 1.4087643892958587e-05,
+        "replayed_history": 0.0004153318134250262,
+        "observations_new": 3.7956346240095676e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.0005067,
+      "cumulative_cost": 0.0044205
+    },
+    {
+      "call": 14,
+      "tag": "step14",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 7554,
+      "cached_prompt_tokens": 6400,
+      "tokens": {
+        "tool_schemas": 849.4575875486381,
+        "system_task": 189.09494163424122,
+        "replayed_history": 5524.903501945525,
+        "observations_new": 990.5439688715953,
+        "output": 329
+      },
+      "usd": {
+        "tool_schemas": 6.370931906614786e-05,
+        "system_task": 1.4182120622568094e-05,
+        "replayed_history": 0.00042662696498054473,
+        "observations_new": 0.0001485815953307393,
+        "output": 0.0001974
+      },
+      "cost": 0.0008505,
+      "cumulative_cost": 0.005271
+    },
+    {
+      "call": 15,
+      "tag": "step15",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 7922,
+      "cached_prompt_tokens": 7680,
+      "tokens": {
+        "tool_schemas": 852.6845437616387,
+        "system_task": 189.81328367473617,
+        "replayed_history": 6853.93147113594,
+        "observations_new": 25.570701427684668,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.39513407821229e-05,
+        "system_task": 1.4235996275605212e-05,
+        "replayed_history": 0.0005302770577281192,
+        "observations_new": 3.8356052141527e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.0006225,
+      "cumulative_cost": 0.005893499999999999
+    },
+    {
+      "call": 16,
+      "tag": "step16",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 8966,
+      "cached_prompt_tokens": 7808,
+      "tokens": {
+        "tool_schemas": 856.4920669898634,
+        "system_task": 190.66086381665932,
+        "replayed_history": 6920.10026443367,
+        "observations_new": 998.7468047598061,
+        "output": 310
+      },
+      "usd": {
+        "tool_schemas": 6.423690502423974e-05,
+        "system_task": 1.4299564786249449e-05,
+        "replayed_history": 0.0005309515094755397,
+        "observations_new": 0.00014981202071397088,
+        "output": 0.000186
+      },
+      "cost": 0.0009452999999999999,
+      "cumulative_cost": 0.006838799999999999
+    },
+    {
+      "call": 17,
+      "tag": "step17",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 9315,
+      "cached_prompt_tokens": 9088,
+      "tokens": {
+        "tool_schemas": 858.7033492822966,
+        "system_task": 191.1531100478469,
+        "replayed_history": 8239.392344497608,
+        "observations_new": 25.751196172248804,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.440275119617225e-05,
+        "system_task": 1.4336483253588516e-05,
+        "replayed_history": 0.0006330480861244015,
+        "observations_new": 3.8626794258373205e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.00072585,
+      "cumulative_cost": 0.007564649999999999
+    },
+    {
+      "call": 18,
+      "tag": "step18",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 10359,
+      "cached_prompt_tokens": 9216,
+      "tokens": {
+        "tool_schemas": 861.428448110493,
+        "system_task": 191.75973527719162,
+        "replayed_history": 8301.308747362364,
+        "observations_new": 1004.5030692499521,
+        "output": 366
+      },
+      "usd": {
+        "tool_schemas": 6.460713360828698e-05,
+        "system_task": 1.4381980145789372e-05,
+        "replayed_history": 0.0006329854258584308,
+        "observations_new": 0.00015067546038749282,
+        "output": 0.0002196
+      },
+      "cost": 0.0010822499999999999,
+      "cumulative_cost": 0.008646899999999999
+    },
+    {
+      "call": 19,
+      "tag": "step19",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 10764,
+      "cached_prompt_tokens": 10624,
+      "tokens": {
+        "tool_schemas": 863.3905079100749,
+        "system_task": 192.19650291423812,
+        "replayed_history": 9682.521232306412,
+        "observations_new": 25.891756869275603,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.475428809325562e-05,
+        "system_task": 1.441473771856786e-05,
+        "replayed_history": 0.0007347472106577853,
+        "observations_new": 3.88376353039134e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.000828,
+      "cumulative_cost": 0.0094749
+    },
+    {
+      "call": 20,
+      "tag": "step20",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 11808,
+      "cached_prompt_tokens": 10752,
+      "tokens": {
+        "tool_schemas": 865.3876584953508,
+        "system_task": 192.64108199492816,
+        "replayed_history": 9740.851394759087,
+        "observations_new": 1009.119864750634,
+        "output": 366
+      },
+      "usd": {
+        "tool_schemas": 6.49040743871513e-05,
+        "system_task": 1.4448081149619611e-05,
+        "replayed_history": 0.0007340798647506337,
+        "observations_new": 0.00015136797971259508,
+        "output": 0.0002196
+      },
+      "cost": 0.0011844,
+      "cumulative_cost": 0.0106593
+    },
+    {
+      "call": 21,
+      "tag": "step21",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 12213,
+      "cached_prompt_tokens": 12032,
+      "tokens": {
+        "tool_schemas": 866.8580433892755,
+        "system_task": 192.96839950880067,
+        "replayed_history": 11127.177814162915,
+        "observations_new": 25.995742939009414,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.501435325419565e-05,
+        "system_task": 1.4472629963160048e-05,
+        "replayed_history": 0.0008461636553417925,
+        "observations_new": 3.899361440851412e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.00093975,
+      "cumulative_cost": 0.01159905
+    },
+    {
+      "call": 22,
+      "tag": "step22",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 13257,
+      "cached_prompt_tokens": 12160,
+      "tokens": {
+        "tool_schemas": 868.375566636446,
+        "system_task": 193.30621033544875,
+        "replayed_history": 11182.714188576609,
+        "observations_new": 1012.6040344514959,
+        "output": 363
+      },
+      "usd": {
+        "tool_schemas": 6.512816749773345e-05,
+        "system_task": 1.4497965775158658e-05,
+        "replayed_history": 0.0008450332615593827,
+        "observations_new": 0.00015189060516772437,
+        "output": 0.00021779999999999998
+      },
+      "cost": 0.0012943499999999999,
+      "cumulative_cost": 0.0128934
+    },
+    {
+      "call": 23,
+      "tag": "step23",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 13659,
+      "cached_prompt_tokens": 13568,
+      "tokens": {
+        "tool_schemas": 869.9296995518989,
+        "system_task": 193.65217071916553,
+        "replayed_history": 12569.330272533609,
+        "observations_new": 26.087857195327995,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.524472746639242e-05,
+        "system_task": 1.4523912803937413e-05,
+        "replayed_history": 0.0009475681811503708,
+        "observations_new": 3.913178579299199e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.00104145,
+      "cumulative_cost": 0.013934849999999999
+    },
+    {
+      "call": 24,
+      "tag": "step24",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 14703,
+      "cached_prompt_tokens": 13568,
+      "tokens": {
+        "tool_schemas": 871.0879458794589,
+        "system_task": 193.91000410004102,
+        "replayed_history": 12622.235137351374,
+        "observations_new": 1015.7669126691268,
+        "output": 371
+      },
+      "usd": {
+        "tool_schemas": 6.533159594095942e-05,
+        "system_task": 1.4543250307503077e-05,
+        "replayed_history": 0.0009556101168511689,
+        "observations_new": 0.000152365036900369,
+        "output": 0.0002226
+      },
+      "cost": 0.0014104499999999997,
+      "cumulative_cost": 0.0153453
+    },
+    {
+      "call": 25,
+      "tag": "step25",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 15226,
+      "cached_prompt_tokens": 14976,
+      "tokens": {
+        "tool_schemas": 872.0976415405959,
+        "system_task": 194.13476910880624,
+        "replayed_history": 14019.95032040695,
+        "observations_new": 139.817268943648,
+        "output": 372
+      },
+      "usd": {
+        "tool_schemas": 6.540732311554469e-05,
+        "system_task": 1.456010768316047e-05,
+        "replayed_history": 0.0010597599788597473,
+        "observations_new": 2.09725903415472e-05,
+        "output": 0.00022319999999999998
+      },
+      "cost": 0.0013839000000000002,
+      "cumulative_cost": 0.0167292
+    },
+    {
+      "call": 26,
+      "tag": "step26",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 15637,
+      "cached_prompt_tokens": 15488,
+      "tokens": {
+        "tool_schemas": 873.2546859903382,
+        "system_task": 194.3923349436393,
+        "replayed_history": 14543.16541062802,
+        "observations_new": 26.187568438003222,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.549410144927537e-05,
+        "system_task": 1.4579425120772944e-05,
+        "replayed_history": 0.0010999483381642502,
+        "observations_new": 3.928135265700483e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.00119415,
+      "cumulative_cost": 0.01792335
+    },
+    {
+      "call": 27,
+      "tag": "step27",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 16681,
+      "cached_prompt_tokens": 15616,
+      "tokens": {
+        "tool_schemas": 874.0739151456546,
+        "system_task": 194.57470083403845,
+        "replayed_history": 14593.102562552884,
+        "observations_new": 1019.2488214674242,
+        "output": 356
+      },
+      "usd": {
+        "tool_schemas": 6.55555436359241e-05,
+        "system_task": 1.4593102562552883e-05,
+        "replayed_history": 0.0010979140305814093,
+        "observations_new": 0.00015288732322011364,
+        "output": 0.0002136
+      },
+      "cost": 0.00154455,
+      "cumulative_cost": 0.0194679
+    },
+    {
+      "call": 28,
+      "tag": "step28",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 17076,
+      "cached_prompt_tokens": 17024,
+      "tokens": {
+        "tool_schemas": 875.0970563896441,
+        "system_task": 194.802458919494,
+        "replayed_history": 15979.857666390824,
+        "observations_new": 26.242818300035463,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.56322792292233e-05,
+        "system_task": 1.461018441896205e-05,
+        "replayed_history": 0.0012004211136068099,
+        "observations_new": 3.936422745005319e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.0012948,
+      "cumulative_cost": 0.0207627
+    },
+    {
+      "call": 29,
+      "tag": "step29",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 18120,
+      "cached_prompt_tokens": 17024,
+      "tokens": {
+        "tool_schemas": 875.7478120296561,
+        "system_task": 194.9473214783433,
+        "replayed_history": 16028.104130665033,
+        "observations_new": 1021.2007358269692,
+        "output": 344
+      },
+      "usd": {
+        "tool_schemas": 6.56810859022242e-05,
+        "system_task": 1.4621049110875747e-05,
+        "replayed_history": 0.0012077177546128551,
+        "observations_new": 0.00015318011037404537,
+        "output": 0.0002064
+      },
+      "cost": 0.0016476000000000001,
+      "cumulative_cost": 0.022410299999999998
+    },
+    {
+      "call": 30,
+      "tag": "step30",
+      "model": "openai.gpt-4o-mini",
+      "prompt_tokens": 18503,
+      "cached_prompt_tokens": 18432,
+      "tokens": {
+        "tool_schemas": 876.5217462572396,
+        "system_task": 195.11960441481804,
+        "replayed_history": 17405.073106764285,
+        "observations_new": 26.285542563654243,
+        "output": 17
+      },
+      "usd": {
+        "tool_schemas": 6.573913096929296e-05,
+        "system_task": 1.463397033111135e-05,
+        "replayed_history": 0.001308734067315047,
+        "observations_new": 3.942831384548136e-06,
+        "output": 1.0199999999999999e-05
+      },
+      "cost": 0.00140325,
+      "cumulative_cost": 0.023813549999999996
+    },
+    {
+      "call": 31,
+      "tag": "step1",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 637,
+      "cached_prompt_tokens": 0,
+      "tokens": {
+        "tool_schemas": 521.0179245283019,
+        "system_task": 115.98207547169812,
+        "output": 14
+      },
+      "usd": {
+        "tool_schemas": 6.512724056603774e-05,
+        "system_task": 1.4497759433962267e-05,
+        "output": 7e-06
+      },
+      "cost": 8.6625e-05,
+      "cumulative_cost": 0.023900174999999996
+    },
+    {
+      "call": 32,
+      "tag": "step2",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 1917,
+      "cached_prompt_tokens": 0,
+      "tokens": {
+        "tool_schemas": 718.5642023346304,
+        "system_task": 159.95719844357978,
+        "replayed_history": 2.4863813229571985,
+        "observations_new": 1035.9922178988327,
+        "output": 94
+      },
+      "usd": {
+        "tool_schemas": 8.98205252918288e-05,
+        "system_task": 1.9994649805447472e-05,
+        "replayed_history": 3.107976653696498e-07,
+        "observations_new": 0.0001294990272373541,
+        "output": 4.7e-05
+      },
+      "cost": 0.000286625,
+      "cumulative_cost": 0.024186799999999994
+    },
+    {
+      "call": 33,
+      "tag": "step3",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 2772,
+      "cached_prompt_tokens": 1914,
+      "tokens": {
+        "tool_schemas": 779.0353322528363,
+        "system_task": 173.41847649918964,
+        "replayed_history": 1170.7993517017828,
+        "observations_new": 648.7468395461913,
+        "output": 38
+      },
+      "usd": {
+        "tool_schemas": 7.790353322528363e-06,
+        "system_task": 1.7341847649918964e-06,
+        "replayed_history": 3.577210696920584e-05,
+        "observations_new": 8.10933549432739e-05,
+        "output": 1.9e-05
+      },
+      "cost": 0.00014539,
+      "cumulative_cost": 0.024332189999999993
+    },
+    {
+      "call": 34,
+      "tag": "step4",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 3206,
+      "cached_prompt_tokens": 2769,
+      "tokens": {
+        "tool_schemas": 795.7635270541083,
+        "system_task": 177.14228456913827,
+        "replayed_history": 1869.6312625250503,
+        "observations_new": 363.4629258517034,
+        "output": 46
+      },
+      "usd": {
+        "tool_schemas": 7.957635270541084e-06,
+        "system_task": 1.7714228456913829e-06,
+        "replayed_history": 2.7153076152304595e-05,
+        "observations_new": 4.5432865731462926e-05,
+        "output": 2.3e-05
+      },
+      "cost": 0.000105315,
+      "cumulative_cost": 0.024437504999999995
+    },
+    {
+      "call": 35,
+      "tag": "step5",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 3456,
+      "cached_prompt_tokens": 3203,
+      "tokens": {
+        "tool_schemas": 805.9042495965573,
+        "system_task": 179.3996772458311,
+        "replayed_history": 2270.8466917697688,
+        "observations_new": 199.84938138784293,
+        "output": 131
+      },
+      "usd": {
+        "tool_schemas": 8.059042495965572e-06,
+        "system_task": 1.793996772458311e-06,
+        "replayed_history": 2.8820788058095775e-05,
+        "observations_new": 2.4981172673480366e-05,
+        "output": 6.55e-05
+      },
+      "cost": 0.000129155,
+      "cumulative_cost": 0.024566659999999994
+    },
+    {
+      "call": 36,
+      "tag": "step6",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 3832,
+      "cached_prompt_tokens": 3453,
+      "tokens": {
+        "tool_schemas": 815.8998035363459,
+        "system_task": 181.62475442043223,
+        "replayed_history": 2509.8094302554027,
+        "observations_new": 324.6660117878193,
+        "output": 304
+      },
+      "usd": {
+        "tool_schemas": 8.158998035363458e-06,
+        "system_task": 1.8162475442043223e-06,
+        "replayed_history": 3.13465029469548e-05,
+        "observations_new": 4.058325147347741e-05,
+        "output": 0.000152
+      },
+      "cost": 0.000233905,
+      "cumulative_cost": 0.024800564999999993
+    },
+    {
+      "call": 37,
+      "tag": "step7",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 4023,
+      "cached_prompt_tokens": 3829,
+      "tokens": {
+        "tool_schemas": 822.2397454031118,
+        "system_task": 183.03606789250355,
+        "replayed_history": 2867.881188118812,
+        "observations_new": 149.84299858557284,
+        "output": 268
+      },
+      "usd": {
+        "tool_schemas": 8.222397454031118e-06,
+        "system_task": 1.8303606789250355e-06,
+        "replayed_history": 3.375686704384731e-05,
+        "observations_new": 1.8730374823196605e-05,
+        "output": 0.000134
+      },
+      "cost": 0.00019653999999999999,
+      "cumulative_cost": 0.02499710499999999
+    },
+    {
+      "call": 38,
+      "tag": "step8",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 4681,
+      "cached_prompt_tokens": 4020,
+      "tokens": {
+        "tool_schemas": 831.815331010453,
+        "system_task": 185.16765730682516,
+        "replayed_history": 3064.3808157409303,
+        "observations_new": 599.6361959417914,
+        "output": 70
+      },
+      "usd": {
+        "tool_schemas": 8.31815331010453e-06,
+        "system_task": 1.8516765730682514e-06,
+        "replayed_history": 3.7700645624103294e-05,
+        "observations_new": 7.495452449272393e-05,
+        "output": 3.5e-05
+      },
+      "cost": 0.000157825,
+      "cumulative_cost": 0.025154929999999992
+    },
+    {
+      "call": 39,
+      "tag": "step9",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 5124,
+      "cached_prompt_tokens": 4678,
+      "tokens": {
+        "tool_schemas": 838.0509337860781,
+        "system_task": 186.5557441992077,
+        "replayed_history": 3700.1833616298813,
+        "observations_new": 399.20996038483304,
+        "output": 345
+      },
+      "usd": {
+        "tool_schemas": 8.380509337860782e-06,
+        "system_task": 1.8655574419920772e-06,
+        "replayed_history": 4.238268817204309e-05,
+        "observations_new": 4.990124504810413e-05,
+        "output": 0.0001725
+      },
+      "cost": 0.00027502999999999995,
+      "cumulative_cost": 0.02542995999999999
+    },
+    {
+      "call": 40,
+      "tag": "step10",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 5952,
+      "cached_prompt_tokens": 5121,
+      "tokens": {
+        "tool_schemas": 853.8027796161482,
+        "system_task": 190.06221045665123,
+        "replayed_history": 4230.607544672403,
+        "observations_new": 677.5274652547981,
+        "output": 206
+      },
+      "usd": {
+        "tool_schemas": 8.538027796161482e-06,
+        "system_task": 1.9006221045665124e-06,
+        "replayed_history": 5.9955416942422236e-05,
+        "observations_new": 8.469093315684977e-05,
+        "output": 0.000103
+      },
+      "cost": 0.000258085,
+      "cumulative_cost": 0.025688044999999993
+    },
+    {
+      "call": 41,
+      "tag": "step11",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 6061,
+      "cached_prompt_tokens": 5949,
+      "tokens": {
+        "tool_schemas": 857.6606822262119,
+        "system_task": 190.9210053859964,
+        "replayed_history": 4986.698384201077,
+        "observations_new": 25.71992818671454,
+        "output": 53
+      },
+      "usd": {
+        "tool_schemas": 8.57660682226212e-06,
+        "system_task": 1.9092100538599644e-06,
+        "replayed_history": 5.978919210053858e-05,
+        "observations_new": 3.2149910233393175e-06,
+        "output": 2.65e-05
+      },
+      "cost": 9.999000000000001e-05,
+      "cumulative_cost": 0.025788034999999994
+    },
+    {
+      "call": 42,
+      "tag": "step12",
+      "model": "openai.gpt-6-luna",
+      "prompt_tokens": 6155,
+      "cached_prompt_tokens": 6058,
+      "tokens": {
+        "tool_schemas": 860.8461042103565,
+        "system_task": 191.63010162929504,
+        "replayed_history": 5040.963865139539,
+        "observations_new": 61.559929020809804,
+        "output": 63
+      },
+      "usd": {
+        "tool_schemas": 8.608461042103566e-06,
+        "system_task": 1.9163010162929506e-06,
+        "replayed_history": 5.4485246814002285e-05,
+        "observations_new": 7.694991127601226e-06,
+        "output": 3.15e-05
+      },
+      "cost": 0.000104205,
+      "cumulative_cost": 0.025892239999999993
+    }
+  ]
+}

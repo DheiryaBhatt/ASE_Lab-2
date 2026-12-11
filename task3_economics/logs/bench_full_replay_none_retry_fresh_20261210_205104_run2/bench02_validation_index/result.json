@@ -1,0 +1,67 @@
+{
+  "task_id": "bench02_validation_index",
+  "steps": 81,
+  "stop_reason": "submitted",
+  "submitted": "Modified the error reporting in validate_all to correctly reflect the index of the record: changed from using index + 1 to using index.",
+  "wall_clock_s": 176.03,
+  "peak_context_tokens": 4530,
+  "prompt_tokens": 356798,
+  "completion_tokens": 6273,
+  "cached_prompt_tokens": 331392,
+  "calls": 81,
+  "cache_hits": 0,
+  "tool_calls": 87,
+  "tool_errors": 17,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 3,
+      "solved_on_attempt": 3,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": false,
+          "stop_reason": "max_steps",
+          "steps": 30,
+          "wall_clock_s": 46.42,
+          "calls": 30,
+          "prompt_tokens": 102713,
+          "cached_prompt_tokens": 95360,
+          "completion_tokens": 1354
+        },
+        {
+          "attempt": 2,
+          "success": false,
+          "stop_reason": "max_steps",
+          "steps": 30,
+          "wall_clock_s": 74.31,
+          "calls": 30,
+          "prompt_tokens": 194917,
+          "cached_prompt_tokens": 182144,
+          "completion_tokens": 3712
+        },
+        {
+          "attempt": 3,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 21,
+          "wall_clock_s": 55.3,
+          "calls": 21,
+          "prompt_tokens": 59168,
+          "cached_prompt_tokens": 53888,
+          "completion_tokens": 1207
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

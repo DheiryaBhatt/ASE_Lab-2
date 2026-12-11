@@ -1,0 +1,1 @@
+Found an issue in the validation logic in 'validate_all' function regarding handling of empty records. Fixed it by ensuring the function correctly identifies when a record is missing required fields and properly handles strict validation, ensuring the indexes match the expected record numbers.

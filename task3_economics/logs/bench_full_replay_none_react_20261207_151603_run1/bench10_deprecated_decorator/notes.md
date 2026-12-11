@@ -1,0 +1,1 @@
+The latest changes did not resolve the transformation issues. Investigating the source of NoneType references in transformation records after flattening them. It appears that missing values in records are causing transformations to fail.

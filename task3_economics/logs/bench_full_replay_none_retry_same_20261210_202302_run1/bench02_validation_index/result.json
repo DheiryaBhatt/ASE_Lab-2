@@ -1,0 +1,58 @@
+{
+  "task_id": "bench02_validation_index",
+  "steps": 23,
+  "stop_reason": "submitted",
+  "submitted": [
+    "Adjusted the record index reporting for the validation errors in the 'validate_all' function to align correctly with 1-based indexing, ensuring error messages now accurately reflect the intended record number."
+  ],
+  "wall_clock_s": 38.379999999999995,
+  "peak_context_tokens": 10662,
+  "prompt_tokens": 124163,
+  "completion_tokens": 732,
+  "cached_prompt_tokens": 111872,
+  "calls": 23,
+  "cache_hits": 0,
+  "tool_calls": 23,
+  "tool_errors": 2,
+  "policy_stats": {
+    "retry": {
+      "mode": "same_context",
+      "attempts_allowed": 3,
+      "attempts_used": 2,
+      "solved_on_attempt": 2,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": false,
+          "stop_reason": "submitted",
+          "steps": 12,
+          "wall_clock_s": 21.72,
+          "calls": 12,
+          "prompt_tokens": 34332,
+          "cached_prompt_tokens": 27904,
+          "completion_tokens": 375
+        },
+        {
+          "attempt": 2,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 11,
+          "wall_clock_s": 16.66,
+          "calls": 11,
+          "prompt_tokens": 89831,
+          "cached_prompt_tokens": 83968,
+          "completion_tokens": 357
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

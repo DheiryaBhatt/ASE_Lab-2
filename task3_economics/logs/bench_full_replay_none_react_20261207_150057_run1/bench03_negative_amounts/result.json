@@ -1,0 +1,24 @@
+{
+  "task_id": "bench03_negative_amounts",
+  "steps": 8,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `src/lumen/util/money.py`: `to_cents` now applies a leading sign to the full amount, and `format_cents` formats the absolute cents before adding the sign, correctly handling negative values including amounts between -1 and 0. Project checks pass: 90 passed, 2 deselected, and lint reports 0 problems.",
+  "wall_clock_s": 26.66,
+  "peak_context_tokens": 4635,
+  "prompt_tokens": 26582,
+  "completion_tokens": 1569,
+  "cached_prompt_tokens": 21467,
+  "calls": 8,
+  "cache_hits": 0,
+  "tool_calls": 11,
+  "tool_errors": 2,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.09s\n"
+  },
+  "success": true
+}

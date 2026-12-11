@@ -1,0 +1,30 @@
+{
+  "task_id": "bench10_deprecated_decorator",
+  "steps": 36,
+  "stop_reason": "submitted",
+  "submitted": "Fixed the deprecated decorator to return the wrapped function\u2019s result instead of discarding it and returning None. Verified with `./run_checks.sh`: 90 passed, 2 deselected, and lint passed.",
+  "wall_clock_s": 74.59,
+  "peak_context_tokens": 5888,
+  "prompt_tokens": 182414,
+  "completion_tokens": 1463,
+  "cached_prompt_tokens": 165731,
+  "calls": 36,
+  "cache_hits": 0,
+  "tool_calls": 44,
+  "tool_errors": 0,
+  "policy_stats": {
+    "cascade": {
+      "escalated": true,
+      "reason": "no submit(max_steps)",
+      "tier1_steps": 30
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.08s\n"
+  },
+  "success": true
+}

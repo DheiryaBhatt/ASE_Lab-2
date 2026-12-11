@@ -1,0 +1,67 @@
+{
+  "task_id": "bench08_default_stages",
+  "steps": 83,
+  "stop_reason": "token_budget",
+  "submitted": null,
+  "wall_clock_s": 154.64,
+  "peak_context_tokens": 4775,
+  "prompt_tokens": 401063,
+  "completion_tokens": 3854,
+  "cached_prompt_tokens": 365440,
+  "calls": 82,
+  "cache_hits": 0,
+  "tool_calls": 85,
+  "tool_errors": 6,
+  "policy_stats": {
+    "retry": {
+      "mode": "fresh_context",
+      "attempts_allowed": 3,
+      "attempts_used": 3,
+      "solved_on_attempt": null,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": false,
+          "stop_reason": "max_steps",
+          "steps": 30,
+          "wall_clock_s": 57.3,
+          "calls": 30,
+          "prompt_tokens": 204075,
+          "cached_prompt_tokens": 185088,
+          "completion_tokens": 1199
+        },
+        {
+          "attempt": 2,
+          "success": false,
+          "stop_reason": "max_steps",
+          "steps": 30,
+          "wall_clock_s": 60.97,
+          "calls": 30,
+          "prompt_tokens": 129904,
+          "cached_prompt_tokens": 119552,
+          "completion_tokens": 1943
+        },
+        {
+          "attempt": 3,
+          "success": false,
+          "stop_reason": "token_budget",
+          "steps": 23,
+          "wall_clock_s": 36.37,
+          "calls": 22,
+          "prompt_tokens": 67084,
+          "cached_prompt_tokens": 60800,
+          "completion_tokens": 712
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": true,
+    "detail": "e\", [])\n    ^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nname = 'stage_name'\n\n    def get_stage(name: str) -> type:\n        \"\"\"Returns the stage class registered under `name`.\"\"\"\n        if name not in _STAGES:\n>           raise KeyError(f\"unknown stage {name!r}\")\nE           KeyError: \"unknown stage 'stage_name'\"\n\nsrc/lumen/core/registry.py:29: KeyError\n=========================== short test summary info ============================\nFAILED tests/hidden/test_bench08_default_stages.py::test_default_stages_are_used\n1 failed, 1 passed in 0.02s\n"
+  },
+  "success": false
+}

@@ -1,0 +1,47 @@
+{
+  "task_id": "bench05_shared_errors",
+  "steps": 13,
+  "stop_reason": "submitted",
+  "submitted": [
+    "Changed 'errors' from a static variable to an instance variable in the Pipeline class to prevent shared error states across different instances."
+  ],
+  "wall_clock_s": 22.41,
+  "peak_context_tokens": 6266,
+  "prompt_tokens": 50600,
+  "completion_tokens": 786,
+  "cached_prompt_tokens": 43776,
+  "calls": 13,
+  "cache_hits": 0,
+  "tool_calls": 12,
+  "tool_errors": 0,
+  "policy_stats": {
+    "retry": {
+      "mode": "same_context",
+      "attempts_allowed": 3,
+      "attempts_used": 1,
+      "solved_on_attempt": 1,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": true,
+          "stop_reason": "submitted",
+          "steps": 13,
+          "wall_clock_s": 22.41,
+          "calls": 13,
+          "prompt_tokens": 50600,
+          "cached_prompt_tokens": 43776,
+          "completion_tokens": 786
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.05s\n"
+  },
+  "success": true
+}

@@ -1,0 +1,24 @@
+{
+  "task_id": "bench07_parse_loose",
+  "steps": 6,
+  "stop_reason": "submitted",
+  "submitted": "Fixed `parse_loose` in `src/lumen/util/dates.py` to construct German-format dates as year, month, day. `./run_checks.sh` passes: 90 tests passed and lint reports no problems.",
+  "wall_clock_s": 11.94,
+  "peak_context_tokens": 3778,
+  "prompt_tokens": 15182,
+  "completion_tokens": 384,
+  "cached_prompt_tokens": 10985,
+  "calls": 6,
+  "cache_hits": 0,
+  "tool_calls": 9,
+  "tool_errors": 0,
+  "policy_stats": {},
+  "memory_stats": {},
+  "check": {
+    "success": true,
+    "hidden_ok": true,
+    "project_tests_ok": true,
+    "detail": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed, 2 deselected in 0.08s\n"
+  },
+  "success": true
+}

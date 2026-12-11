@@ -1,0 +1,67 @@
+{
+  "task_id": "bench05_shared_errors",
+  "steps": 34,
+  "stop_reason": "token_budget",
+  "submitted": null,
+  "wall_clock_s": 99.99,
+  "peak_context_tokens": 0,
+  "prompt_tokens": 424684,
+  "completion_tokens": 1152,
+  "cached_prompt_tokens": 370176,
+  "calls": 32,
+  "cache_hits": 0,
+  "tool_calls": 32,
+  "tool_errors": 0,
+  "policy_stats": {
+    "retry": {
+      "mode": "same_context",
+      "attempts_allowed": 3,
+      "attempts_used": 3,
+      "solved_on_attempt": null,
+      "oracle": "hidden bench check",
+      "per_attempt": [
+        {
+          "attempt": 1,
+          "success": false,
+          "stop_reason": "max_steps",
+          "steps": 30,
+          "wall_clock_s": 93.21,
+          "calls": 30,
+          "prompt_tokens": 370293,
+          "cached_prompt_tokens": 343296,
+          "completion_tokens": 1049
+        },
+        {
+          "attempt": 2,
+          "success": false,
+          "stop_reason": "token_budget",
+          "steps": 3,
+          "wall_clock_s": 6.78,
+          "calls": 2,
+          "prompt_tokens": 54391,
+          "cached_prompt_tokens": 26880,
+          "completion_tokens": 103
+        },
+        {
+          "attempt": 3,
+          "success": false,
+          "stop_reason": "token_budget",
+          "steps": 1,
+          "wall_clock_s": 0.0,
+          "calls": 0,
+          "prompt_tokens": 0,
+          "cached_prompt_tokens": 0,
+          "completion_tokens": 0
+        }
+      ]
+    }
+  },
+  "memory_stats": {},
+  "check": {
+    "success": false,
+    "hidden_ok": false,
+    "project_tests_ok": false,
+    "detail": "e import Pipeline\nE     File \"/home/bhatt/ASE_Lab-2/runs/bench_full_replay_none_retry_same_20261210_202302_run1/workspace_bench05_shared_errors/src/lumen/core/pipeline.py\", line 19\nE       self.stages = stages if stages is not None else [\nE                                                        ^\nE   IndentationError: unindent does not match any outer indentation level\n=========================== short test summary info ============================\nERROR tests/hidden/test_bench05_shared_errors.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 0.06s\n"
+  },
+  "success": false
+}
