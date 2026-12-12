@@ -3,7 +3,7 @@
 Laufendes Beobachtungslog als Material fürs Video. Jeder Eintrag nennt Datum, Quelle (Log- oder Results-Pfad) und
 Modell. Nur was aus abgegebenen Logs reproduzierbar ist, darf ins Video.
 
-Legende: ✅ reproduzierbar (Code + Logs vorhanden) · ⚠️ Altbestand/Pilot, nicht für die Abgabe
+Legende: ✅ reproduzierbar (Code + Logs vorhanden) · ⚠️ Pilot, Logs nicht abgegeben, nicht für Video oder Bewertung
 
 ## Finale Ergebnistabelle ✅
 
@@ -83,7 +83,7 @@ Drei konkrete Fakten, die vorher im Transkript standen und danach weg sind:
 
 ### 2026-12-10 – Pilot mit luna, 1 Run × 7 Fragen pro Policy ⚠️ (Pilot, Cache an)
 
-Quelle: `results/pilot/t1_*.json`, Tabellen in `results/pilot/t1_report/`. Code-Stand: `task1_short_term/policies.py` vom 10.12.
+**Pilot-Logs sind nicht Teil der Abgabe** (vor den finalen Läufen gelöscht). Die Zahlen in diesem Abschnitt sind deshalb nicht reproduzierbar und werden weder im Video noch in der Bewertung verwendet; sie dokumentieren nur, warum wir vor dem finalen Lauf etwas geändert haben.
 
 | Policy | Erfolg | Prompt-Tok. Ø | Compl.-Tok. Ø | Peak Ctx Ø | Steps Ø | Wall Ø | Stop-Gründe |
 |---|---|---|---|---|---|---|---|

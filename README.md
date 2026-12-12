@@ -2,8 +2,6 @@
 
 ## Group members
 
-Add one row per group member and keep this list in sync with `CONTRIBUTIONS.md`.
-
 | Name | Matriculation number |
 |---|---|
 | Tobias Tappe | 7288061 |
@@ -12,15 +10,25 @@ Add one row per group member and keep this list in sync with `CONTRIBUTIONS.md`.
 | Simon Felix Wenzel | 7290224 |
 | Kaushal Chovatiya | 4086885 |
 
-Starter material for Lab 2. The tasks, deadlines and grading are on the lab sheet.
+The sections below the reproduction guide are the starter README (gateway access, setup, models, rules).
 
-## Reproducing our numbers (Tasks 1 and 2)
+## Reproducing our numbers
 
-All runs use `openai.gpt-6-luna`, `--cache-mode off`, the unchanged `mini_agent/` loop and tools and the
-unchanged `environment/`. Every number in the results files comes from the logs in the task folders.
+Every number in our results files comes from the logs in the task folders. All measured runs use
+`--cache-mode off`, the unchanged `mini_agent/` loop and tools (our code is loaded with `--extra-modules`)
+and the unchanged `environment/`. Run everything from the lab root.
 
-**Task 1 – Short-term memory** (`task1_short_term/`): policies in `policies.py`, decisions in `plan.md`,
-results and analysis in `results.md`, policy diagram in `results/policies_diagram.svg`.
+Single configurations can be debugged for free with the fake model, e.g.:
+
+```bash
+python -m mini_agent.runner explore --policy compaction --extra-modules task1_short_term/policies.py --model fake
+python -m mini_agent.runner sequence --memory m2 --memory-options '{"mitigation": false}' --extra-modules task2_long_term/memory.py --model fake
+```
+
+### Task 1 – Short-term memory (`task1_short_term/`)
+
+Policies P1–P3 in `policies.py` (P0 is the provided `full_replay`), results and analysis in `results.md`,
+policy diagram in `results/policies_diagram.svg`. Model: `openai.gpt-6-luna`.
 
 ```bash
 ./task1_short_term/run_final.sh      # 4 policies x 7 explore questions x 3 runs, 8000-token window (~15 min)
@@ -31,8 +39,10 @@ python task1_short_term/report.py task1_short_term/results/raw/*.json --out task
 - Tables: `results/summary.csv` (success, pass@1, pass@3, tokens, peak context, steps, wall-clock),
   `per_question.csv`, `budget_start_end.csv` and `budget_timeline.csv` (context budget breakdown)
 
-**Task 2 – Long-term memory** (`task2_long_term/`): M1 and M2 in `memory.py` (write policy in its docstring),
-decisions in `plan.md`, results and analysis in `results.md`.
+### Task 2 – Long-term memory (`task2_long_term/`)
+
+M1 and M2 in `memory.py` (write policy in its docstring), results and analysis in `results.md`.
+Model: `openai.gpt-6-luna`.
 
 ```bash
 ./task2_long_term/run_final.sh       # M0, M1, M2, M2 without mitigation x 6 sequence tasks x 2 runs (~12 min)
@@ -43,13 +53,78 @@ python task2_long_term/report.py task2_long_term/results/raw/*.json --out task2_
 - Tables: `results/summary.csv`, `learning_curve.csv`, `per_task.csv`, `change_poison.csv`
 - Final memory stores: `memory_dump/` (M1 run 1, M2 run 1, M2 without mitigation run 2)
 
-Single configurations, e.g. for debugging with the fake model:
+### Task 3 – Economics (`task3_economics/`)
+
+Cost accounting in `cost_report.py`, the levers cascade and routing in `levers.py`, the retry loops in
+`retries.py`, the recommendation in `recommendation.md`. Prices come from `pricing.json`. All runs are on the
+`bench` suite, 10 tasks x 2 runs, with their logs in `task3_economics/logs/`.
 
 ```bash
-python -m mini_agent.runner explore --policy compaction --extra-modules task1_short_term/policies.py --model fake
-python -m mini_agent.runner sequence --memory m2 --memory-options '{"mitigation": false}' --extra-modules task2_long_term/memory.py --model fake
+# baselines: the provided ReAct loop with luna and with gpt-4o-mini
+python -m mini_agent.runner bench --model openai.gpt-6-luna   --runs 2 --cache-mode off --run-dir task3_economics/logs
+python -m mini_agent.runner bench --model openai.gpt-4o-mini  --runs 2 --cache-mode off --run-dir task3_economics/logs
+# lever 1: cascade (gpt-4o-mini first, escalate to luna on no submit or failing project checks)
+python -m mini_agent.runner bench --loop cascade --extra-modules task3_economics/levers.py --runs 2 --cache-mode off --run-dir task3_economics/logs
+# lever 2: routing (gpt-4o-mini for failing-test tasks, luna for the rest, decided before the run)
+python -m mini_agent.runner bench --loop routing --extra-modules task3_economics/levers.py --runs 2 --cache-mode off --run-dir task3_economics/logs
+# retry measurement: 3 retries in the same context vs. 3 attempts with a fresh context (oracle: the hidden check)
+python -m mini_agent.runner bench --loop retry_same  --model openai.gpt-4o-mini --extra-modules task3_economics/retries.py --loop-options '{"attempts": 3}' --runs 2 --cache-mode off --run-dir task3_economics/logs
+python -m mini_agent.runner bench --loop retry_fresh --model openai.gpt-4o-mini --extra-modules task3_economics/retries.py --loop-options '{"attempts": 3}' --runs 2 --cache-mode off --run-dir task3_economics/logs
 ```
 
+Reports (they read only the logs):
+
+```bash
+python task3_economics/cost_report.py --runs task3_economics/logs
+python task3_economics/cost_report.py --runs task3_economics/logs --reviewed successful --out task3_economics/results/cost_report_reviewed_successful.json
+python task3_economics/retry_report.py --runs task3_economics/logs
+python task3_economics/trajectory_breakdown.py \
+  --task-dir task3_economics/logs/bench_full_replay_none_cascade_20261207_162915_run1/bench02_validation_index
+```
+
+- Results: `results/cost_report.json` (cost per trajectory and per configuration, the four cost terms),
+  `retry_report.json`, `trajectory_breakdown.json` (cost of one long cascade trajectory call by call)
+
+### Task 4 – Agent types (`task4_agent_types/`, optional)
+
+Explicit ReAct and act-only in `loops.py`, plan-and-execute in `plan_execute.py`, results and analysis in
+`task4_agent_types/README.md`. All runs on the `bench` suite, 2 runs per configuration, 30 steps.
+
+```bash
+# main comparison: explicit ReAct and plan-and-execute, all 10 bench tasks, with both models
+for model in openai.gpt-4o-mini openai.gpt-6-luna; do
+  for loop in react_explicit plan_execute; do
+    python -m mini_agent.runner bench --loop $loop --model $model --extra-modules task4_agent_types/loops.py \
+      --runs 2 --cache-mode off --run-dir task4_agent_types/logs
+  done
+done
+# act-only ablation: gpt-4o-mini on 5 bench tasks
+python -m mini_agent.runner bench --loop act_only --model openai.gpt-4o-mini --extra-modules task4_agent_types/loops.py \
+  --tasks bench01_to_str_none,bench03_negative_amounts,bench04_thousands_sep,bench05_shared_errors,bench09_project_root \
+  --runs 2 --cache-mode off --run-dir task4_agent_types/logs
+```
+
+Summary per model (reads the runner results files and the matching logs):
+
+```bash
+R=task4_agent_types/results/bench_full_replay_none
+python -m task4_agent_types.compare ${R}_react_explicit_20261209_212601.json ${R}_plan_execute_20261209_215019.json \
+  ${R}_act_only_20261209_211511.json --log-root task4_agent_types/logs --out task4_agent_types/results/gpt-4o-mini.json
+python -m task4_agent_types.compare ${R}_react_explicit_20261209_221928.json ${R}_plan_execute_20261209_223640.json \
+  --log-root task4_agent_types/logs --out task4_agent_types/results/gpt-6-luna.json
+```
+
+- Results: `results/gpt-4o-mini.json`, `results/gpt-6-luna.json` and the runner results files
+  `results/bench_full_replay_none_<loop>_<timestamp>.json`
+
+### Building the submission ZIP
+
+```bash
+./make_submission.sh XX              # writes group-XX_lab2.zip from the last commit (tracked files only)
+```
+
+The ZIP contains only committed files, so `.env`, `.venv/`, `runs/` and agent workspaces stay out. The video is
+uploaded separately and is not in the ZIP.
 
 ## Access to the UPB AI Gateway (do this first)
 

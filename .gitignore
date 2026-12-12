@@ -37,3 +37,6 @@ runs_dev/
 
 # rest
 Lab2_Sheet.pdf
+
+# submission ZIP (built by make_submission.sh)
+/group-*_lab2.zip
