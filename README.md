@@ -27,7 +27,7 @@ python -m mini_agent.runner sequence --memory m2 --memory-options '{"mitigation"
 
 ### Task 1 – Short-term memory (`task1_short_term/`)
 
-Policies P1–P3 in `policies.py` (P0 is the provided `full_replay`), results and analysis in `results.md`,
+Policies P1–P3 in `policies.py` (P0 is the provided `full_replay`), results and analysis in `task1_short_term/README.md`,
 policy diagram in `results/policies_diagram.svg`. Model: `openai.gpt-6-luna`.
 
 ```bash
@@ -41,7 +41,7 @@ python task1_short_term/report.py task1_short_term/results/raw/*.json --out task
 
 ### Task 2 – Long-term memory (`task2_long_term/`)
 
-M1 and M2 in `memory.py` (write policy in its docstring), results and analysis in `results.md`.
+M1 and M2 in `memory.py` (write policy in its docstring), results and analysis in `task2_long_term/README.md`.
 Model: `openai.gpt-6-luna`.
 
 ```bash
